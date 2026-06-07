@@ -1,6 +1,6 @@
 /tests/jobs/*
 !/tests/jobs/.gitkeep
-!/ORClawBench-trajectories/.gitkeep
+!/ORAgentBench-trajectories/.gitkeep
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -232,7 +232,7 @@ experiments/metrics-dashboard/dist/
 experiments/metrics-dashboard/tsconfig.tsbuildinfo
 
 # Trajectories stored in separate repo
-ORClawBench-trajectories/
+ORAgentBench-trajectories/
 .vite
 .env.local
 .vercel/_deps/
