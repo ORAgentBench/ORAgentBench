@@ -1,0 +1,11 @@
+connection_id,from_train,to_train,station_id,min_transfer_minutes,passengers,importance
+X01,T01,T08,E2,10,72,critical
+X02,T02,T09,W0,12,55,standard
+X03,T03,T10,E2,10,48,standard
+X04,T06,T11,C1,8,66,critical
+X05,T05,T12,C1,8,41,standard
+X06,T07,T13,E2,12,95,critical
+X07,T08,T14,W0,10,62,standard
+X08,T04,T09,W0,9,35,standard
+X09,T10,T14,W0,12,44,remote
+X10,T01,T12,C1,8,38,standard

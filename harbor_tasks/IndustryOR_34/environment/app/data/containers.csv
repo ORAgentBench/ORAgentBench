@@ -1,0 +1,21 @@
+container_id,container_type,wave,lane,max_weight_tons,min_weight_tons,pallet_capacity,fixed_cost,security_tier,has_liner,hazmat_approved,reefer,customs_window,business_note
+C01,DRY,W1,NORTH,60,18,58,1900,1,0,0,0,AM,Standard northbound dry box
+C02,DRY,W1,EAST,60,18,58,1870,2,1,0,0,AM,Liner-installed eastbound dry box
+C03,DRY,W1,SOUTH,60,18,58,1885,1,0,0,0,AM,General southbound dry box
+C04,DRY,W2,EAST,62,18,60,1840,2,1,0,0,PM,Linered eastbound dry box
+C05,REEFER,W1,NORTH,50,16,42,2630,2,1,0,1,AM,Pre-cooled northbound reefer
+C06,REEFER,W2,SOUTH,50,16,42,2580,2,1,0,1,PM,Southbound reefer with telemetry
+C07,DG_DRY,W2,EAST,58,18,52,2310,2,1,1,0,DG,Approved DG eastbound dry box
+C08,DRY,W2,NORTH,62,18,60,1805,2,1,0,0,PM,Second-wave north dry
+C09,DRY,W2,SOUTH,62,18,60,1815,1,0,0,0,PM,General south dry
+C10,DG_DRY,W1,SOUTH,56,18,52,2360,2,1,1,0,DG,First-wave DG south dry
+C11,REEFER,W2,EAST,50,16,42,2660,2,1,0,1,PM,East reefer telemetry slot
+C12,DRY,W3,NORTH,62,18,60,1785,2,1,0,0,PM,Late north dry with liner
+C13,DRY,W3,EAST,62,18,60,1795,2,1,0,0,PM,Late east dry with liner
+C14,REEFER,W3,SOUTH,50,16,42,2700,2,1,0,1,PM,Late reefer for southern cold-chain order
+C15,DG_DRY,W3,NORTH,58,18,52,2390,2,1,1,0,DG,Late DG north convoy box
+C16,DRY,W1,EAST,60,18,58,1890,2,1,0,0,AM,Extra first-wave east dry
+C17,DRY,W2,WEST,62,18,60,1830,1,0,0,0,PM,West importer dry box
+C18,REEFER,W1,WEST,50,16,42,2685,2,1,0,1,AM,West first-wave reefer
+C19,DG_DRY,W2,WEST,58,18,52,2410,2,1,1,0,DG,West DG dry box
+C20,DRY,W3,WEST,62,18,60,1800,2,1,0,0,PM,Late west linered dry

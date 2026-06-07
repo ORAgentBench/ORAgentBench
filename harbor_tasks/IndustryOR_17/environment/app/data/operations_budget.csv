@@ -1,0 +1,3 @@
+resource,limit,unit,note
+fuel_liters,12600,liters,Total aviation fuel budget
+prep_hours,31,hours,Total aircrew preparation budget

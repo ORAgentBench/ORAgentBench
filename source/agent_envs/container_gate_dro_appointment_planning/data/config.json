@@ -1,0 +1,14 @@
+{
+  "emission_cap_penalty_note": "Slot-level drayage exposure caps are hard constraints, not soft penalties.",
+  "extra_team_cost": 86.0,
+  "max_extra_teams_per_slot": 7,
+  "maximum_total_quota": 492,
+  "minimum_total_quota": 386,
+  "planning_date": "2026-04-14",
+  "quota_admin_cost": 1.75,
+  "quota_ramp_limit": 54,
+  "slot_minutes": 60,
+  "tail_risk_alpha": 0.75,
+  "tail_risk_weight": 0.42,
+  "team_work_unit_gain": 8.4
+}

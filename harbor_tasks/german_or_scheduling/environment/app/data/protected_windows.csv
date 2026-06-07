@@ -1,0 +1,4 @@
+day,room_id,start_minute,end_minute,protected_for_priority_at_most,note
+D1,OR1,450,660,2,consultant-reviewed urgent room start
+D3,OR1,450,660,2,midweek urgent-access window
+D5,OR2,780,960,2,late-week cancer and urgent endoscopy reserve

@@ -1,0 +1,14 @@
+variable,month,item,from,to,mode_id,quantity_tons
+regular_production,2026-01,BINDER_STD,P_NORTH,,,0
+overtime_production,2026-01,BINDER_LOWCO2,P_NORTH,,,0
+regular_production,2026-01,BINDER_FASTSET,P_RIVER,,,0
+product_setup,2026-01,BINDER_FASTSET,P_RIVER,,,0
+procure_material,2026-01,CLINKER,P_NORTH,,,0
+plant_open,2026-01,,P_NORTH,,,0
+startup,2026-01,,P_NORTH,,,0
+use_plant_dc,2026-01,,P_NORTH,D_CHICAGO,,0
+ship_plant_dc,2026-01,BINDER_STD,P_NORTH,D_CHICAGO,RAIL,0
+use_dc_customer,2026-01,,D_CHICAGO,C_MILWAUKEE,,0
+ship_dc_customer,2026-01,BINDER_STD,D_CHICAGO,C_MILWAUKEE,TRUCK,0
+inventory,2026-01,BINDER_STD,D_CHICAGO,,,0
+shortage,2026-01,BINDER_FASTSET,C_MILWAUKEE,,,0

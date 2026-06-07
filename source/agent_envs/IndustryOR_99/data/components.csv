@@ -1,0 +1,8 @@
+component_id,component_name,subsystem,supplier,zone_id,safety_critical,unit_cost,unit_weight_kg,unit_power_w,unit_area_cm2,min_required_reliability,high_redundancy_threshold,qualification_cost,qualification_weight_kg,notes
+C01,front_end_sensor,measurement,NovaSense,CONTROL,1,82,0.70,1.2,8.0,0.930,3,95,0.25,Safety sensor channel with installed cold spares.
+C02,control_processor,compute,OrionLogic,CONTROL,1,124,0.90,2.5,12.0,0.940,3,130,0.30,Processor redundancy must stay aligned with memory redundancy.
+C03,power_regulator,power,Voltix,POWER,1,96,1.10,1.8,10.0,0.950,3,120,0.35,Power conversion board supporting the whole unit.
+C04,radio_transceiver,communications,AetherComm,COMMS,0,112,0.80,3.0,9.0,0.880,4,80,0.20,Telemetry radio module with external antenna coupling.
+C05,nonvolatile_memory,compute,OrionLogic,CONTROL,0,72,0.40,0.7,6.0,0.900,4,70,0.15,Configuration and event-log memory.
+C06,actuator_driver,actuation,Voltix,POWER,1,104,1.00,2.0,11.0,0.930,3,120,0.30,Driver board for safety shutdown actuators.
+C07,thermal_monitor,measurement,NovaSense,CONTROL,0,62,0.50,0.5,5.0,0.880,4,60,0.15,Temperature monitor used for preventive shutdown logic.

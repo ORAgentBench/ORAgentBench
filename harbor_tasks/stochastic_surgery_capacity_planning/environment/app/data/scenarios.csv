@@ -1,0 +1,13 @@
+scenario_id,probability,regional_factor,general_factor,complex_factor,high_acuity_extra_min,emergency_day,emergency_room,emergency_start_minute,emergency_minutes,emergency_pacu_minutes,emergency_ward,emergency_ward_night,emergency_ward_beds,emergency_icu_night,emergency_icu_beds
+SC01,0.08,0.92,0.96,0.98,5,1,OR2,120,60,90,surgical,1,1,1,0
+SC02,0.08,1.00,1.04,1.06,10,1,OR1,180,110,120,cardiac,1,1,1,1
+SC03,0.09,1.05,1.08,1.12,15,2,OR2,150,95,120,surgical,2,1,2,1
+SC04,0.09,0.96,1.02,1.04,5,2,OR1,240,75,90,surgical,2,2,2,0
+SC05,0.08,1.10,1.12,1.18,20,3,OR1,180,130,150,neuro,3,1,3,1
+SC06,0.08,0.98,1.00,1.02,5,3,OR3,120,70,90,surgical,3,2,3,0
+SC07,0.08,1.04,1.09,1.14,15,3,OR2,210,105,120,surgical,4,1,4,1
+SC08,0.09,0.94,0.98,1.00,0,4,OR2,150,65,90,surgical,4,1,4,0
+SC09,0.08,1.08,1.14,1.20,25,4,OR1,180,140,150,cardiac,4,1,4,1
+SC10,0.08,1.00,1.03,1.08,10,5,OR1,150,90,120,surgical,5,2,5,0
+SC11,0.09,1.12,1.16,1.24,30,5,OR2,210,125,150,surgical,5,1,5,1
+SC12,0.08,0.90,0.95,0.98,0,0,NONE,0,0,0,surgical,0,0,0,0

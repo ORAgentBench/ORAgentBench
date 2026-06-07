@@ -1,0 +1,10 @@
+sku_id,max_units_per_container,min_distinct_containers,business_note
+B_MOTOR_CORE,999999,0,Motor cores have stack-height and axle-spread limits
+F_CHILLED_GEL,999999,0,Chilled gel kits must be split across reefer telemetry devices
+G_PREMIUM_BOARD,999999,0,Premium boards need two sealed document lots
+H_DOC_SAMPLE,999999,0,Document sample cartons must be split for receiving traceability
+I_WARRANTY_KIT,18,2,
+J_RETURN_LABEL,16,2,
+K_SOLAR_INVERTER,18,2,
+L_COLD_SENSOR,30,2,
+M_DG_LABEL_KIT,16,2,

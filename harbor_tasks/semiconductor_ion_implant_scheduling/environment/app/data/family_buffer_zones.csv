@@ -1,0 +1,8 @@
+product_family,buffer_zone,hold_sensitivity
+logic_alpha,BAY_NORTH_IMPLANT,standard
+logic_beta,BAY_NORTH_IMPLANT,standard
+rf_frontend,BAY_RF_SECURE,reticle_sensitive
+power_mos,BAY_POWER_HIGH_ENERGY,contamination_sensitive
+image_sensor,BAY_SENSOR_LOW_PARTICLE,particle_sensitive
+memory_ctrl,BAY_NORTH_IMPLANT,standard
+automotive_sic,BAY_SIC_QUARANTINE,contamination_sensitive

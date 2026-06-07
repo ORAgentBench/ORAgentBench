@@ -1,0 +1,8 @@
+route_type,from_id,to_id,product_id,allowed,rule_note
+dc_customer,D_CHICAGO,C_COLUMBUS,BINDER_FASTSET,0,Columbus fast-set customers require humidity-controlled terminals
+dc_customer,D_CHICAGO,C_GRAND_RAPIDS,BINDER_FASTSET,0,Grand Rapids precast fast-set orders must use the Detroit certified terminal
+dc_customer,D_INDIANAPOLIS,C_GRAND_RAPIDS,BINDER_FASTSET,0,Grand Rapids precast fast-set orders must use the Detroit certified terminal
+dc_customer,D_CHICAGO,C_DES_MOINES,BINDER_LOWCO2,0,Iowa public contracts reject Chicago low-carbon audit trail
+dc_customer,D_MINNEAPOLIS,C_KANSAS_CITY,BINDER_FASTSET,0,Kansas City fast-set orders cannot use the long northern lane
+plant_dc,P_NORTH,D_MINNEAPOLIS,BINDER_FASTSET,0,fast-set shelf-life restriction on the long northern inbound lane
+plant_dc,P_SOUTH,D_DETROIT,BINDER_FASTSET,0,fast-set shelf-life restriction on the long eastern inbound lane

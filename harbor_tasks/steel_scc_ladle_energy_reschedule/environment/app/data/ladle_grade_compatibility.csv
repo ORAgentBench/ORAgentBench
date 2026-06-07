@@ -1,0 +1,16 @@
+ladle_family,grade_family,allowed
+standard,IF,1
+standard,HSLA,1
+standard,API,0
+standard,BEARING,0
+standard,ELECT,0
+clean,IF,1
+clean,HSLA,1
+clean,API,0
+clean,BEARING,0
+clean,ELECT,1
+alloy,IF,0
+alloy,HSLA,1
+alloy,API,1
+alloy,BEARING,1
+alloy,ELECT,0

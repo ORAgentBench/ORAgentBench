@@ -1,0 +1,7 @@
+sku_id,max_units_per_container,min_distinct_containers,business_note
+B_MOTOR_CORE,18,6,Motor cores need axle-spread limits
+F_CHILLED_GEL,34,3,Gel kits need multiple telemetry devices
+G_PREMIUM_BOARD,24,3,Premium boards need three sealed document lots
+H_DOC_SAMPLE,18,4,Samples must be spread across customs lanes
+L_MED_DEVICE,18,3,Medical crates need split cold-chain monitoring
+M_BATTERY_MODULE,14,3,Battery modules require multiple DG declarations

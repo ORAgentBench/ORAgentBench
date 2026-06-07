@@ -1,0 +1,6 @@
+variable,product,customer,material,quantity
+production,PROD_I,,,0
+subcontract,PROD_I,,,0
+ship,PROD_I,C_DOMESTIC,,0
+inventory,PROD_I,,,0
+procure_material,,,STEEL_KIT,0

@@ -1,0 +1,5 @@
+month,customer_id,product_id,dc_id,min_fraction_of_demand,rule_note
+2026-04,C_NASHVILLE,BINDER_FASTSET,D_INDIANAPOLIS,0.25,April bridge pour requires dual-terminal contingency
+2026-04,C_NASHVILLE,BINDER_FASTSET,D_STLOUIS,0.25,April bridge pour requires dual-terminal contingency
+2026-05,C_COLUMBUS,BINDER_LOWCO2,D_DETROIT,0.20,May public project audit requires Detroit share
+2026-05,C_COLUMBUS,BINDER_LOWCO2,D_INDIANAPOLIS,0.20,May public project audit requires Indianapolis share

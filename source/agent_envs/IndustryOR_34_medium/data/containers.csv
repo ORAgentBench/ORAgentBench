@@ -1,0 +1,19 @@
+container_id,container_type,wave,lane,max_weight_tons,min_weight_tons,pallet_capacity,fixed_cost,security_tier,has_liner,hazmat_approved,reefer,customs_window,business_note
+C01,DRY,W1,NORTH,60,18,58,1900,1,0,0,0,AM,Standard northbound dry box
+C02,DRY,W1,EAST,60,18,58,1870,2,1,0,0,AM,Liner-installed eastbound dry box
+C03,DRY,W1,SOUTH,60,18,58,1885,1,0,0,0,PM,General southbound dry box
+C04,DRY,W2,EAST,60,18,58,1840,2,1,0,0,PM,Liner-installed late eastbound dry box
+C05,REEFER,W1,NORTH,48,16,46,2630,2,1,0,1,AM,Early northbound reefer
+C06,REEFER,W2,SOUTH,48,16,46,2580,2,1,0,1,PM,Late southbound reefer
+C07,DG_DRY,W2,EAST,54,18,50,2310,2,1,1,0,DG,Approved dangerous-goods dry box
+C08,DRY,W2,NORTH,60,18,58,1935,3,1,0,0,AM,High-security northbound dry box
+C09,DRY,W2,SOUTH,60,18,58,1815,2,0,0,0,PM,Lower-cost late southbound dry box
+C10,DRY,W1,EAST,60,18,58,1960,3,1,0,0,AM,High-security early eastbound dry box
+C11,DRY,W1,NORTH,60,18,58,2360,2,1,0,0,AM,Overflow northbound dry box for documentation cargo
+C12,DRY,W2,EAST,60,18,58,2325,2,1,0,0,PM,Late eastbound dry box for distributor balance
+C13,REEFER,W2,SOUTH,48,16,46,2920,2,1,0,1,PM,Additional reefer box after carrier release
+C14,DG_DRY,W2,EAST,54,18,50,2680,2,1,1,0,DG,Backup dangerous-goods supervised box
+C15,DRY,W1,EAST,60,18,58,2440,3,1,0,0,AM,High-security early dry box for inverter QA hold
+C16,REEFER,W1,NORTH,48,16,46,3020,2,1,0,1,AM,Extra early reefer for cold sensor release
+C17,DRY,W2,SOUTH,60,18,58,2380,2,1,0,0,PM,Late southbound liner box
+C18,DG_DRY,W2,EAST,54,18,50,2860,2,1,1,0,DG,Second DG-capable box for convoy balancing

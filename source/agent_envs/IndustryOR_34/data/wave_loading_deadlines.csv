@@ -1,0 +1,4 @@
+wave,max_sequence,business_note
+W1,3,First-wave containers must finish before the noon handoff except supervised DG convoy at sequence 3
+W2,4,Second-wave containers may use afternoon or DG slots
+W3,5,Late-wave containers may use the final DG appointment

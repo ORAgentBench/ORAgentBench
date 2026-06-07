@@ -1,0 +1,8 @@
+pad_id,start_min,end_min,reason
+P02,700,730,neighbor road crossing window
+P03,640,666,temporary irrigation crew movement
+P04,780,806,narrow bridge one-way closure
+P05,690,735,bee-yard access hold
+P06,1015,1042,school bus lane crossing
+P08,610,636,canal service crossing
+P10,735,760,temporary loading-lane closure

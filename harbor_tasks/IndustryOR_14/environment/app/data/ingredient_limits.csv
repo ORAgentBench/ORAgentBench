@@ -1,0 +1,15 @@
+ingredient_id,min_units_if_used,default_max_units_per_day,weekly_max_units,weekly_max_days,limit_note
+CHICKEN,1,3,10,4,Grill batch and weekly poultry mix cap
+SALMON,1,2,4,2,Seafood budget and allergen exposure cap
+TOFU,1,4,10,4,Vegetarian tray anchor
+LENTILS,1,4,10,4,Kettle batch is flexible
+EGG,1,3,8,4,Cold-prep handling cap
+TURKEY,1,3,8,3,Limited sliced tray deliveries
+BROCCOLI,1,3,8,4,Steam table holding cap
+CARROTS,1,3,8,4,Roast tray capacity
+SPINACH,1,2,6,4,Washed salad shelf-life cap
+BELL_PEPPER,1,2,6,4,Cold-prep slicing cap
+MUSHROOMS,1,2,5,3,Saute pan availability
+ZUCCHINI,1,2,6,4,Steam table holding cap
+PEAS,1,2,6,4,Frozen pack thawing cap
+SWEET_POTATO,1,2,6,4,Roast tray capacity

@@ -1,0 +1,1 @@
+Binary link-to-window assignment model inspired by MIPLIB graph coloring / chromatic-index structure, with window activation, district-window activation, resource capacities, conflict-pair exclusions, service-group redundancy limits, and rank-based precedence.

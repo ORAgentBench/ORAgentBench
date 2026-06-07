@@ -1,0 +1,4 @@
+connector_id,covered_berths,max_power_kw,outage_start_hour,outage_end_hour,switch_buffer_hours,note
+OPS_A,B1|B2,1800,18,21,1,north shore-power cabinet maintenance
+OPS_B,B3|B4,2200,-1,-1,1,central high-voltage connector
+OPS_C,B4|B5,1500,10,12,1,south connector inspection

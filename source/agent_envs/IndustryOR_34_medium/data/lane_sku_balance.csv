@@ -1,0 +1,5 @@
+lane,sku_id,min_units,max_units,reason
+NORTH,B_MOTOR_CORE,10,,Northbound distributor requires motor-core cartons for first-wave kitting balance
+EAST,H_DOC_SAMPLE,8,,East lane customs broker requires documentation sample cartons in the lane bundle
+NORTH,I_WARRANTY_KIT,12,,North warranty inserts travel with audited appliances
+EAST,J_RETURN_LABEL,10,,East return labels must be in-lane

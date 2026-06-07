@@ -1,0 +1,6 @@
+sku_id,conflict_sku_id,business_note
+E_LITHIUM_PACK,F_CHILLED_GEL,Lithium packs cannot share a box with chilled gel kits under this booking
+E_LITHIUM_PACK,G_PREMIUM_BOARD,Dangerous-goods box is not insured for high-value control boards
+B_MOTOR_CORE,F_CHILLED_GEL,Heavy motor cores are excluded from reefers carrying gel kits
+K_SOLAR_INVERTER,E_LITHIUM_PACK,QA hold cannot share with regulated DG cargo
+L_COLD_SENSOR,E_LITHIUM_PACK,Cold sensor telemetry cannot share DG convoy paperwork

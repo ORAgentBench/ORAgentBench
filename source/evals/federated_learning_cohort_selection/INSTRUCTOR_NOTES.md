@@ -1,0 +1,1 @@
+This L1 easy task tests assignment/coverage modeling in a modern federated-learning operations setting. Data scale comes from many eligible client-stream rows, while the rule set remains intentionally compact.

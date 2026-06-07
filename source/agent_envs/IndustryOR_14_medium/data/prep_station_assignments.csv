@@ -1,0 +1,15 @@
+ingredient_id,prep_station,station_note
+CHICKEN,GRILL,Hot protein line
+SALMON,GRILL,Hot protein line with seafood cleaning time
+TOFU,SAUTE,Shared saute line
+LENTILS,KETTLE,Hot kettle batch
+EGG,COLD_PREP,Cold-prep assembly
+TURKEY,COLD_PREP,Cold-prep assembly
+BROCCOLI,STEAM,Steam table
+CARROTS,ROAST,Sheet-pan roast
+SPINACH,COLD_PREP,Cold-prep salad handling
+BELL_PEPPER,COLD_PREP,Cold-prep slicing
+MUSHROOMS,SAUTE,Shared saute line
+ZUCCHINI,STEAM,Steam table
+PEAS,STEAM,Steam table
+SWEET_POTATO,ROAST,Sheet-pan roast

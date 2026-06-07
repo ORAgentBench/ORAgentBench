@@ -1,0 +1,39 @@
+{
+  "best_bound": 11221536.822799645,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "total_cost": 11227146.112048399
+  },
+  "generated_at": "2026-05-24T05:47:25.503264+00:00",
+  "mip_gap": 0.001,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 11227146.112048399,
+  "reference_objective_source": "total_cost",
+  "solution_path": "reference_solutions/IndustryOR_6_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 11221536.822799645,
+    "evaluation_total_cost": 11227146.112048399,
+    "mip_gap": 0.0004998681853759412,
+    "objective": 11227146.112048388,
+    "objective_components": {
+      "cell_fixed": 2072000.0,
+      "conversion": 3450460.285576671,
+      "delay": 0.0,
+      "holding": 123091.25911478893,
+      "material": 2259825.3992758533,
+      "overtime": 599646.3077657055,
+      "setup": 692500.0,
+      "subcontract": 1854622.8603153804,
+      "supplier_fixed": 175000.0,
+      "total_cost": 11227146.112048399
+    },
+    "solution": "reference_solutions/IndustryOR_6_reference_solution.csv",
+    "status": 2
+  },
+  "task_name": "IndustryOR_6",
+  "time_limit_seconds": 600.0
+}

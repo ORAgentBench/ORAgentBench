@@ -1,0 +1,6 @@
+product_id,seed_family,product_family,unit_price,raw_material_cost,business_note
+CORE_I,I,CORE,145,34,Seed product I expanded as general component
+PRECISION_II,II,PRECISION,230,58,Seed product II with tight B-stage qualification
+STERILE_III,III,STERILE,320,82,Seed product III with sterile finish routing
+LIGHT_IV,expanded,CORE,170,42,New lighter variant for aftermarket
+PREMIUM_V,expanded,PRECISION,285,74,Premium precision variant

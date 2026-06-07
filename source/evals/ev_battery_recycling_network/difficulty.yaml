@@ -1,0 +1,12 @@
+task: ev_battery_recycling_network
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 0
+  data_scale: 2
+  problem_understanding: 2
+  total: 10
+  level: L3
+  band: medium
+rationale: "Static source-preserving reverse-logistics network with hub and testing-center opening, multi-chemistry flows, 100 lanes, capacity/min-throughput links, audit and damage rules, recovery-share policy, and a carbon cap; it needs careful sparse MILP formulation but not dynamic or heuristic solving."

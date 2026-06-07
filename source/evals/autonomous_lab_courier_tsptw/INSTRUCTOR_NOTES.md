@@ -1,0 +1,1 @@
+This is intentionally a compact Easy/L1 TSPTW-related task: one vehicle, one depot, 15 required stops, two public CSV tables, and no capacity, fleet, pickup-delivery precedence, or optional-visit layer.

@@ -1,0 +1,2 @@
+limit_id,start_min,end_min,scope,max_new_sessions,max_fast_active,reason
+BASE_NO_RESTRICTION,0,0,all,99,99,no event-specific charger crew restriction in the initial packet

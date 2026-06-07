@@ -1,0 +1,14 @@
+{
+  "accepted_count": 50,
+  "best_bound": 754.7630000000001,
+  "bound_sense": "upper",
+  "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+  "dispatch_count": 9,
+  "mip_gap": 0.001,
+  "objective_sense": "maximize",
+  "poor_objective": 543.42936,
+  "reference_objective": 754.763,
+  "stage": "wave2",
+  "time_limit_seconds": 300,
+  "visible_order_count": 52
+}

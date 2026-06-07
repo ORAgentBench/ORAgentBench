@@ -1,0 +1,13 @@
+gate_id,terminal,concourse,x_coord,max_aircraft_class,allow_domestic,allow_schengen,allow_international,handler_id,walk_to_security,walk_to_baggage,taxi_in_minutes,taxi_out_minutes
+G_A1,T1,A,0,1,1,1,0,H_T1_LOCAL,7,8,5,6
+G_A2,T1,A,1,1,1,1,0,H_T1_LOCAL,8,8,5,6
+G_A3,T1,B,2,2,1,1,1,H_T1_HEAVY,6,6,5,6
+G_A4,T1,B,3,2,1,1,1,H_T1_HEAVY,11,11,6,7
+G_B1,T2,C,6,1,1,1,0,H_T2_LOCAL,7,9,5,6
+G_B2,T2,C,7,1,1,1,0,H_T2_LOCAL,8,9,5,6
+G_B3,T2,D,8,2,1,1,1,H_T2_HEAVY,6,7,6,7
+G_B4,T2,D,9,2,1,1,1,H_T2_HEAVY,11,12,7,8
+G_C1,T1,E,4,2,1,1,1,H_T1_HEAVY,9,7,7,8
+G_C2,T1,E,5,1,1,1,0,H_T1_LOCAL,10,8,6,7
+G_D1,T2,F,10,2,1,1,1,H_T2_HEAVY,9,7,7,8
+G_D2,T2,F,11,1,1,1,0,H_T2_LOCAL,10,9,6,7

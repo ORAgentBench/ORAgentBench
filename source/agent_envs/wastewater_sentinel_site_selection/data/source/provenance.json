@@ -1,0 +1,34 @@
+{
+  "task": "wastewater_sentinel_site_selection",
+  "snapshot_date": "2026-05-22",
+  "source_papers": [
+    {
+      "title": "Optimal selection of monitoring sites in cities for SARS-CoV-2 surveillance in sewage networks",
+      "year": "2021",
+      "venue": "Environment International",
+      "doi": "10.1016/j.envint.2021.106768",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0160412021003937",
+      "retained_structure": "sampling location selection in sewer networks with population coverage and overlap concerns",
+      "adaptation": "converted from deterministic SARS-CoV-2 graph selection to a stochastic multi-pathogen sentinel site knapsack/covering problem with lab, field, equity, and robust scenario rules"
+    },
+    {
+      "title": "Optimal Selection of Sampling Points for Detecting SARS-CoV-2 RNA in Sewer System Using NSGA-II Algorithm",
+      "year": "2023",
+      "venue": "Water",
+      "doi": "10.3390/w15234076",
+      "url": "https://www.mdpi.com/2073-4441/15/23/4076",
+      "retained_structure": "scenario-based fate/transport signal and sampling point combination selection",
+      "adaptation": "replaced hydraulic SWMM trajectories with frozen scenario risk/signal tables and exact MIP-verifiable covering constraints"
+    },
+    {
+      "title": "SARS-CoV-2 wastewater surveillance testing guide for public health laboratories",
+      "year": "2022",
+      "publisher": "APHL/CDC",
+      "url": "https://stacks.cdc.gov/view/cdc/117452",
+      "retained_structure": "lab capacity, QA, and strategic sampling motivation",
+      "adaptation": "used to motivate realistic laboratory throughput, sampler method, and reporting-quality constraints"
+    }
+  ],
+  "data_generation": "Generated with seed 20260523: 144 candidate sampling sites, 68 census tracts, 20 outbreak scenarios, sparse site-tract coverage rows, district and trunk restrictions.",
+  "anti_memorization_changes": "The original COVID sewer sampling papers are transformed into a multi-pathogen public-health selection/covering task with robust floor, equity coverage, and sampler-method knapsack constraints."
+}

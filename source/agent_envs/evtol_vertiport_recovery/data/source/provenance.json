@@ -1,0 +1,33 @@
+{
+  "data_generation": "Distances, demand waves, energy use, grid limits, route closures, and noise quotas are synthetic but internally consistent; no live API or proprietary data is required.",
+  "primary_sources": [
+    {
+      "retained_structure": "simultaneous flight scheduling, rebalancing, charging policy, nonlinear charging pressure",
+      "title": "Integrating Flight and Charging Schedules in Urban Air Mobility",
+      "url": "https://its.berkeley.edu/publications/integrating-flight-and-charging-schedules-urban-air-mobility",
+      "year": 2024
+    },
+    {
+      "retained_structure": "multi-vertiport fleet states, vertiport capacity, weather route closures, aircraft downtime, fast heuristic motivation",
+      "title": "Graph Learning-based Fleet Scheduling for Urban Air Mobility under Operational Constraints, Varying Demand & Uncertainties",
+      "url": "https://arxiv.org/abs/2401.04851",
+      "year": 2024
+    },
+    {
+      "retained_structure": "noise exposure as an operational planning constraint and cost trade-off",
+      "title": "Planning eVTOL-based package delivery with community noise impact considerations",
+      "url": "https://doi.org/10.1016/j.tre.2024.103661",
+      "year": 2024
+    }
+  ],
+  "scale_reduction": "5 vertiports, 12 aircraft, 32 fifteen-minute slots, 49 passenger requests, 3 disruption scenarios, complete directed route table.",
+  "snapshot_date": "2026-05-17",
+  "source_type": "recent UAM/eVTOL optimization literature plus synthetic, fixed, anonymized metro-scale instance",
+  "task_name": "evtol_vertiport_recovery",
+  "hardening_layers": [
+    "coordinated request groups with all-or-none first-stage acceptance and scenario departure-spread limits",
+    "scenario-specific aircraft standby and inspection windows requiring idle location and minimum SOC",
+    "emergency reserve checkpoints for medical and airport recovery coverage",
+    "time-specific corridor metering controls layered on top of route-level corridor capacity"
+  ]
+}

@@ -1,0 +1,27 @@
+shelter_id,shelter_name,area_type,nearest_dry_node,demand_kg,priority,deadline_minutes
+H01,North clinic,dry,S01,24,critical,80
+H02,Community pantry,dry,S05,16,standard,140
+H03,Rail underpass camp,dry,S08,12,remote,110
+H04,Old town seniors,dry,S03,20,critical,95
+H05,South school,dry,S11,18,standard,155
+H06,Medical dormitory,dry,S12,15,critical,125
+H07,Market annex,dry,S05,11,standard,150
+H08,Levee workers,dry,S14,17,remote,135
+H09,North canal flats,flooded,,22,critical,95
+H10,Low river blocks,flooded,,28,critical,105
+H11,Mill island,flooded,,14,remote,125
+H12,East canal row,flooded,,18,standard,145
+H13,Ferry basin,flooded,,35,critical,120
+H14,Warehouse island,flooded,,26,standard,160
+H15,Temple backwater,flooded,,19,remote,155
+H16,Riverside towers,flooded,,31,critical,115
+H17,Levee bend,flooded,,12,remote,150
+H18,Pump station homes,flooded,,16,standard,130
+H19,South marsh,flooded,,21,remote,170
+H20,College flats,flooded,,13,standard,155
+H21,Outer east homes,flooded,,24,critical,145
+H22,Canal clinic annex,flooded,,9,critical,90
+H23,West embankment,flooded,,18,remote,150
+H24,Library basin,flooded,,20,standard,145
+H25,Northwest dry camp,dry,S08,10,standard,150
+H26,East interchange camp,dry,S14,13,remote,145

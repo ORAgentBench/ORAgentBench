@@ -1,0 +1,8 @@
+{
+  "task": "private_5g_small_cell_planning",
+  "source_type": "synthetic benchmark from realistic private 5G planning practice",
+  "inspiration": "Maximum covering location and small-cell deployment planning; data synthesized with deterministic coordinates and non-round costs/capacities.",
+  "snapshot_date": "2026-05-19",
+  "public_raw_data_in_harbor": false,
+  "scale": "16 candidate sites, 24 demand zones, sparse feasible coverage links"
+}

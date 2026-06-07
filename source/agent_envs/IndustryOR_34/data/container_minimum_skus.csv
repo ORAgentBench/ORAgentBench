@@ -1,0 +1,3 @@
+sku_id,min_units_per_used_container,applies_to_container_type,business_note
+D_DUNNAGE_CARTON,8,ALL,Every used container needs stabilizer cartons
+N_RETURN_CRATE,4,REEFER,Reefers need reusable crates to protect return telemetry kits

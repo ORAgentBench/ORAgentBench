@@ -1,0 +1,16 @@
+{
+  "planning_days": 5,
+  "spillover_nights": 8,
+  "first_case_setup_minutes": 15,
+  "turnover_minutes": 25,
+  "overtime_cost_per_minute": 18.0,
+  "idle_cost_per_minute": 3.0,
+  "ward_overflow_cost_per_bed_night": 950.0,
+  "icu_overflow_cost_per_bed_night": 3200.0,
+  "pacu_bucket_minutes": 60,
+  "pacu_overflow_cost_per_bed_hour": 650.0,
+  "max_planned_overtime_minutes": 120,
+  "tail_risk_alpha": 0.75,
+  "tail_risk_weight": 0.35,
+  "tardiness_cost_per_priority_day": 180.0
+}

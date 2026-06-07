@@ -1,0 +1,4 @@
+customs_window,max_used_containers,max_weight_tons,business_note
+AM,5,205,Early gate can process at most three loaded containers before noon
+PM,6,250,Afternoon gate has four truck slots
+DG,3,160,Dangerous-goods convoy is a single supervised move

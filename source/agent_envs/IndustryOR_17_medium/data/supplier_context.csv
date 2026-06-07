@@ -1,0 +1,3 @@
+payload_type,staging_supplier,lead_time_hours,repack_buffer_units,context_note
+HEAVY_REPAIR,Northwest Field Depot,18,2,Procurement context only; stock table carries hard stock
+LIGHT_REPAIR,Cascadia Mobile Stores,12,3,Procurement context only; stock table carries hard stock

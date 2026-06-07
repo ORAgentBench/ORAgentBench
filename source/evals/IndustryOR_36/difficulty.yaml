@@ -1,0 +1,12 @@
+task: IndustryOR_36
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 2
+  total: 14
+  level: L4
+  band: medium
+rationale: "CBD VRPTW with 20 customers and five vehicles couples route arcs, appointment choice, traffic-period travel and closures, pickup-delivery load propagation, distance limits, dock capacity, zone eligibility, driver breaks, escort precedence, and route conflicts."

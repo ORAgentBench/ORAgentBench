@@ -1,0 +1,55 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 16248.881466129165,
+    "total_cost": 16248.881466129165
+  },
+  "generated_at": "2026-05-19T16:31:08.428438+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 16248.881466129165,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/fuel_tanker_compartment_routing_reference_solution.json",
+  "solver_summary": {
+    "best_bound": null,
+    "candidate_count": 49,
+    "elapsed_seconds": 0.1381,
+    "evaluation": {
+      "feasible": true,
+      "served_orders": 51,
+      "total_cost": 16248.881466129165,
+      "total_distance_km": 881.106862848434,
+      "total_hazmat_surcharge": 4223.235677148107,
+      "total_late_penalty": 0.0,
+      "total_shortfall_penalty": 0.0,
+      "trip_count": 11
+    },
+    "failed_candidate_count": 7,
+    "method": "multi-candidate district sweep with exact per-trip compartment assignment, bay cleanout scheduling, vehicle-swap and route-consolidation neighborhoods, and intra-trip route ordering",
+    "objective": 16248.881466129165,
+    "route_signature": [
+      "T02_1:S03-S02-S01",
+      "T01_1:S09-S27-S28",
+      "T10_1:S14-S15-S16",
+      "T03_1:S24-S25-S26",
+      "T10_2:S18-S17",
+      "T04_1:S23-S10-S04-S08",
+      "T11_1:S31-S32",
+      "T01_2:S05-S07-S06",
+      "T02_2:S11-S12-S13",
+      "T09_1:S21-S20-S22",
+      "T05_1:S30-S19-S29"
+    ],
+    "route_variant_count": 13,
+    "solution_path": "reference_solutions/fuel_tanker_compartment_routing_reference_solution.json",
+    "task_name": "fuel_tanker_compartment_routing",
+    "total_cost": 16248.881466129165
+  },
+  "task_name": "fuel_tanker_compartment_routing",
+  "time_limit_seconds": 300.0
+}

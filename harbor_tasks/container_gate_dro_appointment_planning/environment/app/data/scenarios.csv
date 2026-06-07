@@ -1,0 +1,10 @@
+scenario_id,probability,gate_multiplier,description
+SC_BASE,0.16,1.0,Nominal vessel exchange and routine gate staffing
+SC_MORNING_SURGE,0.12,0.94,Early drayage surge plus two vessel gangs competing for import rows
+SC_RAIL_CUTOFF,0.11,0.97,Rail cutoff compression for export stacks
+SC_REEFER_WAVE,0.1,0.93,Reefer documentation wave and inspection slowdown
+SC_CRANE_OUTAGE,0.1,0.88,Short crane outage in one import block and late lunch relief
+SC_CITY_CURFEW,0.13,0.86,City traffic management reduces gate lanes after lunch
+SC_HAZMAT_HOLD,0.08,0.9,Hazmat checks occupy the south import row
+SC_STACK_IMBALANCE,0.1,0.92,Vessel discharge imbalance shifts yard block productivity
+SC_CUSTOMS_BACKLOG,0.1,0.89,Customs exam backlog consumes inspection pads and slows late import pickups

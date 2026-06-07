@@ -1,0 +1,4 @@
+product_id,description,inventory_holding_multiplier,shortage_penalty_multiplier
+BINDER_STD,standard cementitious binder,1.00,1.00
+BINDER_LOWCO2,low-carbon blended binder,1.08,1.18
+BINDER_FASTSET,rapid-setting high-early-strength binder,1.14,1.32

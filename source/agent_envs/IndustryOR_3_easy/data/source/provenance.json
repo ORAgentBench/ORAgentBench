@@ -1,0 +1,18 @@
+{
+  "parent_task": "IndustryOR_3",
+  "source_dataset": "data/IndustryOR_fixedV2.jsonl",
+  "source_record_id": 3,
+  "variant": "easy_plus",
+  "preserved_core": "foldable-table production, outsourcing, sales fulfillment, and ending inventory profit planning",
+  "simplifications": [
+    "single month instead of a 12-month horizon",
+    "one aggregate plant with fixed labor capacity instead of workforce decisions",
+    "no multi-period setup, workforce, backorder, or service-window decisions",
+    "two channels and three SKUs with compact public tables"
+  ],
+  "hardening_layers": [
+    "shared material pools for internal production",
+    "aggregate outsourcing cap plus supplier minimum order and batch multiple rules",
+    "channel-product minimum sales commitments"
+  ]
+}

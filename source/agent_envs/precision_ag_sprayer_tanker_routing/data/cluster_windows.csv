@@ -1,0 +1,5 @@
+cluster_id,field_ids,max_elapsed_min
+north_rust_block,F01|F02|F03|F04|F05|F25|F26|F27,515.0
+south_blight_block,F09|F10|F11|F12|F13|F28|F29|F30,625.0
+east_mite_block,F17|F18|F19|F20|F21|F31|F32|F33,565.0
+east_rust_block,F22|F23|F24|F34|F35|F36,470.0

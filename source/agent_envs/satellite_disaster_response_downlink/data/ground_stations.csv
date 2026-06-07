@@ -1,0 +1,5 @@
+ground_station,region,antenna_count,emergency_priority
+GS_ALASKA,north,2,1
+GS_HAWAII,pacific,1,1
+GS_CHILE,south,2,0
+GS_SWEDEN,europe,1,0

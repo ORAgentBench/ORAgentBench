@@ -1,0 +1,4 @@
+skill_id,period,min_consecutive_assignments,max_consecutive_assignments,rule_note
+,Day,1,6,Original W7-01 period rule: consecutive assignments in the Day period must form runs between 1 and 6 days regardless of skill.
+,Early,1,6,Original W7-01 period rule: consecutive assignments in the Early period must form runs between 1 and 6 days regardless of skill.
+,Late,1,2,Original W7-01 period rule: consecutive assignments in the Late period must form runs between 1 and 2 days regardless of skill.

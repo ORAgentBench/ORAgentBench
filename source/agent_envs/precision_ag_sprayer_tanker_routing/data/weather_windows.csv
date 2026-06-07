@@ -1,0 +1,10 @@
+weather_zone,mix_id,open_min,close_min,condition
+Z_NORTH,MIX_A,380,724,calm morning copper window
+Z_NORTH,MIX_A,758,910,late morning backup copper window
+Z_WEST,MIX_B,508,742,low-wind blight window
+Z_WEST,MIX_B,788,1005,afternoon blight window
+Z_SOUTH,MIX_B,382,746,south valley low-wind window
+Z_SOUTH,MIX_B,786,1010,post-gust blight window
+Z_SOUTH,MIX_C,720,1250,oil-safe humidity window
+Z_EAST,MIX_C,390,902,east mite oil window
+Z_EAST_RUST,MIX_A,530,1175,east copper rust window

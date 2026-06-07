@@ -1,0 +1,7 @@
+hub_id,site_name,region,fixed_cost,fixed_emission_kg,capacity_packs,min_throughput_if_open,handling_cost_per_pack,handling_emission_kg_per_pack,nmc_certified
+C01,North Ridge,north,38200,2680.0,524.5,128.0,7.35,1.10,1
+C02,Portside,north,34750,2415.0,456.2,112.0,6.92,1.34,1
+C03,Midvale,central,31840,2190.0,397.4,96.0,6.68,1.22,0
+C04,South Gate,south,37160,2525.0,488.6,118.0,7.08,1.18,1
+C05,West Yard,west,28970,2010.0,366.8,82.0,6.41,1.47,0
+C06,Intermodal West,west,33420,2285.0,537.6,104.0,6.83,1.29,1

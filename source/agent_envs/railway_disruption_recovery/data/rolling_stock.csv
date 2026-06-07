@@ -1,0 +1,8 @@
+rolling_stock_id,initial_station,ready_time,capacity,min_turn_minutes
+RS1,W0,0,340,12
+RS2,E2,0,300,12
+RS3,W0,0,280,10
+RS4,C1,30,220,10
+RS5,W0,40,220,10
+RS6,E2,40,260,10
+RS7,W0,70,360,14

@@ -1,0 +1,8 @@
+grade_id,min_brightness,min_strength,max_ash_pct,max_stickies_ppm,min_recycled_share,max_recycled_share,shortfall_penalty_per_tonne,inventory_cost_per_tonne_week,target_final_inventory_tonnes
+KRAFT_LINER,52.0,70.0,14.5,42.0,0.68,0.96,42.0,28.0,31.5
+FLUTING_MEDIUM,45.0,58.0,18.5,58.0,0.78,1.0,31.5,21.0,25.0
+WHITE_TOP_LINER,72.0,68.0,12.0,30.0,0.42,0.86,78.0,45.0,39.5
+TISSUE_BASE,82.0,60.0,7.5,18.0,0.26,0.62,118.0,72.0,62.0
+COPY_PAPER,84.0,66.0,9.5,22.0,0.3,0.7,126.0,81.0,68.0
+MOLDED_FIBER,44.0,48.0,22.0,88.0,0.86,1.0,24.0,16.0,19.0
+TOWEL_STOCK,76.0,54.0,10.5,36.0,0.38,0.76,92.0,57.0,46.0

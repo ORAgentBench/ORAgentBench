@@ -1,0 +1,31 @@
+{
+  "task_id": "electric_medical_waste_lrp",
+  "source_anchor": {
+    "title": "Sustainable location-routing problem for medical waste management using electric vehicles",
+    "year": 2024,
+    "venue": "Sustainable Cities and Society",
+    "doi": "10.1016/j.scs.2024.105598",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2210670724004232"
+  },
+  "secondary_anchor": {
+    "title": "Adaptive Multi-Objective Algorithm for the Sustainable Electric Vehicle Routing Problem in Medical Waste Management",
+    "year": 2024,
+    "venue": "Transportation Research Record",
+    "doi": "10.1177/03611981231207096",
+    "url": "https://journals.sagepub.com/doi/full/10.1177/03611981231207096"
+  },
+  "retained_structure": [
+    "electric vehicle medical-waste collection routing",
+    "treatment facility selection and capacity",
+    "time windows and working duration",
+    "partial recharge amount decisions",
+    "load-dependent energy consumption",
+    "infection-risk exposure while waste remains onboard",
+    "vehicle waste-class permit compatibility",
+    "facility dock receiving windows with event and kg limits",
+    "biosecure co-loading incompatibility between selected clinic pairs"
+  ],
+  "synthetic_data": "44 clinics, 8 EVs, 5 treatment facilities, 6 charging stations, complete directed travel-energy matrix with non-round deterministic values plus vehicle permit, receiving-window, and pickup-incompatibility rule tables.",
+  "snapshot_date": "2026-05-22",
+  "notes": "No real hospital identities are used; coordinates and quantities are deterministic synthetic values shaped to resemble an urban collection day."
+}

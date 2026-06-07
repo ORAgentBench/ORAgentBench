@@ -1,0 +1,20 @@
+{
+  "environment_name": "IndustryOR_3_easy",
+  "source_dataset": "data/IndustryOR_fixedV2.jsonl",
+  "source_record_id": 3,
+  "variant": "easy",
+  "planning_scope": "single_month",
+  "regular_labor_cost_per_hour": 30,
+  "labor_capacity_hours": 14500,
+  "warehouse_capacity_units": 6500,
+  "outsourcing_total_units_cap": 5600,
+  "feasibility_tolerance": 1e-05,
+  "solver_mip_gap": 0.0005,
+  "objective_sense": "maximize_net_profit",
+  "solution_columns": [
+    "variable",
+    "product",
+    "channel",
+    "quantity"
+  ]
+}

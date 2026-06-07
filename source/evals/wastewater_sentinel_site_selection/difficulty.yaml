@@ -1,0 +1,12 @@
+task: wastewater_sentinel_site_selection
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 2
+  total: 12
+  level: L4
+  band: medium
+rationale: "Stochastic robust wastewater sentinel-site selection MIP with 144 candidate sites, 68 tracts, 1870 coverage links, 20 scenarios, sampler-method and sample-count decisions, budget/lab/field constraints, adjacency and trunk conflicts, equity, facility alerts, and robust coverage floors."

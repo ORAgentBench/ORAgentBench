@@ -1,0 +1,12 @@
+task: clinical_trial_site_portfolio_selection
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 3
+  problem_understanding: 2
+  total: 14
+  level: L4
+  band: medium
+rationale: "Stochastic robust site-tier portfolio MIP over 340 sites, 140 cohorts, 6800 enrollment links, and 28 scenarios with country and region caps, tier eligibility, budgets, quality, cold-chain, conflicts, equity floors, and a weakest-scenario enrollment reward."

@@ -1,0 +1,18 @@
+{
+  "downlink_cost_per_gb": 1.8,
+  "late_penalty_per_slot": 7.0,
+  "max_observations_per_satellite": 14,
+  "minimum_critical_delivery_fraction": 0.52,
+  "minimum_delivered_value_fraction": 0.42,
+  "minimum_regions_delivered_per_scenario": 3,
+  "observation_fixed_cost": 14.0,
+  "planning_horizon_slots": 24,
+  "quantity_tolerance": 1e-05,
+  "reserve_energy_kwh": 18.0,
+  "slot_minutes": 10,
+  "stereo_pair_bonus": 55.0,
+  "tail_risk_alpha": 0.8,
+  "tail_risk_weight": 0.28,
+  "thermal_rolling_window_slots": 4,
+  "unmet_critical_penalty": 95.0
+}

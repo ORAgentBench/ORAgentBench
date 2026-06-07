@@ -1,0 +1,6 @@
+scenario_id,scenario_probability,min_mission_probability,scenario_note
+BASELINE,0.4,0.135,Forecast holds near baseline
+RIDGE_ICING,0.22,0.085,Icing suppresses ridge and alpine sites
+COASTAL_GUST,0.16,0.075,Coastal gusts suppress coastal and harbor sites
+SMOKE_LOW_VIS,0.12,0.065,Smoke and low visibility reduce urban and river drops
+SECONDARY_SLIDE,0.1,0.055,Slides reduce east plateau and canyon access quality

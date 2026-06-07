@@ -1,0 +1,5 @@
+context_id,sku_id,container_type,observation
+Q1,A_EXPORT_KIT,DRY,Flat kits can travel ambient if cushion inserts are loaded nearby
+Q2,F_CHILLED_GEL,REEFER,Temperature logger must be active before gate-in
+Q3,E_LITHIUM_PACK,DG_DRY,Lithium labels and liner photos are checked at booking close
+Q4,B_MOTOR_CORE,DRY,Motor-core stacks should be mixed with lighter goods for axle balance

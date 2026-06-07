@@ -1,0 +1,4 @@
+product_id,name,unit,shortage_penalty_per_kl,emergency_cost_per_kl,holding_cost_station_per_kl_day,holding_cost_depot_per_kl_day,carbon_cost_per_kg
+E10,regular gasoline E10,kiloliters,1850,980,3.7,2.4,0.058
+ULSD,ultra-low sulfur diesel,kiloliters,2340,1095,4.2,2.7,0.062
+JET_A,jet A / emergency aviation fuel,kiloliters,3120,1375,5.8,3.4,0.071

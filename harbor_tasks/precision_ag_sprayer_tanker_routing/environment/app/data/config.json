@@ -1,0 +1,22 @@
+{
+  "depot_id": "DEPOT",
+  "depot_lat": 45.3186,
+  "depot_lon": -122.9731,
+  "shift_start_min": 360,
+  "shift_end_min": 1110,
+  "road_factor": 1.29,
+  "sprayer_travel_cost_per_km": 7.4,
+  "tender_travel_cost_per_km": 5.9,
+  "tender_reload_fixed_cost": 62.0,
+  "spray_setup_cost_per_field": 18.0,
+  "wait_cost_per_min": 3.6,
+  "late_penalty_per_priority_min": 5.2,
+  "under_ideal_penalty_per_priority_liter": 1.85,
+  "spray_fixed_setup_min": 7.5,
+  "sync_setup_min": 4.0,
+  "pad_turnover_min": 6.5,
+  "sprayer_refill_rate_lpm": 76.0,
+  "tender_depot_reload_rate_lpm": 118.0,
+  "sync_tolerance_min": 2.0,
+  "feasibility_tolerance": 0.001
+}

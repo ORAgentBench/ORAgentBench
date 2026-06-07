@@ -1,0 +1,4 @@
+material_id,material_name,context_note
+ALLOY,Aluminum alloy billets,Shared machined material
+POLYMER,Polymer inserts,Used by light and sterile products
+CLEAN_PACK,Clean-room packaging kits,Used by sterile and premium products

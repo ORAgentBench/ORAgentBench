@@ -1,0 +1,5 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "lateness_cost_per_priority_slot": 4.7,
+  "walk_cost_per_package_minute": 0.041
+}

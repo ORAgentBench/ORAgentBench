@@ -1,0 +1,12 @@
+task: air_cargo_stochastic_order_allocation
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 2
+  total: 12
+  level: L4
+  band: medium
+rationale: "Scenario-based air-cargo booking assignment uses binary order-aircraft decisions with route, cold-chain, hazmat, widebody, ramp-team, scenario capacity, service-floor, carbon-overage, and tail-risk coupling in a compact stochastic MIP."

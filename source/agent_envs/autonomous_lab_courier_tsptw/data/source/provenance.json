@@ -1,0 +1,6 @@
+{
+  "data_policy": "All records are deterministic synthetic planning data with non-round windows, service durations, and travel times.",
+  "retained_structure": "single courier tour, service times, asymmetric travel times, stop time windows, depot return deadline",
+  "scenario": "Synthetic fixed snapshot inspired by autonomous hospital campus courier routing with time windows.",
+  "snapshot_date": "2026-05-19"
+}

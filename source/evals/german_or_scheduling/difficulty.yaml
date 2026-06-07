@@ -1,0 +1,12 @@
+task: german_or_scheduling
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 1
+  data_scale: 2
+  problem_understanding: 2
+  total: 12
+  level: L4
+  band: medium
+rationale: "Weekly OR scheduling over 66 cases with option-generated day-room-start decisions, room/team/anesthesia/equipment/PACU capacity, protected windows, contamination sequencing, paired cases, and deferral logic; a careful direct MIP is the intended path."

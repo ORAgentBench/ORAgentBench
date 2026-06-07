@@ -1,0 +1,8 @@
+{
+  "task": "second_life_battery_pack_assembly",
+  "source_type": "synthetic benchmark from realistic operational planning practice",
+  "inspiration": "Second-life battery pack assembly from screened EV cell lots with chemistry matching, line-family setup, scarce cells, and average quality thresholds.",
+  "snapshot_date": "2026-05-19",
+  "public_raw_data_in_harbor": false,
+  "scale": "3 lines, 12 orders, 14 cell lots, 27 line-family pairs, 70 lot-order pairs"
+}

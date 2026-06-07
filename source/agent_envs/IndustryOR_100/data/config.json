@@ -1,0 +1,15 @@
+{
+  "task_name": "IndustryOR_100",
+  "origin_node": "A",
+  "service_node": "C",
+  "destination_node": "E",
+  "objective": "maximize_weighted_primary_bottleneck_score",
+  "primary_path_type": "primary",
+  "backup_path_type": "backup",
+  "shared_capacity_utilization_limit": 0.92,
+  "outage_capacity_utilization_limit": 1.0,
+  "single_risk_group_outage_test": true,
+  "forbid_primary_backup_shared_links": true,
+  "forbid_primary_backup_shared_risk_groups": true,
+  "feasibility_tolerance": 0.000001
+}

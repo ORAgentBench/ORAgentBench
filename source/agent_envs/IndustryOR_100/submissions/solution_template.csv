@@ -1,0 +1,2 @@
+service_id,path_type,sequence,link_id,slot_id
+TRADE_FEED,primary,1,L17,S_GOLD

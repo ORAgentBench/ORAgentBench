@@ -1,0 +1,5 @@
+pool_id,hour_start,hour_end,max_cranes,note
+GLOBAL,0,36,9,total quay-crane fleet
+NORTH,0,36,5,north rail segment
+CENTRAL,0,36,4,central rail segment
+SOUTH,0,36,5,south rail segment

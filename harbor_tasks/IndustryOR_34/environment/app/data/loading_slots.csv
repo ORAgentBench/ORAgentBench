@@ -1,0 +1,15 @@
+slot_id,period_id,bay_id,sequence,customs_window,allowed_container_types,allows_dg,reefer_plug_available,max_loaded_weight_tons,slot_cost,business_note
+AM1_B1,AM1,BAY_1,1,AM,DRY|REEFER,0,0,58,140,Early AM bay
+AM1_B2,AM1,BAY_2,1,AM,DRY|REEFER,0,0,60,145,Second early AM bay
+AM1_B3,AM1,BAY_3,1,AM,DRY,0,0,60,150,Third AM dry bay
+AM2_B1,AM2,BAY_1,2,AM,DRY|REEFER,0,1,50,180,AM reefer plug bay
+AM2_B2,AM2,BAY_2,2,AM,DRY|REEFER,0,1,50,185,Second AM plug bay
+PM1_B1,PM1,BAY_1,3,PM,DRY|REEFER,0,0,62,95,PM general bay
+PM1_B2,PM1,BAY_2,3,PM,DRY|REEFER,0,0,62,90,PM general bay
+PM1_B3,PM1,BAY_3,3,PM,DRY,0,0,62,105,PM dry bay
+PM2_B1,PM2,BAY_1,4,PM,DRY|REEFER,0,1,52,130,PM reefer plug
+PM2_B2,PM2,BAY_2,4,PM,DRY|REEFER,0,1,52,135,Second PM reefer plug
+PM2_B3,PM2,BAY_3,4,PM,DRY,0,0,62,120,Late PM dry
+DG1_B3,DG1,BAY_3,3,DG,DG_DRY,1,0,58,240,Supervised DG bay
+DG2_B3,DG2,BAY_3,4,DG,DG_DRY,1,0,58,260,Late DG escort bay
+DG3_B3,DG3,BAY_3,5,DG,DG_DRY,1,0,58,285,Final DG convoy bay

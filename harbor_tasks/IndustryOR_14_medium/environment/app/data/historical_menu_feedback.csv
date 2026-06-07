@@ -1,0 +1,15 @@
+day_type,ingredient_id,last_month_acceptance_score,leftover_risk,context_note
+weekday,CHICKEN,0.94,low,Historical context for planners; not a hard rule
+weekday,SALMON,0.88,medium,Historical context for planners; not a hard rule
+weekday,TOFU,0.79,medium,Historical context for planners; not a hard rule
+weekday,LENTILS,0.82,low,Historical context for planners; not a hard rule
+weekday,EGG,0.76,medium,Historical context for planners; not a hard rule
+weekday,TURKEY,0.86,low,Historical context for planners; not a hard rule
+weekday,BROCCOLI,0.81,medium,Historical context for planners; not a hard rule
+weekday,CARROTS,0.83,low,Historical context for planners; not a hard rule
+weekday,SPINACH,0.74,medium,Historical context for planners; not a hard rule
+weekday,BELL_PEPPER,0.77,medium,Historical context for planners; not a hard rule
+weekday,MUSHROOMS,0.72,high,Historical context for planners; not a hard rule
+weekday,ZUCCHINI,0.70,medium,Historical context for planners; not a hard rule
+weekday,PEAS,0.84,low,Historical context for planners; not a hard rule
+weekday,SWEET_POTATO,0.89,low,Historical context for planners; not a hard rule

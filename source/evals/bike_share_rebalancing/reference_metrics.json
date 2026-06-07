@@ -1,0 +1,115 @@
+{
+  "best_bound": 1049.9147368421054,
+  "best_bound_source": "bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "score": 1629.3
+  },
+  "generated_at": "2026-05-16T14:04:17.691060+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 1629.3,
+  "reference_objective_source": "score",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/bike_share_rebalancing_reference_solution.csv",
+  "solver_summary": {
+    "bound": 1049.9147368421054,
+    "evaluation": {
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective_terms": {
+        "classic_shortage": 0.0,
+        "classic_surplus": 0.0,
+        "dispatch": 155.0,
+        "ebike_shortage": 0.0,
+        "ebike_surplus": 0.0,
+        "handling": 327.2,
+        "travel": 1147.1
+      },
+      "score": 1629.3,
+      "station_final_inventory": {
+        "S001": {
+          "classic": 16.0,
+          "ebike": 6.0
+        },
+        "S002": {
+          "classic": 15.0,
+          "ebike": 3.0
+        },
+        "S003": {
+          "classic": 14.0,
+          "ebike": 5.0
+        },
+        "S004": {
+          "classic": 14.0,
+          "ebike": 2.0
+        },
+        "S005": {
+          "classic": 20.0,
+          "ebike": 3.0
+        },
+        "S006": {
+          "classic": 17.0,
+          "ebike": 5.0
+        },
+        "S007": {
+          "classic": 13.0,
+          "ebike": 6.0
+        },
+        "S008": {
+          "classic": 10.0,
+          "ebike": 1.0
+        },
+        "S009": {
+          "classic": 12.0,
+          "ebike": 2.0
+        },
+        "S010": {
+          "classic": 14.0,
+          "ebike": 6.0
+        },
+        "S011": {
+          "classic": 15.0,
+          "ebike": 3.0
+        },
+        "S012": {
+          "classic": 13.0,
+          "ebike": 5.0
+        },
+        "S013": {
+          "classic": 16.0,
+          "ebike": 8.0
+        },
+        "S014": {
+          "classic": 13.0,
+          "ebike": 3.0
+        },
+        "S015": {
+          "classic": 12.0,
+          "ebike": 6.0
+        },
+        "S016": {
+          "classic": 13.0,
+          "ebike": 2.0
+        }
+      },
+      "total_stops": 16,
+      "used_vehicles": 2
+    },
+    "mip_gap": 0.5518402998138192,
+    "model_size": {
+      "binary_variables": 927,
+      "constraints": 5560,
+      "integer_variables": 192,
+      "variables": 1407
+    },
+    "objective": 1629.3,
+    "solution_path": "/private/tmp/oragentbench_reference_solutions/bike_share_rebalancing_reference_solution.csv",
+    "status": 9
+  },
+  "task_name": "bike_share_rebalancing",
+  "time_limit_seconds": 300.0
+}

@@ -1,0 +1,4 @@
+aircraft_id,first_period_id,second_period_id,max_combined_trips,reason
+CARGO_HAWK,P2,P3,4,Heavy aircraft inspection between main and evening windows
+SWIFT_MEDIC,P3,P4,4,Night visual flight fatigue limit
+GUARDIAN,P2,P4,3,Backup crew duty-day limit

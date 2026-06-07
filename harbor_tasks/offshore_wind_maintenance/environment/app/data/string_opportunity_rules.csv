@@ -1,0 +1,3 @@
+rule_id,anchor_task_id,string_id,eligible_task_types,credit_per_task,max_credit_tasks,notes
+STR_C_CABLE,WO_005,C,corrective;preventive,650,2,cable repair lockout lets nearby C-string work share access controls
+STR_D_EXPORT,WO_008,D,corrective;preventive,850,2,export-string cable isolation creates a same-day opportunity window

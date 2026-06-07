@@ -1,0 +1,9 @@
+terminal_id,base_transfer_minutes,reefer_extra_minutes,hazmat_extra_minutes,transfer_cost_per_teu
+RDM,90,20,25,52
+ANT,80,20,30,48
+DUI,120,25,35,62
+KOL,75,0,25,46
+MAN,95,25,0,50
+STR,85,20,0,44
+BAS,70,15,20,45
+ZEE,95,20,25,49

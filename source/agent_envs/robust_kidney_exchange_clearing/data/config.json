@@ -1,0 +1,19 @@
+{
+  "candidate_successor_limit": 18,
+  "chain_break_penalty": 38.0,
+  "chain_links_per_day": 2,
+  "chain_max_length": 3,
+  "cycle_cancel_penalty": 85.0,
+  "cycle_max_length": 3,
+  "embedded_two_cycle_bonus": 18.0,
+  "highly_sensitized_cpra": 85,
+  "max_active_chains": 7,
+  "max_candidate_structures": 36000,
+  "min_highly_sensitized_transplants": 7,
+  "min_pediatric_transplants": 6,
+  "mip_gap": 0.0005,
+  "risky_crossmatch_threshold": 68,
+  "tail_risk_weight": 0.34,
+  "time_limit_seconds": 300,
+  "travel_cost_per_hour": 5.5
+}

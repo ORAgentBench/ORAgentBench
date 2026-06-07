@@ -1,0 +1,6 @@
+group_id,window_slots,max_volume_ml,description
+central_pumps,4,43.6,electrical feeder thermal limit for the central pump pair
+south_outfall,5,82.4,tide gate and downstream channel rolling release limit
+east_outfall,5,77.8,east feeder and outfall rolling release limit
+central_relief,3,21.7,combined-sewer relief channel rolling limit
+north_gravity,6,66.2,inspection crew and trunk-sewer rolling workload limit

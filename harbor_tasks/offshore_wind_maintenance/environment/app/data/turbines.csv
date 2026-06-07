@@ -1,0 +1,13 @@
+turbine_id,string_id,distance_nm,rated_mw,priority_zone
+T01,A,18,8.0,north
+T02,A,20,8.0,north
+T03,B,24,8.0,north-east
+T04,B,27,8.0,central
+T05,C,31,8.0,cable-risk
+T06,C,34,8.0,south
+T07,D,37,8.0,south
+T08,D,40,8.0,export-cable
+T09,E,43,8.0,far-east
+T10,E,45,8.0,far-east
+T11,F,48,8.0,export-buffer
+T12,F,51,8.0,export-buffer

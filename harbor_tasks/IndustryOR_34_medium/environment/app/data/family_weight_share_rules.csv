@@ -1,0 +1,3 @@
+sku_family,max_weight_share,applies_to_container_type,business_note
+heavy_core,0.70,ALL,Heavy motor cores may not exceed 70 percent of any used container's loaded weight
+dangerous_goods,0.86,DG_DRY,Dangerous goods need enough inert cargo or dunnage in the approved box

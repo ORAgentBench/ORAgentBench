@@ -1,0 +1,9 @@
+{
+  "cvar_alpha": 0.84,
+  "description": "Synthetic but realistic 2026 bunker-procurement LP instance derived from maritime decarbonization sources.",
+  "feasibility_tolerance": 0.0001,
+  "fleet_min_renewable_energy_share": 0.182,
+  "ghg_intensity_limit_g_per_mj": 64.2,
+  "risk_weight": 0.18,
+  "shore_power_ghg_g_per_mj": 38.0
+}

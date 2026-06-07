@@ -1,0 +1,4 @@
+product_id,sales_price,labor_hours,unit_cost,holding_cost,initial_inventory,max_production,outsource_cost,max_outsource,warehouse_space_units,min_fill_rate
+TRUCK_CLASSIC,68,0.58,31,1.65,180,1800,48,500,1.0,0.9
+PLANE_GLIDER,82,0.64,36,1.85,160,1600,57,460,1.1,0.88
+BOAT_RESCUE,90,0.74,42,2.05,140,1400,64,400,1.28,0.86

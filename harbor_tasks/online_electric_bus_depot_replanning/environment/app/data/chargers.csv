@@ -1,0 +1,9 @@
+charger_id,charger_type,feeder,power_kw,setup_min
+F1A,fast,north,150,6
+F1B,fast,north,150,6
+F2A,fast,south,150,6
+F2B,fast,south,150,6
+S1,standard,north,82,4
+S2,standard,south,82,4
+S3,standard,north,68,4
+S4,standard,south,68,4

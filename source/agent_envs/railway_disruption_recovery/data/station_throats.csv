@@ -1,0 +1,15 @@
+station_id,side,route_group,min_route_gap_minutes
+W0,east,W0_EAST_THROAT,4
+W1,west,W1_WEST_THROAT,3
+W1,east,W1_EAST_THROAT,3
+C0,west,C0_WEST_THROAT,3
+C0,east,C0_EAST_THROAT,3
+C1,west,C1_WEST_THROAT,5
+C1,east,C1_EAST_THROAT,6
+C2,west,C2_WEST_THROAT,6
+C2,east,C2_EAST_THROAT,5
+E0,west,E0_WEST_THROAT,4
+E0,east,E0_EAST_THROAT,3
+E1,west,E1_WEST_THROAT,3
+E1,east,E1_EAST_THROAT,3
+E2,west,E2_WEST_THROAT,4

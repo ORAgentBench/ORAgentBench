@@ -1,0 +1,12 @@
+task: green_port_berth_planning
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 13
+  level: L4
+  band: medium
+rationale: "Candidate-pattern berth planning for 12 vessels with berth/start/crane/shore-power choices, hourly berth and crane capacities, connector buffers, yard-stage capacity, tug/tide windows, hazardous separation, and service commitments."

@@ -1,0 +1,15 @@
+{
+  "environment_name": "IndustryOR_6_easy",
+  "labor_capacity_hours": 12800,
+  "warehouse_capacity_units": 2800,
+  "feasibility_tolerance": 1e-05,
+  "solver_mip_gap": 0.0005,
+  "objective_sense": "minimize_total_cost",
+  "solution_columns": [
+    "variable",
+    "product",
+    "customer",
+    "material",
+    "quantity"
+  ]
+}

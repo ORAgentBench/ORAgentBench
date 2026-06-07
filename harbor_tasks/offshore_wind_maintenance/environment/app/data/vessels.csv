@@ -1,0 +1,4 @@
+vessel_id,vessel_name,base_port,technician_berths,deck_spare_units,two_day_fatigue_limit,notes
+CTV_A,North Sea CTV A,Port Alpha,8,8,9,fast crew-transfer vessel for standard turbine access
+CTV_B,Harbor CTV B,Port Alpha,6,6,8,smaller crew-transfer vessel with lower deck capacity
+SOV_1,Service Operation Vessel 1,Port Alpha,12,14,13,larger vessel with cable-team transfer capability

@@ -1,0 +1,15 @@
+sku_id,seed_label,sku_family,required_units,unit_weight_tons,pallet_positions,handling_cost_per_unit,temperature_class,hazmat,requires_liner,min_security_tier,business_note
+A_EXPORT_KIT,A,kit,150,0.5,0.25,2.1,AMBIENT,0,0,1,Flat-pack appliance kits from seed family A
+B_MOTOR_CORE,B,heavy_core,118,1.0,0.4,3.2,AMBIENT,0,0,1,Heavy motor cores from seed family B
+C_CUSHION_INSERT,C,cushion,220,0.4,0.3,1.35,AMBIENT,0,0,1,Cushion inserts that protect A kits
+D_DUNNAGE_CARTON,D,dunnage,155,0.22,0.12,0.55,AMBIENT,0,0,1,Dunnage cartons and stabilizers
+E_LITHIUM_PACK,E,dangerous_goods,54,0.65,0.22,4.8,AMBIENT,1,1,2,Regulated lithium service packs
+F_CHILLED_GEL,F,cold_chain,90,0.3,0.24,2.75,CHILLED,0,1,1,Chilled gel kits for launch displays
+G_PREMIUM_BOARD,G,electronics,76,0.42,0.18,3.4,AMBIENT,0,1,2,Premium control boards
+H_DOC_SAMPLE,H,documentation,60,0.08,0.04,0.35,AMBIENT,0,0,1,Physical sample cartons for customs files
+I_SOLAR_INVERTER,I,heavy_core,66,0.82,0.32,3.65,AMBIENT,0,1,2,High-value inverter cartons requiring linered boxes
+J_FRAGILE_GLASS,J,fragile,72,0.28,0.2,2.45,AMBIENT,0,1,2,Fragile display glass requiring liner and security
+K_SERVICE_TOOLKIT,K,kit,84,0.36,0.16,1.95,AMBIENT,0,0,1,Field service accessory kits
+L_MED_DEVICE,L,cold_chain,42,0.55,0.3,4.1,CHILLED,0,1,2,Temperature-sensitive medical-device crates
+M_BATTERY_MODULE,M,dangerous_goods,32,0.9,0.28,5.2,AMBIENT,1,1,2,DG battery modules for service centers
+N_RETURN_CRATE,N,dunnage,95,0.18,0.1,0.7,AMBIENT,0,0,1,Reusable return crates for importer receiving

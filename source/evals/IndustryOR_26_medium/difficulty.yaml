@@ -1,0 +1,12 @@
+task: IndustryOR_26_medium
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 1
+  data_scale: 1
+  problem_understanding: 1
+  total: 7
+  level: L2
+  band: easy
+rationale: "Weekly template-count staffing model with derived coverage, role-skill contributions, handoff, lead-continuity, night-recovery, contract, budget, and relief-share rules over moderate public tables; it remains a direct integer covering formulation."

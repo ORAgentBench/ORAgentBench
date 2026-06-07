@@ -1,0 +1,4 @@
+product_id,description,hold_cost_per_ton_week,shortage_penalty_per_ton,strategic_shortage_penalty_per_ton
+V_MRNA,ultra-cold mRNA adult vaccine,1.72,430,760
+V_VECTOR,2-8C vector vaccine,1.16,310,520
+V_PED,pediatric formulation,2.04,540,830

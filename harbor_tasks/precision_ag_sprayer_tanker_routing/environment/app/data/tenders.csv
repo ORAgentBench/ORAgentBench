@@ -1,0 +1,4 @@
+tender_id,capacity_liters,shift_start_min,shift_end_min,speed_kmph,refill_rate_lpm,depot_reload_rate_lpm,access_class
+TN01,3260,350,1120,43.5,92.0,126.0,all
+TN02,3040,350,1165,41.8,86.0,121.0,all
+TN03,2925,355,1165,42.6,88.0,123.0,light

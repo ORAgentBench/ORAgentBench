@@ -1,0 +1,8 @@
+lot_id,mill,raw_length_mm,trim_allowance_mm,kerf_mm,max_remnant_mm,available_pipes,min_release_pipes,base_cost,grade_score,galvanized_cert,precision_cert,load_unload_minutes,setup_calibration_minutes
+LOT_A,Anshan North,1853,14,4.0,96,59,7,103.65,2,1,1,1.82,7.6
+LOT_B,Baotou West,1846,13,4.0,90,51,6,100.80,1,0,1,1.76,6.9
+LOT_C,Tangshan Prime,1871,16,5.0,112,43,5,107.20,3,0,1,1.95,8.4
+LOT_D,Handan Galv,1834,12,4.0,84,38,6,102.40,2,1,0,1.88,7.1
+LOT_E,Rizhao Mixed,1862,15,4.5,104,40,5,105.10,2,1,1,1.90,7.9
+LOT_F,Maanshan Cert,1884,17,4.5,118,42,7,109.35,3,1,1,1.98,8.8
+LOT_G,Benxi Lean,1829,12,4.0,88,34,6,98.95,1,0,0,1.71,6.4

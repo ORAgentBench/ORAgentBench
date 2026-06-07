@@ -1,0 +1,14 @@
+scenario_id,base_id,zone_id,allowed,reason
+ALL,B03,Z11,0,hospital-roof approach conflicts with east trauma helicopter path
+ALL,B03,Z17,0,hospital-roof approach conflicts with east trauma helicopter path
+ALL,B10,Z18,0,midtown roof pad cannot cross west rail canyon below 90m
+ALL,B10,Z24,0,midtown roof pad cannot cross west rail canyon below 90m
+ALL,B08,Z04,0,harbor pad cannot clear northern hospital heliport shelf
+ALL,B08,Z29,0,harbor pad cannot clear northern hospital heliport shelf
+S6,B06,Z18,0,temporary west corridor closure
+S6,B06,Z24,0,temporary west corridor closure
+S6,B08,Z24,0,temporary west corridor closure
+S6,B08,Z25,0,temporary west corridor closure
+S2,B03,Z30,0,low-ceiling east approach restriction
+S4,B10,Z06,0,downtown event temporary flight restriction
+S4,B10,Z13,0,downtown event temporary flight restriction

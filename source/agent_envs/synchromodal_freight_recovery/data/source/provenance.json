@@ -1,0 +1,42 @@
+{
+  "task": "synchromodal_freight_recovery",
+  "snapshot_date": "2026-05-17",
+  "scenario_source_type": "synthetic benchmark instance anchored to recent open literature",
+  "primary_sources": [
+    {
+      "title": "Synchromodal freight transport re-planning under service time uncertainty: An online model-assisted reinforcement learning",
+      "year": 2023,
+      "venue": "Transportation Research Part C: Emerging Technologies",
+      "doi": "10.1016/j.trc.2023.104355",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X23003455",
+      "retained_structure": "online synchromodal re-planning, service-time uncertainty, disruptions, realistic multimodal corridor, heuristic/learning motivation"
+    },
+    {
+      "title": "Augmented Lagrangian relaxation-based coordinated approach for global synchromodal transport planning with multiple operators",
+      "year": 2024,
+      "venue": "Transportation Research Part E: Logistics and Transportation Review",
+      "doi": "10.1016/j.tre.2024.103535",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554524001261",
+      "retained_structure": "multiple operators, coordinated synchromodal plans, rolling horizon, travel-time uncertainty buffer, computationally hard operator subproblems"
+    },
+    {
+      "title": "A Two-Stage Stochastic Model for Road-Rail Intermodal Freight Transportation Under Demand and Capacity Uncertainty",
+      "year": 2025,
+      "venue": "arXiv math.OC",
+      "doi": "10.48550/arXiv.2503.17510",
+      "url": "https://arxiv.org/abs/2503.17510",
+      "retained_structure": "two-stage stochastic intermodal freight planning, uncertain capacity, spot capacities, CVaR, transportation cost and emissions"
+    }
+  ],
+  "data_policy": "No proprietary source data is copied. Terminal names and corridor geography are realistic, while orders, capacities, costs, disruptions, and scenario probabilities are synthesized for a moderate-size benchmark.",
+  "scale_reduction": {
+    "orders": 18,
+    "scheduled_lanes": 43,
+    "scenarios": 8,
+    "operator_day_contracts": 14,
+    "service_priority_floors": 3,
+    "specialty_resource_caps": 5,
+    "planning_horizon_days": 4,
+    "max_path_legs": 3
+  }
+}

@@ -1,0 +1,64 @@
+job_name: oragentbench-run-deepseek-pro
+jobs_dir: ORAgentBench/ORAgentBench-trajectories/jobs
+n_attempts: 1
+timeout_multiplier: 1.0
+debug: false
+pre_build:
+  enabled: true
+  agent: claude-code
+  rebuild_base: false
+  pull_prefix: docker.io/li14
+metrics:
+- type: uv-script
+  kwargs:
+    script_path: ORAgentBench/metrics/per_dimension_reward.py
+orchestrator:
+  type: local
+  n_concurrent_trials: 12
+  quiet: false
+retry:
+  max_retries: 0
+  include_exceptions: null
+  exclude_exceptions:
+  - VerifierTimeoutError
+  - BadRequestError
+  - RateLimitError
+  wait_multiplier: 1.0
+  min_wait_sec: 1
+  max_wait_sec: 60
+  kwargs: {}
+environment:
+  type: docker
+  import_path: null
+  force_build: true
+  delete: true
+  override_cpus: null
+  override_memory_mb: null
+  override_storage_mb: null
+  override_gpus: null
+  kwargs: {}
+verifier:
+  override_timeout_sec: null
+  max_timeout_sec: null
+  disable: false
+  metrics: []
+agents:
+  - name: claude-code
+    import_path: null
+    model_name: deepseek-v4-pro[1m]
+    override_timeout_sec: null
+    override_setup_timeout_sec: 420
+    max_timeout_sec: null
+    env:
+      ANTHROPIC_BASE_URL: https://api.deepseek.com/anthropic
+      ANTHROPIC_AUTH_TOKEN: ${DEEPSEEK_API_KEY}
+      ANTHROPIC_API_KEY: ${DEEPSEEK_API_KEY}
+      ANTHROPIC_MODEL: deepseek-v4-pro[1m]
+    kwargs:
+      version: null
+      disallowed_tools: WebSearch,WebFetch
+datasets:
+- path: ORAgentBench/harbor_tasks
+  task_names: null
+  exclude_task_names: null
+tasks: []

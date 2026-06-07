@@ -1,0 +1,5 @@
+limit_id,start_min,end_min,scope,max_new_sessions,max_fast_active,reason
+MIDDAY_FIRE_WATCH,570,735,all,7,4,fire-watch crew must supervise plug-in starts after a charger coolant alarm
+NORTH_SWITCHGEAR_ACCESS,600,780,north,4,2,north switchgear aisle is partly blocked by utility inspection
+EVENING_DR_EVENT,900,1110,all,7,3,demand-response dispatch requires manual sequencing of high-power charging
+SOUTH_RELAY_LOCKOUT,930,1080,south,3,1,south feeder relay test limits simultaneous fast charging

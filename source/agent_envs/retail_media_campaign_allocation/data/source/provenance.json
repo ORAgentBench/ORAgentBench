@@ -1,0 +1,14 @@
+{
+  "data_policy": "Synthetic campaign, channel, budget, and CPM tables fixed as of 2026-05-18.",
+  "realism_adjustment": "Campaign goals, budgets, channel capacities, CPMs, expected values, and max-share limits were made less round to resemble media-planning forecasts and negotiated rate cards.",
+  "scale_reduction": "Twenty-eight campaigns, nine channels, and eight allocation days.",
+  "scenario": "Retail media campaign allocation across owned and offsite advertising channels.",
+  "sources": [
+    {
+      "retained_structure": "Used only for linear allocation, capacity, and penalty scale cues; no source instance is copied.",
+      "title": "ORAgentBench/source/datasets/OptMATH_Bench_166.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    }
+  ]
+}

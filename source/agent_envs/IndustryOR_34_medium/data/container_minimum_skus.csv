@@ -1,0 +1,2 @@
+sku_id,min_units_per_used_container,applies_to_container_type,business_note
+D_DUNNAGE_CARTON,8,ALL,Every used container needs at least eight stabilizer cartons for bracing and inspection

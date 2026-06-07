@@ -1,0 +1,58 @@
+{
+  "accepted": {
+    "B001": {
+      "room_type": "DLX"
+    },
+    "B002": {
+      "room_type": "STD"
+    },
+    "B003": {
+      "room_type": "DLX"
+    },
+    "B006": {
+      "room_type": "STD"
+    },
+    "B007": {
+      "room_type": "DLX"
+    },
+    "B008": {
+      "room_type": "STD"
+    },
+    "B009": {
+      "room_type": "DLX"
+    },
+    "B010": {
+      "room_type": "STD"
+    },
+    "B013": {
+      "room_type": "DLX"
+    },
+    "B014": {
+      "room_type": "STD"
+    },
+    "B015": {
+      "room_type": "DLX"
+    },
+    "B018": {
+      "room_type": "STD"
+    },
+    "B019": {
+      "room_type": "DLX"
+    },
+    "B020": {
+      "room_type": "STD"
+    },
+    "B021": {
+      "room_type": "DLX"
+    },
+    "B022": {
+      "room_type": "STD"
+    },
+    "B023": {
+      "room_type": "DLX"
+    }
+  },
+  "current_wave": 1,
+  "objective": 6366.31,
+  "stage": "initial"
+}

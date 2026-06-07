@@ -1,0 +1,12 @@
+task: IndustryOR_12_easy
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 0
+  data_scale: 0
+  problem_understanding: 0
+  total: 1
+  level: L1
+  band: easy
+rationale: "One-month continuous container production and substitution LP with a small clean data packet and straightforward demand, capacity, inventory, and substitution constraints."

@@ -1,0 +1,6 @@
+{
+  "construction": "Synthetic realistic easy-plus OR instance. Data values are intentionally non-round and are generated from deterministic forecast, meter, and ledger-style perturbations.",
+  "scale": "Moderate tabular instance intended for exact PySCIPOpt solution within 300 seconds.",
+  "scenario": "Smart Building Demand Response Dispatch",
+  "snapshot_date": "2026-05-19"
+}

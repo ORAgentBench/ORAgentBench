@@ -1,0 +1,9 @@
+relay_id,households_dependent,last_major_outage_hours,backup_power_hours,context_note
+R_NORTH_PASS,4200,36,18,Demand context only
+R_PINE_CREEK,3100,24,20,Demand context only
+R_COAST_LINK,5200,42,16,Demand context only
+R_HARBOR_EDGE,2800,18,24,Demand context only
+R_CIVIC_CORE,7600,20,30,Demand context only
+R_RIVER_PUMP,,,,
+R_CEDAR_RIDGE,,,,
+R_FERRY_POINT,,,,

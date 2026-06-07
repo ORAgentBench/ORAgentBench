@@ -1,0 +1,12 @@
+task: IndustryOR_100
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 0
+  data_scale: 2
+  problem_understanding: 2
+  total: 11
+  level: L3
+  band: medium
+rationale: "Compact multi-service protected routing MIP with primary/backup path selection, service-node passage, link and risk disjointness, latency and bandwidth floors, shared reservation, and outage capacity logic; it needs a strong direct formulation rather than strategy-led decomposition."

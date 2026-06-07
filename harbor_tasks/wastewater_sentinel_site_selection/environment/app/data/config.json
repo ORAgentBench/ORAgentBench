@@ -1,0 +1,16 @@
+{
+  "benefit_scale": 980.0,
+  "composite_site_limit": 24,
+  "cost_scale": 1.0,
+  "description": "Synthetic wastewater sentinel selection instance with frozen non-round city sewershed data and scenario risk tables.",
+  "equity_min_coverage_rate": 0.38,
+  "feasibility_tolerance": 1e-06,
+  "maximum_sites": 58,
+  "minimum_sites": 34,
+  "passive_site_limit": 42,
+  "robust_floor_weight": 0.38,
+  "total_budget": 90500.0,
+  "total_weekly_samples": 96,
+  "weekly_field_hours": 162.0,
+  "weekly_lab_hours": 206.0
+}

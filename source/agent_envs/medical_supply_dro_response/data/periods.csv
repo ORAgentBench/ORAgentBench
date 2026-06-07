@@ -1,0 +1,6 @@
+period_id,start_hour,end_hour,label,delay_multiplier
+D1,0,24,first operational day,1.25
+D2,24,48,second operational day,1.1
+D3,48,72,third operational day,1.0
+D4,72,96,fourth operational day,0.85
+D5,96,120,fifth operational day,0.7

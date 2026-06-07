@@ -1,0 +1,4 @@
+aircraft_id,aircraft_name,fuel_multiplier,prep_hours_multiplier,max_total_trips,aircraft_note
+CARGO_HAWK,Cargo Hawk heavy-lift aircraft,1.00,1.10,7,Can move heavy kits but consumes extra crew preparation
+SWIFT_MEDIC,Swift Medic light aircraft,0.86,0.90,7,Efficient light-kit aircraft with no heavy-kit rigging
+GUARDIAN,Guardian utility aircraft,0.95,1.00,5,Flexible backup airframe with fewer safe sorties

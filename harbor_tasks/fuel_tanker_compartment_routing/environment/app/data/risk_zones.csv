@@ -1,0 +1,11 @@
+from_zone,to_zone,time_factor,hazmat_surcharge_factor
+industrial,industrial,1.05,0.82
+industrial,suburban,1.08,0.95
+industrial,urban,1.18,1.35
+suburban,industrial,1.08,0.95
+suburban,suburban,1.00,0.70
+suburban,urban,1.15,1.22
+urban,industrial,1.18,1.35
+urban,suburban,1.15,1.22
+urban,urban,1.28,1.65
+

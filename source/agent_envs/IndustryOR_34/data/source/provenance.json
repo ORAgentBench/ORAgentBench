@@ -1,0 +1,14 @@
+{
+  "dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 34,
+  "seed_difficulty": "Hard",
+  "seed_core": "Minimize containers for fixed cargo quantities under container maximum and minimum weights, an A-with-C companion rule, and a minimum D quantity in every used container.",
+  "synthetic_expansion": "Expanded into a realistic export loading task with candidate containers, equipment attributes, cold-chain and dangerous-goods restrictions, liner and security requirements, wave/lane commitments, pair conflicts, family weight-share rules, SKU split/stack-height rules, customs-window throughput limits, lane documentation-sample requirements, and loading-bay execution scheduling with slot eligibility, crew resources, reefer plugs, and dangerous-goods escort capacity.",
+  "scale": {
+    "containers": 10,
+    "skus": 8,
+    "loading_slots": 10,
+    "binding_rule_tables": 14,
+    "context_tables": 4
+  }
+}

@@ -1,0 +1,6 @@
+record_type,stage,origin_id,destination_id,market_id,chemistry,quantity
+open,collection_hub,C01,,,,1
+open,testing_center,T01,,,,1
+flow,market_to_hub,M01,C01,M01,lfp,0
+flow,hub_to_test,C01,T01,M01,lfp,0
+flow,test_to_outlet,T01,H01,M01,lfp,0

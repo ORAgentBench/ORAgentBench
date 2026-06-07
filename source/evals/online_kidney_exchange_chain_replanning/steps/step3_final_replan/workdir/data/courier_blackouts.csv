@@ -1,0 +1,3 @@
+wave,day_id,donor_hospital_id,recipient_region,reason
+2,D2,H03,Metro,same-day courier lane suspended for urgent immunology recheck
+3,D4,H08,North,contract courier cannot support northern late flight connection

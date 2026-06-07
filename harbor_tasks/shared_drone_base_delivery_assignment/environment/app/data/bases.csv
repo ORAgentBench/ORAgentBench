@@ -1,0 +1,15 @@
+base_id,district,open_cost,daily_sortie_capacity,battery_slots,pilot_shift_hours
+b01,east,1112,67,16,43.6
+b02,south,1277,73,28,50.35
+b03,west,1408,79,19,53.95
+b04,central,1563,81,21,60.7
+b05,river,1714,67,14,40.3
+b06,north,1867,59,26,47.05
+b07,east,1078,77,17,50.65
+b08,south,1237,77,19,57.4
+b09,west,1374,91,12,61
+b10,central,1537,57,24,40.6
+b11,river,1673,63,24,47.35
+b12,north,1827,67,17,50.95
+b13,east,1046,89,19,57.7
+b14,south,1197,83,22,61.3

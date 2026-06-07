@@ -1,0 +1,19 @@
+machine_id,start_min,end_min,reason
+FURN_1,1482.3,1565.3,planned PM / calibration
+FURN_2,2141.7,2196.7,planned PM / calibration
+FURN_3,2179.8,2232.3,quality calibration
+FURN_4,532.7,587.7,planned PM / calibration
+IMP_A1,1662.3,1704.8,planned PM / calibration
+IMP_A1,2502.2,2585.2,planned PM / calibration
+IMP_A2,1786.8,1869.8,planned PM / calibration
+IMP_A2,2554.1,2622.6,planned PM / calibration
+IMP_B1,536.7,605.2,planned PM / calibration
+IMP_B1,3322.8,3405.8,planned PM / calibration
+IMP_C1,913.8,968.8,planned PM / calibration
+IMP_C1,2261.6,2304.1,planned PM / calibration
+IMP_D1,2142.0,2225.0,planned PM / calibration
+IMP_D1,2542.6,2585.1,planned PM / calibration
+MET_1,2201.2,2267.7,quality calibration
+MET_2,1750.1,1792.6,planned PM / calibration
+MET_3,1847.3,1885.8,quality calibration
+MET_4,1567.8,1620.3,quality calibration

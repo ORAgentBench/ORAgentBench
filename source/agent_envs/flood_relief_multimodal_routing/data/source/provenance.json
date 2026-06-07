@@ -1,0 +1,15 @@
+{
+  "source_title": "The truck traveling salesman problem with drone and boat for humanitarian relief distribution in flood disaster: Mathematical model and solution methods",
+  "year": 2025,
+  "journal": "European Journal of Operational Research",
+  "doi": "10.1016/j.ejor.2024.10.022",
+  "source_url": "https://www.sciencedirect.com/science/article/pii/S0377221724007975",
+  "retained_structure": [
+    "single depot truck acting as mothership",
+    "drone and inflatable boat deployed from truck stops",
+    "dry and flooded shelter accessibility differences",
+    "completion-time objective and finite-budget heuristic pressure"
+  ],
+  "data_policy": "Synthetic benchmark data generated for ORAgentBench; no real shelter coordinates or proprietary response data are included.",
+  "snapshot_date": "2026-05-17"
+}

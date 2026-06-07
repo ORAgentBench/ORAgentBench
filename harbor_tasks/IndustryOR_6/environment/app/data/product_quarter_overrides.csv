@@ -1,0 +1,6 @@
+quarter,cell_id,product_id,max_units_override,rule_note
+2026Q2,CELL_A,PROD_I,0,Equipment changeover blocks PROD_I campaigns in this cell during the quarter.
+2026Q2,CELL_B,PROD_I,0,Equipment changeover blocks PROD_I campaigns in this cell during the quarter.
+2026Q2,CELL_C,PROD_I,0,Equipment changeover blocks PROD_I campaigns in this cell during the quarter.
+2027Q2,CELL_C,PROD_V,900,sealed outdoor assemblies restricted during booth maintenance
+2027Q3,CELL_B,PROD_VI,900,export certification audit limits line B

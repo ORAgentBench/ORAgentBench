@@ -1,0 +1,31 @@
+day,supplier_id,allowed,max_units,storage_zone,window_note
+MON,NORTHSIDE_MEATS,1,6,chilled,Animal-protein receiving is staffed in the morning
+MON,HARBOR_SEAFOOD,0,0,chilled,Seafood truck does not serve Monday community kitchens
+MON,RIVER_BEAN,1,4,chilled,Plant protein can arrive with first prep shift
+MON,DRY_GOODS_CO,1,5,dry,Dry pantry can receive Monday bulk
+MON,GREEN_VALLEY,1,5,produce,Produce dock is open
+MON,URBAN_FUNGI,0,0,produce,Specialty mushroom route starts later in the week
+TUE,NORTHSIDE_MEATS,1,5,chilled,Animal-protein receiving is available
+TUE,HARBOR_SEAFOOD,0,0,chilled,Seafood truck is unavailable
+TUE,RIVER_BEAN,1,4,chilled,Plant protein can arrive
+TUE,DRY_GOODS_CO,0,0,dry,Dry pantry is closed for inventory
+TUE,GREEN_VALLEY,1,5,produce,Produce dock is open
+TUE,URBAN_FUNGI,1,2,produce,Small mushroom route is available
+WED,NORTHSIDE_MEATS,0,0,chilled,No meat delivery during school outreach setup
+WED,HARBOR_SEAFOOD,0,0,chilled,Seafood is avoided for outreach
+WED,RIVER_BEAN,1,4,chilled,Plant protein receiving remains open
+WED,DRY_GOODS_CO,1,5,dry,Dry pantry can receive
+WED,GREEN_VALLEY,1,5,produce,Produce dock is open
+WED,URBAN_FUNGI,0,0,produce,Specialty mushroom route unavailable
+THU,NORTHSIDE_MEATS,1,5,chilled,Animal-protein receiving is available
+THU,HARBOR_SEAFOOD,1,2,chilled,Seafood truck has a short Thursday slot
+THU,RIVER_BEAN,1,4,chilled,Plant protein can arrive
+THU,DRY_GOODS_CO,0,0,dry,Dry pantry is closed
+THU,GREEN_VALLEY,1,5,produce,Produce dock is open
+THU,URBAN_FUNGI,1,2,produce,Small mushroom route is available
+FRI,NORTHSIDE_MEATS,1,5,chilled,Animal-protein receiving is available for pickup night
+FRI,HARBOR_SEAFOOD,1,2,chilled,Seafood truck can serve pickup night
+FRI,RIVER_BEAN,0,0,chilled,Plant protein supplier does not deliver Friday
+FRI,DRY_GOODS_CO,1,5,dry,Dry pantry can receive
+FRI,GREEN_VALLEY,1,5,produce,Produce dock is open
+FRI,URBAN_FUNGI,1,2,produce,Small mushroom route is available

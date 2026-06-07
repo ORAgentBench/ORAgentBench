@@ -1,0 +1,8 @@
+lot_id,received_at,moisture_note,inspection_comment
+LOT_A,2026-05-18 06:40,normal,full bundle count verified
+LOT_B,2026-05-18 08:15,light surface oil,not approved for galvanized orders
+LOT_C,2026-05-17 17:35,normal,highest straightness grade
+LOT_D,2026-05-18 10:20,covered yard,galvanized stock with older saw marks
+LOT_E,2026-05-18 07:05,normal,mixed certificate bundle cleared by QA
+LOT_F,2026-05-18 13:25,normal,certified long bundle released after straightness check
+LOT_G,2026-05-18 14:10,dry yard,lean-cost stock restricted to basic cuts

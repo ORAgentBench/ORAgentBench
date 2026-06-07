@@ -1,0 +1,61 @@
+{
+  "best_bound": 16076.969999999992,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "feasible": true,
+    "score": 16077.0055
+  },
+  "generated_at": "2026-05-16T15:08:34.870333+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 16077.0055,
+  "reference_objective_source": "score",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/home_healthcare_routing_reference_solution.json",
+  "solver_summary": {
+    "best_bound": 16076.969999999992,
+    "evaluation": {
+      "cost_raw": {
+        "caregiver_preferences": 0,
+        "highest_tardiness": 147.00029999999998,
+        "max_idle_time": 176.0,
+        "missed_lunch_break": 1.0,
+        "optional_patients": 3.0,
+        "total_extra_time": 0.0,
+        "total_tardiness": 196.00049999999993,
+        "total_waiting_time": 0.0,
+        "travel_time": 442.0
+      },
+      "cost_weighted": {
+        "caregiver_preferences": 0.0,
+        "highest_tardiness": 735.0014999999999,
+        "max_idle_time": 12672.0,
+        "missed_lunch_break": 60.0,
+        "optional_patients": 600.0,
+        "total_extra_time": 0.0,
+        "total_tardiness": 1568.0039999999995,
+        "total_waiting_time": 0.0,
+        "travel_time": 442.0
+      },
+      "errors": [],
+      "feasible": true,
+      "score": 16077.0055,
+      "served_patients": [
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p5",
+        "p7",
+        "p8"
+      ],
+      "served_service_count": 9
+    },
+    "mip_gap": 0.0,
+    "objective": 16076.969999999992,
+    "solver_status": 2
+  },
+  "task_name": "home_healthcare_routing",
+  "time_limit_seconds": 300.0
+}

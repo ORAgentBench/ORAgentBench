@@ -1,0 +1,11 @@
+curb_id,district,bay_count,daily_visit_limit,permit_cost_per_visit
+cb01,north_market,1,21,3.166
+cb02,old_town,2,27,3.505
+cb03,medical_row,3,34,3.856
+cb04,waterfront,1,26,4.219
+cb05,south_loop,2,41,3.442
+cb06,north_market,3,37,3.805
+cb07,old_town,1,29,3.722
+cb08,medical_row,2,44,4.075
+cb09,waterfront,3,28,3.327
+cb10,south_loop,1,37,3.68

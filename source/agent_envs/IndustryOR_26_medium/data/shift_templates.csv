@@ -1,0 +1,29 @@
+template_id,role_id,start_period_id,duration_periods,shift_family,contract_type,cost_per_staff,handoff_capable,template_note
+CASH_00_8H,CASHIER,P00_02,4,standard,REGULAR,184,0,Overnight cashier
+CASH_02_8H,CASHIER,P02_04,4,standard,REGULAR,176,0,Early cashier
+CASH_06_8H,CASHIER,P06_08,4,standard,REGULAR,160,0,Morning cashier
+CASH_08_8H,CASHIER,P08_10,4,standard,REGULAR,160,0,Late morning cashier
+CASH_10_8H,CASHIER,P10_12,4,standard,REGULAR,164,0,Midday cashier
+CASH_14_8H,CASHIER,P14_16,4,standard,REGULAR,168,0,Afternoon cashier
+CASH_16_8H,CASHIER,P16_18,4,standard,REGULAR,172,0,Evening cashier
+CASH_18_8H,CASHIER,P18_20,4,standard,REGULAR,184,0,Late cashier
+CASH_22_8H,CASHIER,P22_24,4,standard,REGULAR,192,0,Night cashier
+STOCK_00_8H,STOCK,P00_02,4,standard,REGULAR,176,0,Overnight stock
+STOCK_04_8H,STOCK,P04_06,4,standard,REGULAR,160,0,Early receiving stock
+STOCK_06_8H,STOCK,P06_08,4,standard,REGULAR,156,0,Morning receiving stock
+STOCK_08_8H,STOCK,P08_10,4,standard,REGULAR,156,0,Late morning stock
+STOCK_10_8H,STOCK,P10_12,4,standard,REGULAR,156,0,Midday stock
+STOCK_14_8H,STOCK,P14_16,4,standard,REGULAR,160,0,Afternoon stock
+STOCK_18_8H,STOCK,P18_20,4,standard,REGULAR,172,0,Evening stock
+STOCK_22_8H,STOCK,P22_24,4,standard,REGULAR,180,0,Night stock
+LEAD_00_8H,LEAD,P00_02,4,standard,REGULAR,232,1,Overnight lead
+LEAD_06_8H,LEAD,P06_08,4,standard,REGULAR,216,1,Morning lead
+LEAD_10_8H,LEAD,P10_12,4,standard,REGULAR,216,1,Midday lead
+LEAD_14_8H,LEAD,P14_16,4,standard,REGULAR,220,1,Afternoon lead
+LEAD_18_8H,LEAD,P18_20,4,standard,REGULAR,232,1,Evening lead
+LEAD_22_8H,LEAD,P22_24,4,standard,REGULAR,240,1,Night lead
+FLEX_06_4H,FLEX,P06_08,2,relief,RELIEF,96,1,Morning relief
+FLEX_10_4H,FLEX,P10_12,2,relief,RELIEF,98,1,Lunch relief
+FLEX_14_4H,FLEX,P14_16,2,relief,RELIEF,100,1,Afternoon relief
+FLEX_18_4H,FLEX,P18_20,2,relief,RELIEF,104,1,Evening relief
+FLEX_20_4H,FLEX,P20_22,2,relief,RELIEF,108,1,Late evening relief

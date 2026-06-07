@@ -1,0 +1,24 @@
+{
+  "environment_name": "IndustryOR_3",
+  "source_dataset": "data/IndustryOR_fixedV2.jsonl",
+  "source_record_id": 3,
+  "planning_horizon_months": 12,
+  "regular_hours_per_worker_month": 160,
+  "max_overtime_hours_per_worker_month": 20,
+  "regular_wage_per_hour": 30,
+  "overtime_wage_per_hour": 40,
+  "feasibility_tolerance": 1e-05,
+  "binary_tolerance": 1e-05,
+  "integrality_tolerance": 1e-05,
+  "solver_mip_gap": 0.0005,
+  "objective_sense": "maximize_net_profit",
+  "solution_columns": [
+    "variable",
+    "month",
+    "product",
+    "plant",
+    "supplier",
+    "channel",
+    "quantity"
+  ]
+}

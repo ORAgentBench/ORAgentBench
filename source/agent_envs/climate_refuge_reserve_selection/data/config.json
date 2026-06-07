@@ -1,0 +1,17 @@
+{
+  "annual_maintenance_budget": 134000.0,
+  "benefit_scale": 4100.0,
+  "capital_budget": 4250000.0,
+  "cost_scale": 0.052,
+  "description": "Synthetic climate-refuge reserve selection instance with non-round parcel and habitat data.",
+  "feasibility_tolerance": 1e-06,
+  "maximum_restore_actions": 38,
+  "maximum_selected_parcels": 104,
+  "minimum_migration_corridors": 21,
+  "minimum_migration_easement_actions": 12,
+  "minimum_protect_actions": 8,
+  "minimum_selected_parcels": 52,
+  "nursery_unit_budget": 118,
+  "robust_floor_weight": 0.36,
+  "staff_day_budget": 510.0
+}

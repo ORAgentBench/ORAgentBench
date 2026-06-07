@@ -1,0 +1,9 @@
+fuel_id,fuel_family,energy_mwh_per_tonne,contract_price_usd_per_tonne,spot_price_base_usd_per_tonne,ghg_g_per_mj,co2_tonnes_per_mwh,renewable_flag,low_flashpoint_flag
+VLSFO,dropin,11.36,585.4,642.2,91.6,0.268,0,0
+MGO,dropin,11.82,725.9,782.1,89.1,0.257,0,0
+BIO_MGO,dropin,11.71,1194.6,1288.3,24.8,0.021,1,0
+LNG,lng,13.42,694.7,761.4,79.2,0.205,0,1
+BIO_LNG,lng,13.18,1325.3,1416.5,18.6,0.018,1,1
+GREY_METHANOL,methanol,5.54,413.8,466.2,74.7,0.244,0,1
+E_METHANOL,methanol,5.46,968.5,1068.4,11.7,0.008,1,1
+E_AMMONIA,ammonia,5.21,875.2,989.6,7.6,0.004,1,1

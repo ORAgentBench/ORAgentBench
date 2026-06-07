@@ -1,0 +1,12 @@
+task: IndustryOR_27_medium
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 2
+  total: 12
+  level: L4
+  band: medium
+rationale: "Medium two-stage factory planning keeps sparse process routes, setup binaries, overtime, materials, contracts, family caps, cleaning conflicts, and limited state coupling, but is intended as a compact direct MIP."

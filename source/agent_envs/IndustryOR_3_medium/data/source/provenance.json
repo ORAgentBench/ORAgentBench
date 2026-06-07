@@ -1,0 +1,17 @@
+{
+  "parent_task": "IndustryOR_3",
+  "source_dataset": "data/IndustryOR_fixedV2.jsonl",
+  "source_record_id": 3,
+  "variant": "medium",
+  "preserved_core": [
+    "foldable-table production, workforce, outsourcing, inventory, and backorder planning",
+    "multi-month S&OP profit maximization with service and warehouse rules"
+  ],
+  "simplifications": [
+    "8 months instead of 12",
+    "4 SKUs instead of 5",
+    "2 plants instead of 3",
+    "2 suppliers instead of 3",
+    "4 sales channels instead of 6"
+  ]
+}

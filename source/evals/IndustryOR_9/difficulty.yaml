@@ -1,0 +1,12 @@
+task: IndustryOR_9
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 3
+  problem_understanding: 3
+  total: 14
+  level: L4
+  band: medium
+rationale: "Twelve-month toy catalog S&OP MIP with launch and family binaries, plant setup and resilience rules, materials, outsourcing activation, inventory, backorders, service windows, and 480 demand rows; the burden is rich formulation and data coupling, not post-hoc solver performance."

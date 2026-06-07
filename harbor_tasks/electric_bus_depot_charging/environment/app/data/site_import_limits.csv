@@ -1,0 +1,4 @@
+limit_id,hour_start,hour_end,max_site_kw,event_type
+NORMAL_DAY,0,16,480,normal
+EVENING_DR,16,20,330,demand_response
+LATE_NORMAL,20,24,430,normal

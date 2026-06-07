@@ -1,0 +1,3 @@
+chemistry,min_high_value_share,min_second_life_share,min_recycle_share,max_disposal_share,min_hydromet_share_of_recycling,max_pyromet_share_of_recycling
+lfp,0.34,0.22,0.38,0.070,0.30,0.72
+nmc,0.29,0.16,0.44,0.060,0.64,0.42

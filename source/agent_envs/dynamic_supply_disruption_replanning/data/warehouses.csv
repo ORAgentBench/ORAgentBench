@@ -1,0 +1,5 @@
+dc_id,region,capacity_tons,handling_cost_per_ton
+DC_NORTHEAST,east,508.5,13.2
+DC_SOUTH,south,472.0,12.4
+DC_MIDWEST,central,536.5,11.8
+DC_PACIFIC,west,446.0,14.1

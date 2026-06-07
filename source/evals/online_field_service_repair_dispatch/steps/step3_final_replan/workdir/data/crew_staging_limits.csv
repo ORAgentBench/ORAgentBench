@@ -1,0 +1,4 @@
+region,interval_id,start_minute,end_minute,max_active_crews,reason
+central,W3-CENTRAL-SUBSTATION,500,650,2,substation operator allows two active crews in the central yard
+south,W3-SOUTH-ESCORT,560,690,2,police escort convoy supports two active south-side crews
+north,W3-NORTH-DEBRIS,620,700,2,debris-control lane admits two bucket crews at a time

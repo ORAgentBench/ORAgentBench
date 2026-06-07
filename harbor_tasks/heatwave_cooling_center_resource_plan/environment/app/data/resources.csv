@@ -1,0 +1,6 @@
+resource_id,total_available,unit_cost,people_per_unit,min_units_if_open
+staff_team,125,455,72,2
+water_pallet,145,128,70,2
+cooling_bus,26,840,95,0
+medical_kit,58,285,180,1
+backup_generator,22,1120,0,1

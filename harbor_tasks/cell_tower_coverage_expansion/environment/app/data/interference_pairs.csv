@@ -1,0 +1,23 @@
+tower_id,conflict_tower_id,max_built,reason
+T01,T03,1,co-channel spacing or rooftop shadowing limit
+T01,T05,1,co-channel spacing or rooftop shadowing limit
+T02,T04,1,co-channel spacing or rooftop shadowing limit
+T03,T05,1,co-channel spacing or rooftop shadowing limit
+T06,T08,1,co-channel spacing or rooftop shadowing limit
+T06,T10,1,co-channel spacing or rooftop shadowing limit
+T07,T09,1,co-channel spacing or rooftop shadowing limit
+T07,T10,1,co-channel spacing or rooftop shadowing limit
+T08,T10,1,co-channel spacing or rooftop shadowing limit
+T11,T13,1,co-channel spacing or rooftop shadowing limit
+T11,T15,1,co-channel spacing or rooftop shadowing limit
+T11,T36,1,co-channel spacing or rooftop shadowing limit
+T12,T14,1,co-channel spacing or rooftop shadowing limit
+T12,T15,1,co-channel spacing or rooftop shadowing limit
+T12,T36,1,co-channel spacing or rooftop shadowing limit
+T13,T15,1,co-channel spacing or rooftop shadowing limit
+T14,T15,1,co-channel spacing or rooftop shadowing limit
+T14,T36,1,co-channel spacing or rooftop shadowing limit
+T16,T18,1,co-channel spacing or rooftop shadowing limit
+T16,T20,1,co-channel spacing or rooftop shadowing limit
+T17,T19,1,co-channel spacing or rooftop shadowing limit
+T18,T20,1,co-channel spacing or rooftop shadowing limit

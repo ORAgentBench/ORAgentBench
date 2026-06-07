@@ -1,0 +1,32 @@
+{
+  "task_name": "wildfire_bus_evacuation_planning",
+  "created_from": [
+    {
+      "title": "A two-step sub-optimal algorithm for bus evacuation planning",
+      "year": 2023,
+      "venue": "Operational Research",
+      "doi": "10.1007/s12351-023-00781-x",
+      "url": "https://link.springer.com/article/10.1007/s12351-023-00781-x",
+      "retained_structure": "multi-depot bus evacuation with pickup points, shelters, repeated bus trips, and a need for fast suboptimal planning"
+    },
+    {
+      "title": "A Mathematical Model for Integrated Disaster Relief Operations in Early-Stage Flood Scenarios",
+      "year": 2024,
+      "venue": "Mathematics",
+      "url": "https://www.mdpi.com/2227-7390/12/13/1978/",
+      "retained_structure": "multi-trip vehicle routing, split evacuation demand, closing time windows, and heuristic solution motivation"
+    },
+    {
+      "title": "A Two-Phase and Bi-Level Spatial Configuration Methodology of Shelters Based on a Circular Assignment Model and Evacuation Traffic Flow Allocation",
+      "year": 2024,
+      "venue": "ISPRS International Journal of Geo-Information",
+      "doi": "10.3390/ijgi13120455",
+      "url": "https://www.mdpi.com/2220-9964/13/12/455",
+      "retained_structure": "shelter capacity, traffic-aware evacuation assignment, flexible splitting of demand across shelters, and hierarchical shelter planning"
+    }
+  ],
+  "data_policy": "Synthetic medium-scale municipal wildfire evacuation instance. Coordinates, demands, capacities, and costs are anonymized/plausible and frozen for deterministic benchmark evaluation.",
+  "scale_reduction": "10 pickup sites, 6 candidate shelters, 3 depots, 9 buses, 5 wildfire scenarios, and 5 evacuation corridors; sized to require algorithmic search but remain solvable inside a five-minute benchmark budget.",
+  "snapshot_date": "2026-05-17",
+  "public_harbor_boundary": "This provenance file is retained only in the source layer and must not be exported into harbor_tasks environment/app."
+}

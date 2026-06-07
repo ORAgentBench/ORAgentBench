@@ -1,0 +1,5 @@
+# Reference Model
+
+The reference oracle uses a deterministic multi-start heuristic rather than a monolithic full MIP. It enumerates feasible time-expanded vessel paths for visible bookings, preserves frozen and execution-locked prior commitments, accepts mandatory and high-value requests subject to leg TEU, reefer, DG1, protected-slot, transfer-limit, and direct-medical rules, and then repairs empty-container deficits.
+
+The strengthened oracle performs evaluator-screened local improvement after construction: costly emergency leases are iteratively replaced by earlier or same-day empty repositioning moves when the full evaluator confirms the move remains feasible and improves profit. This intentionally mirrors the expected L5 strategy: first build a valid online network policy, then improve with path ordering, service-floor logic, inventory repair, and empty-flow local search. No valid global bound is reported; `best_bound` is null and quality is calibrated from the reference incumbent.

@@ -1,0 +1,4 @@
+variable,channel,demand_product,supply_product,quantity
+production,,CTR_1500_ROUND,,0
+fulfillment,C_RETAIL,CTR_1500_ROUND,CTR_1500_ROUND,0
+inventory,,CTR_1500_ROUND,,0

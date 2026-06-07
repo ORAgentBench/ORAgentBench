@@ -1,0 +1,18 @@
+{
+  "depot_id": "DEPOT",
+  "planning_date": "2026-04-16",
+  "shift_start_min": 360,
+  "shift_end_min": 1110,
+  "loading_duration_min": 34,
+  "turnaround_min": 22,
+  "terminal_lat": 40.6187,
+  "terminal_lon": -74.2381,
+  "base_speed_kmph": 46.0,
+  "service_liters_per_min": 760.0,
+  "driver_break_after_min": 420,
+  "driver_break_duration_min": 30,
+  "max_trip_elapsed_min": 390,
+  "late_penalty_per_min": 18.5,
+  "hazmat_surcharge_per_km": 4.75,
+  "feasibility_tolerance": 0.0001
+}

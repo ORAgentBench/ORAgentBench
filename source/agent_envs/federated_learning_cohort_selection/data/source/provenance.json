@@ -1,0 +1,6 @@
+{
+  "data_policy": "All values are deterministic synthetic planning data with non-round costs, telemetry volumes, and reliability scores.",
+  "retained_structure": "client-task eligibility, privacy budget, upload/GPU budgets, minimum sample and secure-device coverage",
+  "scenario": "Synthetic fixed snapshot inspired by federated-learning cohort selection for privacy-preserving AI operations.",
+  "snapshot_date": "2026-05-19"
+}

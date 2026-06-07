@@ -1,0 +1,37 @@
+{
+  "task_id": "disaster_relief_prepositioning",
+  "created_from": "Paper-inspired synthetic two-stage stochastic disaster relief pre-positioning benchmark.",
+  "source_references": [
+    {
+      "title": "Stochastic Optimization Models for Location and Inventory Prepositioning of Disaster Relief Supplies",
+      "authors": "Karmel S. Shehadeh and Emily L. Tucker",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.trc.2022.103871",
+      "retained_structure": "location and inventory pre-positioning before uncertain disaster demand, followed by scenario-dependent relief allocation"
+    },
+    {
+      "title": "Prepositioning of Emergency Supplies for Predictable Disasters Using Distributionally Robust Optimization",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.ifacol.2022.10.205",
+      "retained_structure": "facility location, emergency supplies prepositioning, and distribution decisions under predictable-disaster uncertainty"
+    }
+  ],
+  "data_policy": {
+    "snapshot_date": "2026-05-16",
+    "real_data_used": false,
+    "synthesis": "Fixed synthetic regional instance scaled to 9 candidate warehouses, 14 zones, 3 relief item classes, 69 allowed lanes, 3 response periods, 4 fleet types, and 16 weighted disaster scenarios.",
+    "anonymization": "All facility and zone names are generic placeholders; no live operational data or proprietary emergency data is included.",
+    "scale_reduction": "The instance is large enough to require stochastic optimization or strong heuristics, but small enough for a five-minute PySCIPOpt solve on the benchmark machine."
+  },
+  "modeling_features": [
+    "first-stage warehouse activation and inventory pre-positioning",
+    "second-stage scenario shipment, emergency procurement, and unmet demand decisions",
+    "scenario-specific warehouse damage and road capacity loss",
+    "period-by-period road recovery and early response targets",
+    "finite warehouse fleet trip capacity with cold-chain vehicle eligibility",
+    "cold-chain medical kit storage",
+    "zone-level emergency procurement limits",
+    "critical-zone service floors and cross-priority fairness",
+    "expected-cost plus CVaR-style tail-risk scoring"
+  ]
+}

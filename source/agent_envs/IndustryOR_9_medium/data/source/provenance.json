@@ -1,0 +1,14 @@
+{
+  "parent_task": "IndustryOR_9",
+  "variant": "medium",
+  "preserved_core": [
+    "toy family launch, plant setup, outsourcing, material, inventory, backlog, and channel-service planning"
+  ],
+  "simplifications": [
+    "8 months instead of 12",
+    "4 SKUs instead of 8",
+    "2 plants instead of 3",
+    "2 suppliers instead of 3",
+    "3 channels instead of 4"
+  ]
+}

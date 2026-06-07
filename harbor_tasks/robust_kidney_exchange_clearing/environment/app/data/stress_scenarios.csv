@@ -1,0 +1,5 @@
+scenario_id,probability,failure_multiplier,long_courier_additive,value_multiplier
+BASELINE,0.46,1.0,0.0,1.0
+LAB_BACKLOG,0.2,1.28,0.018,0.98
+COURIER_STORM,0.18,1.12,0.045,0.96
+IMMUNOLOGY_SURGE,0.16,1.48,0.015,1.04

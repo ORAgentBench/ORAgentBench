@@ -1,0 +1,19 @@
+{
+  "cleaning_buffer_slots": 1,
+  "max_order_lateness_slots_for_priority_orders": 10,
+  "objective_weights": {
+    "charge_time": 3.5,
+    "energy_used": 0.18,
+    "peak_congestion": 6.0,
+    "priority_late": 220.0,
+    "promise_group_spread": 55.0,
+    "split_order": 18.0,
+    "station_imbalance": 9.0,
+    "visit_travel": 0.42,
+    "weighted_tardiness": 80.0
+  },
+  "planning_horizon_slots": 72,
+  "slot_minutes": 5,
+  "snapshot_date": "2026-05-17",
+  "solution_tolerance": 1e-06
+}

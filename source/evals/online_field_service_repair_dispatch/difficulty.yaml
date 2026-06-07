@@ -1,0 +1,12 @@
+task: online_field_service_repair_dispatch
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 3
+  problem_understanding: 3
+  total: 18
+  level: L5
+  band: hard
+rationale: "Online field-service repair dispatch has rolling ticket arrivals, technician route sequencing, skills, bucket and seniority requirements, two-person jobs, van-stock depletion and replenishment, predecessors, regional service floors, access windows, staging caps, and frozen replanning, naturally requiring insertion and repair heuristics."

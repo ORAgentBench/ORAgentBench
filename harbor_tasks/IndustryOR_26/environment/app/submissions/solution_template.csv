@@ -1,0 +1,2 @@
+variable,day,template_id,labor_pool_id,staff_count
+assign,MON,CASH_06_8H,REGULAR_CORE,4

@@ -1,0 +1,12 @@
+task: medical_supply_dro_response
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 3
+  total: 17
+  level: L5
+  band: hard
+rationale: "Multi-stage distributionally robust medical-supply response with first-stage facilities, suppliers, stock and reserves plus scenario-period production, delayed-release inventory, disrupted inbound/outbound flow, fleet eligibility, service equity, oxygen returns, CVaR, and Wasserstein-style stress."

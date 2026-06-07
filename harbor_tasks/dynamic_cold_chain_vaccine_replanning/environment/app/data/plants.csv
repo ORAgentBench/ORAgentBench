@@ -1,0 +1,4 @@
+plant_id,region,regular_hours,overtime_hours,weekly_setup_team_hours
+FILL_EAST,east,130,34,34
+FILL_MIDWEST,central,118,30,31
+FILL_WEST,west,104,28,27

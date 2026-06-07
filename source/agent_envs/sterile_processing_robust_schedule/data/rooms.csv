@@ -1,0 +1,8 @@
+room_id,service_line,open_min,close_min,turnover_buffer_min,robot_ready,implant_storage
+OR1,ortho,35,660,23,0,1
+OR2,ortho,45,675,24,0,1
+OR3,robotics,30,665,28,1,1
+OR4,general,50,650,20,0,0
+OR5,cardiac,40,675,30,0,1
+OR6,neuro,55,655,27,0,1
+OR7,flex,70,630,21,1,0

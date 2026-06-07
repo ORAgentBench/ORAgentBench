@@ -1,0 +1,4 @@
+payload_type,available_units
+HEAVY_REPAIR,10
+LIGHT_REPAIR,12
+MICRO_RELAY,7

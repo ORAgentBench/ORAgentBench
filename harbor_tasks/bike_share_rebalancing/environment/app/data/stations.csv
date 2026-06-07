@@ -1,0 +1,17 @@
+station_id,station_name,neighborhood,x_coord,y_coord,dock_capacity,initial_classic_bikes,initial_ebikes,target_classic_min,target_classic_max,target_ebike_min,target_ebike_max,early_classic_min,early_ebike_min,priority_classic,priority_ebike,allowed_classic_direction,allowed_ebike_direction,curbside_start_minute,curbside_end_minute,service_fixed_minutes,service_minutes_per_classic,service_minutes_per_ebike,min_transfer_if_visited,max_visits,first_wave_delivery_required,first_wave_end_minute,notes
+S001,Herald Square,midtown,0,2,32,8,2,16,18,6,8,16,6,3,4,delivery,delivery,0,330,6,0.6,0.9,4,1,1,150,morning commuter sink near rail transfers
+S002,Penn West,midtown,-1,1,36,27,6,12,15,2,4,0,0,2,2,pickup,pickup,0,360,6,0.5,0.8,4,1,0,0,overnight surplus near office edge
+S003,Bryant Library,midtown,1,2,30,6,1,13,15,5,7,13,5,3,4,delivery,delivery,0,300,6,0.6,0.9,4,1,1,150,early downtown-bound commuters
+S004,East Village,east_village,3,-1,28,20,5,12,14,2,4,0,0,2,2,pickup,pickup,60,330,5,0.5,0.8,4,1,0,0,residential surplus after evening returns
+S005,Chelsea Piers,chelsea,-2,-1,34,25,5,17,20,3,5,0,0,2,2,pickup,pickup,30,360,5,0.5,0.8,4,1,0,0,late-night recreational surplus
+S006,Union Square,village,1,0,40,12,2,17,20,5,7,0,0,3,4,both,delivery,0,330,6,0.6,0.9,5,1,0,0,transfer hub can receive e-bikes while balancing classic bikes
+S007,Williamsburg Bridge,brooklyn_north,5,1,32,5,1,12,14,6,8,12,6,3,4,delivery,delivery,30,300,6,0.6,0.9,4,1,1,180,bridge approach needs early bikes
+S008,Greenpoint Yard,brooklyn_north,6,3,28,20,4,8,10,1,3,0,0,2,2,pickup,pickup,60,330,5,0.5,0.8,4,1,0,0,residential pickup source
+S009,DUMBO Dock,brooklyn_waterfront,4,-2,30,22,4,10,12,2,4,0,0,2,2,pickup,pickup,0,300,5,0.5,0.8,4,1,0,0,waterfront surplus before commute
+S010,LIC Court Square,queens_north,4,4,35,7,1,14,16,6,8,14,6,3,4,delivery,delivery,0,330,6,0.6,0.9,4,1,1,180,subway transfer morning sink
+S011,UES Hospital,upper_manhattan,2,5,33,24,5,12,15,3,5,0,0,2,2,pickup,pickup,90,360,5,0.5,0.8,4,1,0,0,quiet hospital curbside after 01:30 only
+S012,Columbia Campus,upper_manhattan,-1,5,31,10,2,13,15,5,7,0,0,2,3,delivery,delivery,60,330,6,0.6,0.9,4,1,0,0,campus station needs morning inventory
+S013,FiDi Ferry,financial,0,-4,40,4,1,16,19,8,10,16,8,4,5,delivery,delivery,0,270,6,0.7,1.0,8,1,1,210,ferry terminal needs a large early delivery
+S014,Battery Esplanade,financial,-1,-5,30,18,6,11,13,3,5,0,0,2,2,pickup,pickup,30,300,5,0.5,0.8,4,1,0,0,nearby overnight surplus
+S015,Astoria Transit,queens_north,6,6,32,6,1,12,14,6,8,12,6,3,4,delivery,delivery,0,360,6,0.6,0.9,4,1,1,210,outer-borough transit demand
+S016,Bed Stuy Plaza,bed_stuy,7,-2,28,18,4,11,13,2,4,0,0,2,2,pickup,pickup,60,330,5,0.5,0.8,4,1,0,0,residential pickup source

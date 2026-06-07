@@ -1,0 +1,16 @@
+node_id,node_name,x_km,y_km,launch_clearance,boat_ramp,handling_minutes,field_zone
+D0,Central warehouse,0.0,0.0,good,0,0,north
+S01,High school gym,2.5,1.2,good,0,4,north
+S02,Old ferry ramp,4.8,0.7,fair,1,6,river_west
+S03,Clinic parking deck,6.3,2.8,good,0,5,central
+S04,Canal pump station,8.1,1.1,poor,1,8,canal
+S05,Market square,3.2,4.6,good,0,5,central
+S06,Riverside library,6.5,5.4,fair,1,6,river_east
+S07,Waterworks yard,9.0,4.7,good,1,7,east
+S08,North rail yard,1.2,6.2,fair,0,4,north
+S09,University field,4.9,7.1,good,0,5,west
+S10,Temple landing,8.3,7.3,fair,1,7,east
+S11,South depot annex,2.1,8.8,good,0,4,south
+S12,Medical college roof,6.1,9.0,good,0,5,south
+S13,East levee ramp,10.8,8.6,poor,1,9,east
+S14,Bypass interchange,11.7,4.0,fair,0,5,east

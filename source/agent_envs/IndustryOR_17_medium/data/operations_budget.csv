@@ -1,0 +1,3 @@
+resource,limit,unit,note
+fuel_liters,9500,liters,Total mission aviation fuel budget across all response windows
+prep_hours,30,hours,Total aircrew preparation budget across all response windows

@@ -1,0 +1,5 @@
+district,first_window_id,second_window_id,max_combined_critical_links,max_combined_crew_hours,reason
+North,W1,W2,1,12,North hub recovery team cannot cover two critical adjacent outages overnight
+East,W2,W3,1,11,Hospital and lab-park recovery coverage must stay staffed across early Saturday
+Central,W1,W2,1,13,Cloud and finance restoration crews share the same rollback team
+West,W6,W7,1,11,Airport and stadium recovery coverage cannot be saturated across Saturday night

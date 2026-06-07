@@ -1,0 +1,6 @@
+district,mobilization_cost_per_window,max_links_per_window,max_crew_hours_per_window,preferred_max_windows,extra_fragmentation_penalty
+North,520,4,22.0,3,900
+East,480,4,22.0,3,760
+Central,620,4,22.0,4,850
+West,500,4,22.0,3,720
+South,450,4,22.0,2,650

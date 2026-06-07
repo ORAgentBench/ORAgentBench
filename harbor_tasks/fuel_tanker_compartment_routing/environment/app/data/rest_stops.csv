@@ -1,0 +1,6 @@
+node_id,lat,lon,risk_zone,min_break_min
+REST_N,40.8174,-74.1331,suburban,30
+REST_W,40.6553,-74.5388,suburban,30
+REST_S,40.4307,-74.3344,suburban,30
+REST_E,40.6844,-74.0739,urban,30
+

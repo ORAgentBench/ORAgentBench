@@ -1,0 +1,12 @@
+task: federated_learning_cohort_selection
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 1
+  constraint_coupling: 1
+  dynamic_structure: 0
+  data_scale: 2
+  problem_understanding: 0
+  total: 4
+  level: L2
+  band: easy
+rationale: "Single-period binary client-stream selection with 720 clients and 2634 eligible pairs, stream coverage, examples, secure-enclave requirements, and privacy/upload/GPU budgets; the data are larger but tidy and the intended solve is direct."

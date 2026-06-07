@@ -1,0 +1,33 @@
+{
+  "environment_name": "german_or_scheduling",
+  "instance_name": "specialized_general_surgery_week_2019_derived",
+  "source_dataset": {
+    "title": "Surgical case mixes and distributions of perioperative surgical process durations for German hospitals",
+    "doi": "10.5281/zenodo.7147921",
+    "article_doi": "10.1007/s10729-024-09672-9",
+    "source_slice": {
+      "hospital_LOC": "Specialized",
+      "surgical_specialty": "General"
+    }
+  },
+  "time_unit": "minutes_after_midnight",
+  "planning_days": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "start_grid_minutes": 15,
+  "room_reset_buffer_minutes": 10,
+  "terminal_clean_extra_minutes": 20,
+  "anesthesia_handoff_gap_minutes": 5,
+  "team_handoff_gap_minutes": 10,
+  "long_case_threshold_minutes": 150,
+  "long_case_latest_start_minute": 720,
+  "paired_case_max_gap_minutes": 45,
+  "status_values": [
+    "scheduled",
+    "postponed"
+  ]
+}

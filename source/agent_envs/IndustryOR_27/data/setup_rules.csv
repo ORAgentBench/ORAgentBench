@@ -1,0 +1,6 @@
+product_id,setup_cost,min_campaign_units,max_campaign_units
+CORE_I,4200,450,2600
+PRECISION_II,5200,320,1850
+STERILE_III,7600,180,950
+LIGHT_IV,3900,360,2100
+PREMIUM_V,6800,220,1200

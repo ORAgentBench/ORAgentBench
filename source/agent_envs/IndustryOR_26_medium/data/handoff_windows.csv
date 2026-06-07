@@ -1,0 +1,10 @@
+day_type,period_id,min_handoff_capable_staff,note
+WEEKDAY,P06_08,1,Morning handoff
+WEEKDAY,P14_16,1,Afternoon handoff
+WEEKDAY,P22_24,1,Night handoff
+FRIDAY,P06_08,1,Morning handoff
+FRIDAY,P14_16,2,Promo setup handoff
+FRIDAY,P22_24,1,Night handoff
+WEEKEND,P08_10,1,Weekend opening handoff
+WEEKEND,P14_16,2,Afternoon peak handoff
+WEEKEND,P22_24,1,Night handoff

@@ -1,0 +1,10 @@
+zone_id,side,max_class_rank,truck_slots,type_i_storage_gal,type_iv_storage_gal,glycol_capture_rate,taxi_delay_min
+Z_N1,north,4,4,6900,2300,0.91,4.2
+Z_N2,north,5,5,8200,2700,0.88,5.1
+Z_S1,south,4,4,6650,2200,0.89,4.6
+Z_S2,south,5,5,7900,2600,0.86,5.4
+Z_C1,central,5,4,7100,2500,0.94,6.3
+Z_C2,central,6,5,8800,3100,0.93,7.1
+Z_W1,west,4,3,5400,1800,0.82,8.5
+Z_E1,east,4,3,5600,1900,0.84,7.8
+Z_O1,overflow,3,2,4200,1200,0.76,10.4

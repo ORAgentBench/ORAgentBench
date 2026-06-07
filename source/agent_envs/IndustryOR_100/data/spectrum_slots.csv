@@ -1,0 +1,4 @@
+slot_id,description,slot_width_mbps,notes
+S_BLUE,Blue protected transport slot,40,General-purpose optical slot.
+S_GREEN,Green protected transport slot,40,Maintenance-diverse optical slot.
+S_GOLD,Gold low-latency slot,50,Premium latency-managed slot.

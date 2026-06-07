@@ -1,0 +1,4 @@
+room_type,rank,label,variable_cost_per_room_night,upgrade_compensation_per_night
+STD,1,Standard king/queen,28.5,0.0
+DLX,2,Deluxe high-floor,36.7,18.5
+STE,3,Junior suite,54.2,42.0

@@ -1,0 +1,13 @@
+vehicle_type,zone,allowed
+electric_box,CORE,1
+electric_box,PERIMETER,1
+electric_box,WEST,1
+electric_box,SOUTH,1
+diesel_box,CORE,0
+diesel_box,PERIMETER,1
+diesel_box,WEST,1
+diesel_box,SOUTH,1
+compact_van,CORE,1
+compact_van,PERIMETER,1
+compact_van,WEST,1
+compact_van,SOUTH,1

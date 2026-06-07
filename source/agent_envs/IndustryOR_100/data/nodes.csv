@@ -1,0 +1,11 @@
+node_id,node_type,region,notes
+A,ingress,north,Customer ingress router
+B,aggregation,north,North aggregation router
+C,service,core,Required packet inspection service node
+D,aggregation,east,East aggregation router
+E,egress,east,Customer egress router
+F,metro_hub,northwest,New high-capacity metro hub
+G,aggregation,west,West aggregation router
+H,metro_hub,southeast,Southeast metro hub
+I,edge,east,Edge router with limited service-policy support
+J,aggregation,south,South aggregation router

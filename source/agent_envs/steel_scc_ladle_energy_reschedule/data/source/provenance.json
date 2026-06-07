@@ -1,0 +1,29 @@
+{
+  "anonymization": "No plant names, customer identities, or proprietary measurements are used.",
+  "data_policy": "Synthetic but business-shaped medium-large instance: 48 heats, 8 casts, 4 scenarios, 10 machines, 30 ladles, 84 energy/oxygen buckets, secondary crew/lab buckets, ladle preheat buckets, and non-round operational timings and resource values.",
+  "paper_anchors": [
+    {
+      "doi": "10.1016/j.apenergy.2023.121788",
+      "retained_structure": "SCC scheduling connected to oxygen demand and uncertain disruptions.",
+      "title": "Two-stage distributionally robust integrated scheduling of oxygen distribution and steelmaking-continuous casting in steel enterprises",
+      "venue": "Applied Energy",
+      "year": 2023
+    },
+    {
+      "doi": "10.1016/j.asoc.2020.106554",
+      "retained_structure": "Temperature-loss-aware SCC schedule with due-date and energy objectives.",
+      "title": "Energy-efficient steelmaking-continuous casting scheduling problem with temperature constraints and its solution using a multi-objective hybrid genetic algorithm with local search",
+      "venue": "Applied Soft Computing",
+      "year": 2020
+    },
+    {
+      "doi": "10.1016/j.cherd.2021.01.035",
+      "retained_structure": "multi-route SCC charges through shared production stages.",
+      "title": "An Efficient Augmented Lagrange Multiplier Method for Steelmaking and Continuous Casting Production Scheduling",
+      "venue": "Chemical Engineering Research and Design",
+      "year": 2021
+    }
+  ],
+  "snapshot_date": "2026-05-19",
+  "title": "Steelmaking-continuous casting rescheduling with ladle dispatch and oxygen-energy coupling"
+}

@@ -1,0 +1,5 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "durable_year_threshold": 100,
+  "cost_unit": "kusd"
+}

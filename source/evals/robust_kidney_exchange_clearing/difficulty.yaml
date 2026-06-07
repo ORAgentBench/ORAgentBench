@@ -1,0 +1,12 @@
+task: robust_kidney_exchange_clearing
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 3
+  total: 17
+  level: L5
+  band: hard
+rationale: "Robust kidney-exchange clearing requires enumerating 2/3-cycles and altruistic chains from 1908 donor edges, filtering successors, scoring stress-scenario robustness, and solving set packing with hospital-day, team, courier, region, lab, active-chain, and service-floor constraints."

@@ -1,0 +1,33 @@
+station_id,station_name,lat,lon,access_class,earliest_min,preferred_latest_min,latest_min,fixed_service_min,split_allowed,risk_zone,district
+S01,Port Richmond Fuel,40.6412,-74.1357,C,425,575,642,12,0,urban,N
+S02,Meadowlands Truck Stop,40.7904,-74.0736,B,455,690,755,10,0,industrial,N
+S03,Ironbound Service Plaza,40.7265,-74.1628,C,390,545,615,13,0,urban,N
+S04,Hackensack River Mobil,40.8841,-74.0439,A,480,720,790,9,0,suburban,N
+S05,Orange Valley Fuels,40.7718,-74.2419,B,520,760,828,11,0,suburban,NW
+S06,Montclair Ridge Station,40.8296,-74.2074,A,565,815,884,10,0,suburban,NW
+S07,Parsippany Fleet Fuel,40.8572,-74.4126,B,610,870,944,12,0,industrial,NW
+S08,Morristown East Pumps,40.7861,-74.4773,A,630,910,980,9,1,suburban,NW
+S09,Elizabeth Turnpike North,40.6768,-74.1985,C,400,560,626,14,0,urban,C
+S10,Union Yard Diesel,40.6947,-74.2821,B,465,690,760,11,0,industrial,C
+S11,Watchung Express Fuel,40.6378,-74.4499,A,545,805,875,9,0,suburban,W
+S12,Bridgewater Route 22,40.5937,-74.6216,B,610,870,940,12,0,suburban,W
+S13,Raritan Contractor Stop,40.5713,-74.6809,A,650,930,1000,10,0,industrial,W
+S14,Perth Amboy Harbor Fuel,40.5219,-74.2765,C,430,610,680,13,0,urban,S
+S15,Woodbridge Parkway,40.5604,-74.3003,B,500,725,795,10,0,suburban,S
+S16,Metuchen South Pumps,40.5362,-74.3604,A,560,815,882,9,0,suburban,S
+S17,Edison Fleet Island,40.5067,-74.3898,B,590,850,920,11,0,industrial,S
+S18,New Brunswick Central,40.4861,-74.4442,C,620,890,962,13,0,urban,S
+S19,Freehold County Fuel,40.2607,-74.2769,A,640,930,1005,10,0,suburban,SE
+S20,Asbury Coastal Service,40.2219,-74.0126,B,675,955,1030,12,1,suburban,SE
+S21,Red Bank Marina Diesel,40.3468,-74.0663,C,585,835,900,14,0,urban,SE
+S22,Long Branch Ocean Pumps,40.3024,-73.9911,A,705,990,1065,9,0,suburban,SE
+S23,Staten Island West,40.6034,-74.1927,B,405,600,670,11,0,urban,E
+S24,Bayonne Industrial Fuel,40.6689,-74.1014,C,440,640,710,14,0,industrial,E
+S25,Jersey City Heights,40.7385,-74.0612,A,500,720,790,12,0,urban,E
+S26,Hoboken Service Court,40.7498,-74.0329,A,520,742,812,13,0,urban,E
+S27,Newark Airport Perimeter,40.6895,-74.1745,B,390,565,635,12,0,industrial,C
+S28,Linden Refinery Road,40.6281,-74.2448,C,450,675,745,13,0,industrial,C
+S29,Sayreville Contractor Fuel,40.4597,-74.3608,A,595,845,918,10,0,industrial,S
+S30,Old Bridge Turnpike Pumps,40.4148,-74.3074,A,635,900,970,9,0,suburban,S
+S31,Teterboro Aviation Service,40.8509,-74.0617,B,470,690,762,12,0,industrial,N
+S32,Secaucus Meadow Fuel,40.7896,-74.0564,A,505,738,808,10,0,suburban,N

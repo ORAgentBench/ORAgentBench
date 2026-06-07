@@ -1,0 +1,50 @@
+{
+  "best_bound": 65531.62319401292,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 65582.24,
+    "total_cost": 65582.24
+  },
+  "generated_at": "2026-05-24T05:41:49.476296+00:00",
+  "mip_gap": 0.001,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 65582.24,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/IndustryOR_26_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 65531.62319401292,
+    "evaluation": {
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective": 65582.24,
+      "objective_sense": "minimize",
+      "pool_assignments": {
+        "NIGHT_CREW": 0.0,
+        "PART_TIME_FLEX": 26.0,
+        "REGULAR_CORE": 375.0,
+        "TRAINEE_SHADOW": 0.0
+      },
+      "relief_assignments": 26.0,
+      "total_cost": 65582.24,
+      "total_labor_cost": 65582.24,
+      "total_staff_assignments": 401.0
+    },
+    "mip_gap": 0.001,
+    "objective": 65582.24,
+    "objective_components": {
+      "relief_assignments": 26.0,
+      "total_labor_cost": 65582.24,
+      "total_staff_assignments": 401.0
+    },
+    "solution_path": "reference_solutions/IndustryOR_26_reference_solution.csv",
+    "status": "gaplimit",
+    "time_limit_seconds": 600.0
+  },
+  "task_name": "IndustryOR_26",
+  "time_limit_seconds": 600.0
+}

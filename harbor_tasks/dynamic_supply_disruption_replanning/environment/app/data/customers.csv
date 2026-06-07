@@ -1,0 +1,10 @@
+customer_id,segment,region,min_service_rate
+C_HOSP_NE,regional_hospital,east,0.93
+C_CLINIC_SE,clinic_group,south,0.9
+C_RETAIL_MW,retail_chain,central,0.88
+C_GOV_W,public_health,west,0.94
+C_LAB_NE,diagnostic_lab,east,0.91
+C_HOMECARE_S,homecare,south,0.87
+C_RETAIL_W,retail_chain,west,0.88
+C_CLINIC_MW,clinic_group,central,0.9
+C_STRATEGIC,strategic_account,central,0.98

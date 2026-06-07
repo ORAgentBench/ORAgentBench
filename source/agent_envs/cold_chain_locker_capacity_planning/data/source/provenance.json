@@ -1,0 +1,14 @@
+{
+  "data_policy": "Synthetic locker, module, zone-demand, and travel tables fixed as of 2026-05-18.",
+  "realism_adjustment": "Locker costs, staff/energy limits, zone demand, module ratings, travel times, and delivery costs were perturbed to look like mixed vendor quotes and route estimates.",
+  "scale_reduction": "Twelve candidate lockers, forty-eight demand zones, three temperature zones, and feasible zone-locker arcs.",
+  "scenario": "Cold-chain pickup locker module planning for grocery and pharmacy orders.",
+  "sources": [
+    {
+      "retained_structure": "Used only for facility-capacity and service-level scale cues; no source instance is copied.",
+      "title": "ORAgentBench local datasets",
+      "url": "ORAgentBench/source/datasets",
+      "year": 2026
+    }
+  ]
+}

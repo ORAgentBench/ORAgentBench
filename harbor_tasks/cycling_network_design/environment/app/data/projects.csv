@@ -1,0 +1,46 @@
+project_id,name,project_type,cost_km_equivalent,capex_mcad,planning_area,corridor_id,equity_priority,disruption_zone,notes
+PN_N20,Protected intersection treatment at N20,node_treatment,0.63,1.13,central,intersection_safety,1,central,Node treatment lowers intersection traffic stress for routing.
+PN_N30,Protected intersection treatment at N30,node_treatment,0.63,1.13,central,intersection_safety,1,central,Node treatment lowers intersection traffic stress for routing.
+PN_N21,Protected intersection treatment at N21,node_treatment,0.67,1.21,central,intersection_safety,1,downtown,Node treatment lowers intersection traffic stress for routing.
+PN_N31,Protected intersection treatment at N31,node_treatment,0.67,1.21,central,intersection_safety,1,downtown,Node treatment lowers intersection traffic stress for routing.
+PN_N02,Protected intersection treatment at N02,node_treatment,0.55,0.99,west,intersection_safety,0,west,Node treatment lowers intersection traffic stress for routing.
+PN_N12,Protected intersection treatment at N12,node_treatment,0.55,0.99,west,intersection_safety,0,west,Node treatment lowers intersection traffic stress for routing.
+PN_N22,Protected intersection treatment at N22,node_treatment,0.63,1.13,central,intersection_safety,0,downtown,Node treatment lowers intersection traffic stress for routing.
+PN_N32,Protected intersection treatment at N32,node_treatment,0.63,1.13,central,intersection_safety,0,downtown,Node treatment lowers intersection traffic stress for routing.
+PN_N42,Protected intersection treatment at N42,node_treatment,0.55,0.99,east,intersection_safety,1,east,Node treatment lowers intersection traffic stress for routing.
+PN_N52,Protected intersection treatment at N52,node_treatment,0.55,0.99,east,intersection_safety,1,east,Node treatment lowers intersection traffic stress for routing.
+PN_N23,Protected intersection treatment at N23,node_treatment,0.67,1.21,central,intersection_safety,0,downtown,Node treatment lowers intersection traffic stress for routing.
+PN_N33,Protected intersection treatment at N33,node_treatment,0.67,1.21,central,intersection_safety,0,downtown,Node treatment lowers intersection traffic stress for routing.
+PN_N24,Protected intersection treatment at N24,node_treatment,0.63,1.13,central,intersection_safety,0,central,Node treatment lowers intersection traffic stress for routing.
+PN_N34,Protected intersection treatment at N34,node_treatment,0.63,1.13,central,intersection_safety,0,central,Node treatment lowers intersection traffic stress for routing.
+PE_01,"Protected lane 0,1-1,1",edge_upgrade,0.85,2.29,west,south_crosstown,1,west,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_02,"Protected lane 1,1-2,1",edge_upgrade,0.85,2.29,west,south_crosstown,1,west,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_03,"Protected lane 2,1-3,1",edge_upgrade,1.1,3.25,central,south_crosstown,1,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_04,"Protected lane 3,1-4,1",edge_upgrade,1.1,3.25,central,south_crosstown,1,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_05,"Protected lane 4,1-5,1",edge_upgrade,0.85,2.29,east,south_crosstown,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_06,"Protected lane 0,2-1,2",edge_upgrade,0.97,2.62,west,midtown_spine,0,west,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_07,"Protected lane 1,2-2,2",edge_upgrade,0.97,2.62,west,midtown_spine,0,west,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_08,"Protected lane 2,2-3,2",edge_upgrade,1.22,3.6,central,midtown_spine,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_09,"Protected lane 3,2-4,2",edge_upgrade,1.22,3.6,central,midtown_spine,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_10,"Protected lane 4,2-5,2",edge_upgrade,0.97,2.62,east,midtown_spine,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_11,"Protected lane 0,3-1,3",edge_upgrade,0.85,2.29,west,north_crosstown,0,west,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_12,"Protected lane 1,3-2,3",edge_upgrade,0.85,2.29,west,north_crosstown,0,west,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_13,"Protected lane 2,3-3,3",edge_upgrade,1.1,3.25,central,north_crosstown,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_14,"Protected lane 3,3-4,3",edge_upgrade,1.1,3.25,central,north_crosstown,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_15,"Protected lane 4,3-5,3",edge_upgrade,0.85,2.29,east,north_crosstown,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_16,"Protected lane 2,0-2,1",edge_upgrade,1.18,3.48,central,west_central_northsouth,1,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_17,"Protected lane 3,0-3,1",edge_upgrade,1.18,3.48,central,east_central_northsouth,1,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_18,"Protected lane 4,0-4,1",edge_upgrade,0.93,2.51,east,east_gateway_northsouth,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_19,"Protected lane 2,1-2,2",edge_upgrade,1.18,3.48,central,west_central_northsouth,1,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_20,"Protected lane 3,1-3,2",edge_upgrade,1.18,3.48,central,east_central_northsouth,1,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_21,"Protected lane 4,1-4,2",edge_upgrade,0.93,2.51,east,east_gateway_northsouth,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_22,"Protected lane 2,2-2,3",edge_upgrade,1.18,3.48,central,west_central_northsouth,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_23,"Protected lane 3,2-3,3",edge_upgrade,1.18,3.48,central,east_central_northsouth,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_24,"Protected lane 4,2-4,3",edge_upgrade,0.93,2.51,east,east_gateway_northsouth,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_25,"Protected lane 2,3-2,4",edge_upgrade,1.18,3.48,central,west_central_northsouth,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_26,"Protected lane 3,3-3,4",edge_upgrade,1.18,3.48,central,east_central_northsouth,0,downtown,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_27,"Protected lane 4,3-4,4",edge_upgrade,0.93,2.51,east,east_gateway_northsouth,1,east,Converts a high-stress road segment into a low-stress protected bikeway.
+PE_BR01,Grade-separated connector N02-N22,edge_upgrade,1.25,4.75,central,south_rail_underpass,1,downtown,Higher-cost shortcut that removes a major cycling barrier.
+PE_BR02,Grade-separated connector N23-N43,edge_upgrade,1.15,4.37,east,east_rail_underpass,1,east,Higher-cost shortcut that removes a major cycling barrier.
+PE_BR03,Grade-separated connector N12-N32,edge_upgrade,1.35,5.13,central,midtown_bridge,0,downtown,Higher-cost shortcut that removes a major cycling barrier.
+PE_BR04,Grade-separated connector N21-N41,edge_upgrade,1.2,4.56,east,south_gateway_bridge,1,east,Higher-cost shortcut that removes a major cycling barrier.

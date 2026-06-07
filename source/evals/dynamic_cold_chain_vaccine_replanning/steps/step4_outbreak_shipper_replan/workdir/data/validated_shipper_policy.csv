@@ -1,0 +1,4 @@
+stage,start_week,end_week,dc_id,customer_id,product_id,box_capacity_tons,weekly_box_limit,cost_per_box
+week6,6,10,DC_WEST,MOBILE_FIELD,V_MRNA,6.0,9,185
+week6,6,10,DC_SOUTH,MOBILE_FIELD,V_MRNA,5.4,8,205
+week6,6,10,DC_NORTHEAST,MOBILE_FIELD,V_MRNA,5.2,4,238

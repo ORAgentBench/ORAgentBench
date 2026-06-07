@@ -1,0 +1,3 @@
+mars_group_id,gate_id_a,gate_id_b,widebody_class_threshold,note
+MARS_T1_B,G_A3,G_A4,2,T1 B-concourse flexible stand pair: two narrow-bodies may use both gates but one wide-body occupies the combined envelope
+MARS_T2_D,G_B3,G_B4,2,T2 D-concourse flexible stand pair: two narrow-bodies may use both gates but one wide-body occupies the combined envelope

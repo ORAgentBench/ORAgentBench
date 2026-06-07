@@ -1,0 +1,18 @@
+stage,machine_id,product_id,hours_per_unit,route_note
+A,A1,CORE_I,0.050,Seed eligible route
+A,A2,CORE_I,0.070,Seed eligible route
+B,B1,CORE_I,0.060,Seed eligible route
+B,B2,CORE_I,0.040,Seed eligible route
+B,B3,CORE_I,0.070,Seed eligible route
+A,A1,PRECISION_II,0.100,Seed eligible route
+A,A2,PRECISION_II,0.090,Seed eligible route
+B,B1,PRECISION_II,0.080,Seed B1-only route
+A,A2,STERILE_III,0.120,Seed A2-only route
+B,B2,STERILE_III,0.110,Seed B2-only route
+A,A1,LIGHT_IV,0.060,Expanded light product route
+A,A2,LIGHT_IV,0.065,Expanded light product route
+B,B1,LIGHT_IV,0.055,Expanded light product route
+B,B3,LIGHT_IV,0.050,Expanded light product route
+A,A2,PREMIUM_V,0.105,Premium validation route
+B,B2,PREMIUM_V,0.090,Premium precision finish
+B,B3,PREMIUM_V,0.115,Secondary premium finish

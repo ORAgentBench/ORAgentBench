@@ -1,0 +1,4 @@
+vendor_id,usual_days,usual_window,affected_skill,context_note
+FRESH_BOX,MON/WED/FRI,06:00-10:00,stock,Hard staffing increments are in demand_adjustments.csv
+DAIRY_RUN,MON/FRI,08:00-10:00,stock,Context only
+PROMO_DISPLAY,FRI/SAT,12:00-20:00,cashier,Hard promo increments are in demand_adjustments.csv

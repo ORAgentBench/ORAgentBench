@@ -1,0 +1,11 @@
+relay_id,relay_name,district_id,distance_km,max_total_drops,criticality_tier,terrain_class
+R_NORTH_PASS,North Pass ridge relay,D_NORTH,450,3,1,mountain
+R_PINE_CREEK,Pine Creek valley repeater,D_NORTH,480,3,2,forest
+R_ALPINE_FIRE,Alpine fire lookout relay,D_NORTH,515,2,1,alpine
+R_COAST_LINK,Coast Link microwave hop,D_COAST,540,3,1,coastal
+R_HARBOR_EDGE,Harbor Edge repeater,D_COAST,510,2,2,harbor
+R_ISLAND_VIEW,Island View relay,D_COAST,585,2,2,island
+R_URBAN_CORE,Urban Core dispatch relay,D_URBAN,390,3,1,urban
+R_RIVER_GATE,River Gate public safety relay,D_URBAN,420,2,2,river
+R_EAST_PLATEAU,East Plateau microwave hop,D_EAST,560,3,1,plateau
+R_CANYON_BEND,Canyon Bend repeater,D_EAST,610,2,2,canyon

@@ -1,0 +1,5 @@
+sku_id,min_sequence,max_sequence,max_weighted_average_sequence,reason
+F_CHILLED_GEL,,2,2.0,Gel packs must be loaded before cold-chain validation closes
+L_COLD_SENSOR,,2,2.0,Cold sensors must be loaded in AM reefer-capable positions
+K_SOLAR_INVERTER,,4,3.2,QA release requires most inverter cartons before late PM
+M_DG_LABEL_KIT,3,,,DG labels cannot be staged before convoy supervision begins

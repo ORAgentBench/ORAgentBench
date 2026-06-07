@@ -1,0 +1,9 @@
+scenario_id,probability,description
+S01,0.24,Nominal flow with small random service variation
+S02,0.16,Rhine low-water slowdown reduces barge reliability
+S03,0.13,Rail labor disruption cuts corridor train capacity
+S04,0.14,Antwerp terminal congestion and late berth releases
+S05,0.11,Truck market stress after a highway closure
+S06,0.09,Hazmat inspection wave at inland terminals
+S07,0.08,Severe combined rail and river disruption
+S08,0.05,Cold-chain peak with reefer handling bottlenecks

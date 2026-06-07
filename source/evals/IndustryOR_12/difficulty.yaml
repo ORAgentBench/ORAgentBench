@@ -1,0 +1,12 @@
+task: IndustryOR_12
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 3
+  total: 12
+  level: L4
+  band: medium
+rationale: "Multi-month, multi-plant fixed-charge container substitution planning couples setup, labor, resin, inventory, substitution, service rules, and contracts; direct MIP solving is expected with formulation-aware modeling."

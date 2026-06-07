@@ -1,0 +1,29 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 139170.69611067677,
+    "total_cost": 320584.0
+  },
+  "generated_at": "2026-05-24T12:53:09Z",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 139170.69611067677,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/naloxone_drone_response_network_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": null,
+    "candidate_policies_checked": 453,
+    "feasible_policies_seen": 2,
+    "objective": 139170.69611067677,
+    "runtime_seconds": 3.2510337829589844,
+    "solution_path": "reference_solutions/naloxone_drone_response_network_reference_solution.csv",
+    "status": "heuristic_complete"
+  },
+  "task_name": "naloxone_drone_response_network",
+  "time_limit_seconds": 300.0
+}

@@ -1,0 +1,8 @@
+{
+  "seed_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 96,
+  "seed_core": "Steel pipe cutting-stock pattern selection with a cap on active patterns, at most five pieces per raw pipe, remnant limits, and frequency-ranked pattern surcharges.",
+  "expanded_core": "A realistic daily pipe-cutting task with lot-specific usable lengths, kerf, grade and finish eligibility, shift capacity, release minimums, service commitments, forbidden same-pipe pairings, surplus penalties, and rank surcharges.",
+  "data_design": "Synthetic but operationally plausible non-round lengths, costs, demands, capacities, and setup times were chosen so the new rules affect feasibility and cost while preserving a direct pattern-based MIP solution path.",
+  "public_boundary": "This provenance file remains in the source layer and is excluded from generated Harbor task packages."
+}

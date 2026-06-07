@@ -1,0 +1,31 @@
+month,dc_id,product_id,max_inventory_tons,rule_note
+2026-01,D_CHICAGO,BINDER_FASTSET,1200,fast-set binder has short shelf life
+2026-01,D_DETROIT,BINDER_FASTSET,800,fast-set binder has short shelf life
+2026-01,D_INDIANAPOLIS,BINDER_FASTSET,900,fast-set binder has short shelf life
+2026-01,D_MINNEAPOLIS,BINDER_FASTSET,700,fast-set binder has short shelf life
+2026-01,D_STLOUIS,BINDER_FASTSET,700,fast-set binder has short shelf life
+2026-02,D_CHICAGO,BINDER_FASTSET,1500,fast-set binder has short shelf life
+2026-02,D_DETROIT,BINDER_FASTSET,900,fast-set binder has short shelf life
+2026-02,D_INDIANAPOLIS,BINDER_FASTSET,1000,fast-set binder has short shelf life
+2026-02,D_MINNEAPOLIS,BINDER_FASTSET,700,fast-set binder has short shelf life
+2026-02,D_STLOUIS,BINDER_FASTSET,850,fast-set binder has short shelf life
+2026-03,D_CHICAGO,BINDER_FASTSET,1800,fast-set binder has short shelf life
+2026-03,D_DETROIT,BINDER_FASTSET,1100,fast-set binder has short shelf life
+2026-03,D_INDIANAPOLIS,BINDER_FASTSET,1300,fast-set binder has short shelf life
+2026-03,D_MINNEAPOLIS,BINDER_FASTSET,800,fast-set binder has short shelf life
+2026-03,D_STLOUIS,BINDER_FASTSET,1000,fast-set binder has short shelf life
+2026-04,D_CHICAGO,BINDER_FASTSET,1600,fast-set binder has short shelf life
+2026-04,D_DETROIT,BINDER_FASTSET,950,fast-set binder has short shelf life
+2026-04,D_INDIANAPOLIS,BINDER_FASTSET,1100,fast-set binder has short shelf life
+2026-04,D_MINNEAPOLIS,BINDER_FASTSET,750,fast-set binder has short shelf life
+2026-04,D_STLOUIS,BINDER_FASTSET,900,fast-set binder has short shelf life
+2026-05,D_CHICAGO,BINDER_FASTSET,1000,fast-set binder has short shelf life
+2026-05,D_DETROIT,BINDER_FASTSET,700,fast-set binder has short shelf life
+2026-05,D_INDIANAPOLIS,BINDER_FASTSET,850,fast-set binder has short shelf life
+2026-05,D_MINNEAPOLIS,BINDER_FASTSET,500,fast-set binder has short shelf life
+2026-05,D_STLOUIS,BINDER_FASTSET,650,fast-set binder has short shelf life
+2026-06,D_CHICAGO,BINDER_FASTSET,0,no fast-set carryover after the final contract month
+2026-06,D_DETROIT,BINDER_FASTSET,0,no fast-set carryover after the final contract month
+2026-06,D_INDIANAPOLIS,BINDER_FASTSET,0,no fast-set carryover after the final contract month
+2026-06,D_MINNEAPOLIS,BINDER_FASTSET,0,no fast-set carryover after the final contract month
+2026-06,D_STLOUIS,BINDER_FASTSET,0,no fast-set carryover after the final contract month

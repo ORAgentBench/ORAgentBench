@@ -1,0 +1,12 @@
+task: smart_building_demand_response_dispatch
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 1
+  total: 6
+  level: L2
+  band: easy
+rationale: "Continuous smart-building demand response LP with 12 zones and 9 periods, event reduction requests, critical-load floors, comfort-budget accumulation, rebound balance, prefix rebound causality, per-period shed/rebound caps, and unmet request penalties."

@@ -1,0 +1,5 @@
+region,min_transplants,max_net_export_deficit,credit_weight
+NORTH,8,3,1.18
+SOUTH,8,3,1.05
+EAST,7,2,1.1
+WEST,8,2,1.12

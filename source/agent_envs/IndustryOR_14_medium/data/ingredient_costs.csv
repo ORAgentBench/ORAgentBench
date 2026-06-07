@@ -1,0 +1,15 @@
+ingredient_id,cost_per_100g,quoted_supplier,quote_note
+CHICKEN,3.00,NORTHSIDE_MEATS,Base weekly quote
+SALMON,5.00,HARBOR_SEAFOOD,Premium limited quote
+TOFU,1.50,RIVER_BEAN,Vegetarian program quote
+LENTILS,1.10,DRY_GOODS_CO,Pantry bulk rate
+EGG,1.20,NORTHSIDE_MEATS,Cold-prep pack quote
+TURKEY,3.20,NORTHSIDE_MEATS,Sliced tray quote
+BROCCOLI,1.20,GREEN_VALLEY,Fresh produce quote
+CARROTS,0.80,GREEN_VALLEY,Fresh produce quote
+SPINACH,1.50,GREEN_VALLEY,Washed salad quote
+BELL_PEPPER,1.00,GREEN_VALLEY,Fresh produce quote
+MUSHROOMS,2.00,URBAN_FUNGI,Saute pack quote
+ZUCCHINI,0.90,GREEN_VALLEY,Fresh produce quote
+PEAS,1.30,DRY_GOODS_CO,Frozen pack quote
+SWEET_POTATO,0.90,GREEN_VALLEY,Roast pack quote

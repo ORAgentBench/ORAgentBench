@@ -1,0 +1,7 @@
+autoclave_id,start_min,end_min,reason
+AC1,1320,1435,door seal pressure check
+AC2,2190,2325,vacuum manifold leak test
+AC3,930,1030,thermocouple calibration
+AC1,3340,3460,nitrogen purge inspection
+AC2,4520,4635,door seal retorque
+AC3,4980,5095,vacuum pump oil service

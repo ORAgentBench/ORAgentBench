@@ -1,0 +1,13 @@
+{
+  "events": [
+    {
+      "event_id": "E001",
+      "event_type": "process",
+      "operation_id": "L001_OP1",
+      "machine_id": "IMP_A1",
+      "start_min": 123.4,
+      "end_min": 156.7,
+      "batch_id": "B001"
+    }
+  ]
+}

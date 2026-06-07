@@ -1,0 +1,12 @@
+task: retail_media_campaign_allocation
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 1
+  data_scale: 1
+  problem_understanding: 1
+  total: 5
+  level: L2
+  band: easy
+rationale: "Continuous retail-media allocation LP over 28 campaigns, 9 channels, and 8 days, with eligibility, channel capacity, campaign delivery min/max, budgets, brand-safety tiers, and max channel-share constraints."

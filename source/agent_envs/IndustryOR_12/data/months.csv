@@ -1,0 +1,10 @@
+month,period_index,quarter,season_factor,season_note
+2026-01,1,Q1,0.92,post-holiday demand reset
+2026-02,2,Q1,0.98,steady retail replenishment
+2026-03,3,Q1,1.05,spring food-service promotions
+2026-04,4,Q2,1.1,school and catering build
+2026-05,5,Q2,1.0,normal production month
+2026-06,6,Q2,0.96,maintenance and resin transition
+2026-07,7,Q3,1.18,summer logistics peak
+2026-08,8,Q3,1.12,industrial shipment peak
+2026-09,9,Q3,1.04,quarter-close replenishment

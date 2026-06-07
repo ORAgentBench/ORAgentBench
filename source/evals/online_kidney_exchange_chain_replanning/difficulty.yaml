@@ -1,0 +1,12 @@
+task: online_kidney_exchange_chain_replanning
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 3
+  total: 17
+  level: L5
+  band: hard
+rationale: "Online kidney exchange replanning requires enumerating two/three-cycles and altruistic chains, restricted set-packing, hospital/day and crossmatch capacities, region fairness and export rules, courier blackouts, bridge capacity, failure risk, and frozen commitment repair."

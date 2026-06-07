@@ -1,0 +1,13 @@
+reticle_id,start_min,end_min,status,notes
+RET_LA,0,3600,available,primary mask set
+RET_LB,0,3600,available,primary mask set
+RET_RF,0,3600,available,primary mask set
+RET_RF,2379.8,2453.3,unavailable,inspection hold or shared mask checkout
+RET_PM,0,3600,available,primary mask set
+RET_PM,2394.0,2467.5,unavailable,inspection hold or shared mask checkout
+RET_IS,0,3600,available,primary mask set
+RET_MC,0,3600,available,primary mask set
+RET_MC,2388.6,2462.1,unavailable,inspection hold or shared mask checkout
+RET_SIC,0,3600,available,primary mask set
+RET_SIC,2385.3,2443.8,unavailable,inspection hold or shared mask checkout
+RET_SIC,1330.8,1421.8,unavailable,inspection hold or shared mask checkout

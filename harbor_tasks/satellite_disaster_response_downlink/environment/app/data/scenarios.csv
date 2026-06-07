@@ -1,0 +1,5 @@
+scenario_id,probability,description,target_profit
+S_CLEAR,0.42,Nominal cloud forecast and all stations available,1680
+S_TROPICAL_CLOUDS,0.28,Tropical cloud deck reduces usable imagery over coastal flood zones,1260
+S_WILDFIRE_SMOKE,0.18,Wildfire smoke degrades western fire observations and shifts value to flood mapping,1160
+S_STATION_OUTAGE,0.12,One high-rate downlink station loses an antenna block during the middle of the horizon,1080

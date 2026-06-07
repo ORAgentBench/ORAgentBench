@@ -1,0 +1,12 @@
+task: home_healthcare_routing
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 13
+  level: L4
+  band: medium
+rationale: "Small but rich home-healthcare routing and scheduling MIP with caregiver routes, service time windows, lunch, kit handoffs and restock, infection cleanup state, territory and acuity limits, clinical handoff gaps, and prior-day recovery rules."

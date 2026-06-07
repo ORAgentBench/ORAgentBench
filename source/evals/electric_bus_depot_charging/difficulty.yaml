@@ -1,0 +1,12 @@
+task: electric_bus_depot_charging
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 12
+  level: L4
+  band: medium
+rationale: "Time-indexed bus assignment and depot charging model with SOC recursion, charger compatibility, taper bands, feeder/site/aisle/crew capacities, sessions, service blocks, and peak-demand cost; sparse feasible tuple construction is useful but a direct MIP is natural."

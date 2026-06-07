@@ -1,0 +1,7 @@
+product_id,family,hold_cost_per_ton_week,shortage_penalty_per_ton,strategic_shortage_penalty_per_ton,reserve_class
+P_CORE,sterile_kit,7.6,640,1800,critical
+P_PLUS,sterile_kit,8.2,710,1950,critical
+P_COLD,cold_chain,10.4,860,2300,cold
+P_BULK,bulk_pack,5.1,420,1200,standard
+P_RAPID,rapid_test,9.7,780,2150,critical
+P_SERVICE,service_bundle,6.8,560,1500,standard

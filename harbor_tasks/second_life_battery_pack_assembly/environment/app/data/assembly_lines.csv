@@ -1,0 +1,4 @@
+line_id,line_type,available_hours,variable_cost_per_hour
+L01,module_A,52.6,33.40
+L02,module_B,48.1,36.70
+L03,flex_line,56.3,41.20

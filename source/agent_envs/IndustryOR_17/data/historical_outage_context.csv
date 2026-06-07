@@ -1,0 +1,11 @@
+relay_id,households_dependent,last_major_outage_hours,backup_power_hours,context_note
+R_NORTH_PASS,3000,24,14,Demand context only
+R_PINE_CREEK,3450,27,16,Demand context only
+R_ALPINE_FIRE,3900,30,18,Demand context only
+R_COAST_LINK,4350,33,20,Demand context only
+R_HARBOR_EDGE,4800,36,22,Demand context only
+R_ISLAND_VIEW,5250,39,14,Demand context only
+R_URBAN_CORE,5700,42,16,Demand context only
+R_RIVER_GATE,6150,45,18,Demand context only
+R_EAST_PLATEAU,6600,48,20,Demand context only
+R_CANYON_BEND,7050,51,22,Demand context only

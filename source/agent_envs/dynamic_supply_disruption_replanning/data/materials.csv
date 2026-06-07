@@ -1,0 +1,5 @@
+material_id,description,regular_unit_cost,emergency_unit_cost
+MAT_A,medical-grade carton board,114,168
+MAT_B,sterile polymer resin,146,238
+MAT_C,cold-chain liner film,172,284
+MAT_D,diagnostic reagent pouch,205,330

@@ -1,0 +1,14 @@
+{
+  "data_policy": "Synthetic reclaimed-water source, user, and quality tables fixed as of 2026-05-18.",
+  "realism_adjustment": "Water availability, lane capacity, demand, treatment cost, and contaminant limits were changed from rounded planning values to lab- and meter-style decimals.",
+  "scale_reduction": "Seven reuse sources, twelve users, and feasible transfer lanes.",
+  "scenario": "Industrial water reuse blending for process-water demand under quality limits.",
+  "sources": [
+    {
+      "retained_structure": "Used only for numeric scale and tabular structure cues; no source instance is copied.",
+      "title": "ORAgentBench local datasets",
+      "url": "ORAgentBench/source/datasets",
+      "year": 2026
+    }
+  ]
+}

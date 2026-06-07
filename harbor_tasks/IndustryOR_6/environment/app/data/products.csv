@@ -1,0 +1,7 @@
+product_id,description,family,processing_hours_per_unit,conversion_cost_per_unit,holding_cost_per_unit_quarter,delay_penalty_per_unit_quarter,terminal_min_inventory,warehouse_space_units,max_horizon_subcontract_share
+PROD_I,standard modular drive assembly,A,2.00,18,5.0,20,180,1.00,0.24
+PROD_II,heavy-duty drive assembly,A,4.00,32,5.0,20,180,1.35,0.22
+PROD_III,precision servo assembly,B,3.00,28,5.0,10,180,1.15,0.18
+PROD_IV,compact retrofit assembly,A,2.60,24,4.6,16,150,0.92,0.30
+PROD_V,sealed outdoor assembly,B,3.70,36,6.2,24,140,1.45,0.20
+PROD_VI,export-certified assembly kit,C,5.20,48,7.5,32,110,1.80,0.26

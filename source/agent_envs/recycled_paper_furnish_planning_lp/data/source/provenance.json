@@ -1,0 +1,33 @@
+{
+  "adaptation": "Changed the paper-recycling setting into a medium-large continuous LP with first-stage fiber contracts, scenario-wise spot supply, machine-grade production, quality blending, inventory, and service recourse.",
+  "scale": {
+    "grades": 7,
+    "machines": 5,
+    "scenario_demand_rows": 1176,
+    "scenario_spot_rows": 2688,
+    "scenarios": 14,
+    "sources": 16,
+    "weeks": 12
+  },
+  "source_snapshot_date": "2026-05-22",
+  "sources": [
+    {
+      "retained_structure": "paper recycling production planning with circular-economy resource and waste considerations",
+      "title": "A decision support framework for sustainable production planning of paper recycling systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0360835223005247",
+      "year": 2023
+    },
+    {
+      "retained_structure": "recycled-fiber quality attributes such as strength, optical quality, and furnish blending",
+      "title": "Background Paper on Recycled Fiber Opportunities",
+      "url": "https://conservancy.umn.edu/bitstreams/3c75351d-7ad4-4473-b5eb-04a9ff62ec77/download"
+    },
+    {
+      "retained_structure": "production and inventory planning context for tissue paper operations",
+      "title": "The Optimization of Production and Inventory Management Processes in Tissue Paper Production",
+      "url": "https://rsisinternational.org/journals/ijrsi/articles/the-optimization-of-production-and-inventory-management-processes-in-tissue-paper-production-the-goal-programming-approach/",
+      "year": 2024
+    }
+  ],
+  "task": "recycled_paper_furnish_planning_lp"
+}

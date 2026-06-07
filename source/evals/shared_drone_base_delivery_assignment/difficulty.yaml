@@ -1,0 +1,12 @@
+task: shared_drone_base_delivery_assignment
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 1
+  constraint_coupling: 2
+  dynamic_structure: 0
+  data_scale: 2
+  problem_understanding: 1
+  total: 6
+  level: L2
+  band: easy
+rationale: "Fixed-charge shared drone base assignment MIP with 14 bases, 84 demand zones, 1107 feasible arcs, base opening, integer battery staging, continuous package assignment, service floors, sortie, pilot-hour, and battery-slot capacities."

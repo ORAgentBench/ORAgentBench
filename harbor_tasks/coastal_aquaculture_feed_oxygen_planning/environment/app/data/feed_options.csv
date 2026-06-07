@@ -1,0 +1,5 @@
+feed_id,name,protein_fraction,fishmeal_share,cost_per_kg,oxygen_load_per_kg,digestibility
+F01,standard_marine,0.412,0.210,1.380,0.170,0.820
+F02,high_protein_insect,0.468,0.096,1.640,0.060,0.780
+F03,algae_oil_finish,0.384,0.052,1.510,0.030,0.690
+F04,winter_dense,0.438,0.145,1.570,0.110,0.760

@@ -1,0 +1,10 @@
+policy_id,description,value
+P_REQUIRED_SERVICE_NODE,Every service primary and backup chain must pass through the service node listed for that service,1
+P_NO_LOOPS,Paths must be simple: no repeated nodes within one service/path pair,1
+P_LINK_DISJOINT,The primary and backup paths of the same service may not use the same directed link,1
+P_RISK_DISJOINT,The primary and backup paths of the same service may not use links with the same nonempty risk_group,1
+P_SHARED_CAPACITY,Across all services the sum of primary committed bandwidth plus fractional backup reservations on a link may not exceed the published utilization limit times link capacity,0.92
+P_SINGLE_RISK_OUTAGE,For every nonempty shared-risk group outage services whose primary path touches the failed group must switch to backup while all other services stay on primary; active committed traffic must fit on surviving links,1
+P_SERVICE_LATENCY,Primary and backup latency ceilings are service-specific in service_demands.csv,1
+P_SERVICE_BANDWIDTH,Primary and backup bottleneck floors are service-specific in service_demands.csv,1
+P_TRADE_PRIMARY_PROVIDER,TRADE_FEED primary path must avoid the provider named in primary_forbidden_provider,MetroWave

@@ -1,0 +1,17 @@
+{
+  "task_name": "IndustryOR_36",
+  "objective": "minimize_total_distance",
+  "depot": {
+    "node_id": "DEPOT",
+    "x": 40.0,
+    "y": 50.0,
+    "shift_start": 0.0,
+    "shift_end": 1236.0
+  },
+  "distance_unit": "euclidean_coordinate_units",
+  "travel_time_multiplier": 1.0,
+  "feasibility_tolerance": 0.001,
+  "time_tolerance": 0.001,
+  "binary_tolerance": 0.000001,
+  "integrality_tolerance": 0.000001
+}

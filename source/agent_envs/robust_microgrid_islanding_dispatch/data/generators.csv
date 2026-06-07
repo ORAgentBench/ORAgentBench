@@ -1,0 +1,4 @@
+generator_id,min_kw,max_kw,ramp_up_kw,ramp_down_kw,startup_cost,no_load_cost_per_hour,marginal_cost_per_kwh,emission_kg_per_kwh,min_up_hours,min_down_hours,inertia_score
+G1,260,1050,520,520,1800,420,118,0.58,3,2,3.2
+G2,180,760,390,390,1300,310,137,0.48,2,2,2.4
+G3,120,520,300,300,900,230,169,0.32,1,1,1.5

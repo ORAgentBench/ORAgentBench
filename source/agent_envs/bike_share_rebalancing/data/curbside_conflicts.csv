@@ -1,0 +1,9 @@
+conflict_group,station_id,note
+CG_MIDTOWN_6AVE,S001,shared late-night curb crew with Bryant Library
+CG_MIDTOWN_6AVE,S003,shared late-night curb crew with Herald Square
+CG_FINANCIAL_FERRY,S013,narrow ferry-terminal curb shared with Battery Esplanade
+CG_FINANCIAL_FERRY,S014,narrow ferry-terminal curb shared with FiDi Ferry
+CG_BROOKLYN_NORTH,S007,bridge approach curb conflicts with Greenpoint truck staging
+CG_BROOKLYN_NORTH,S008,bridge approach curb conflicts with Williamsburg truck staging
+CG_QUEENS_NORTH,S010,Queens northern route uses one curbside service crew
+CG_QUEENS_NORTH,S015,Queens northern route uses one curbside service crew

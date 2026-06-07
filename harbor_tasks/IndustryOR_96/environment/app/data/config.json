@@ -1,0 +1,10 @@
+{
+  "task_name": "IndustryOR_96",
+  "max_active_patterns": 8,
+  "max_pieces_per_pipe": 5,
+  "max_distinct_sizes_per_pattern": 4,
+  "reference_pipe_value": 104.65,
+  "feasibility_tolerance": 0.000001,
+  "integrality_tolerance": 0.000001,
+  "binary_tolerance": 0.000001
+}

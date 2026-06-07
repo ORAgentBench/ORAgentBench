@@ -1,0 +1,4 @@
+yard_block,hour_start,hour_end,max_reefer_plugs,max_move_rate,note
+YN,0,36,55,420,north yard reefer and tractor capacity
+YC,0,36,60,360,central yard reefer and tractor capacity
+YS,0,36,45,380,south yard reefer and tractor capacity

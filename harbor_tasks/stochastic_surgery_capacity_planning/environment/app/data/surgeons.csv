@@ -1,0 +1,13 @@
+surgeon_id,specialties,available_days,max_minutes_per_day,max_cases_per_day
+CARD_A,cardio,1|2|3|4|5,420,3
+CARD_B,cardio,1|2|3|4|5,420,3
+NEURO_A,neuro,1|2|3|4|5,420,3
+NEURO_B,neuro,1|2|3|4|5,360,3
+ORTHO_A,ortho,1|2|3|4|5,420,3
+ORTHO_B,ortho,1|2|3|4|5,420,3
+GEN_A,general,1|2|3|4|5,420,3
+GEN_B,general,1|2|3|4|5,420,3
+URO_A,urology,1|2|3|4|5,420,3
+URO_B,urology,1|2|3|4|5,360,3
+ENT_A,ent,1|2|3|4|5,360,3
+ENT_B,ent,1|2|3|4|5,360,3

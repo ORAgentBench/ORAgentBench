@@ -1,0 +1,9 @@
+resource,start_min,end_min,capacity
+ndt_cell,0,720,1
+ndt_cell,720,1440,2
+ndt_cell,1440,2160,2
+ndt_cell,2160,2880,1
+ndt_cell,2880,3600,2
+ndt_cell,3600,4320,2
+ndt_cell,4320,5040,1
+ndt_cell,5040,5760,2

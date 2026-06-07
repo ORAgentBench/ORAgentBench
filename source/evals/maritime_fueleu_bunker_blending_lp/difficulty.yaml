@@ -1,0 +1,12 @@
+task: maritime_fueleu_bunker_blending_lp
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 3
+  data_scale: 3
+  problem_understanding: 3
+  total: 11
+  level: L3
+  band: medium
+rationale: "Large two-stage stochastic bunker-blending LP with first-stage contract lifts, scenario spot supply and voyage fuel recourse, 24 scenarios, 360 voyages, 23040 spot-supply rows, fuel eligibility, FuelEU/ETS compliance, OPS limits, and CVaR risk."

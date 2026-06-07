@@ -1,0 +1,4 @@
+supplier_id,customer_id,product_id,allowed,notes
+SUB_EXPORT,C_EXPORT,PROD_VI,1,Export supplier is qualified for export-certified kits.
+SUB_PRECISION,C_STRATEGIC,PROD_III,1,Precision supplier can serve strategic servo account.
+SUB_HEAVY,C_DOMESTIC,PROD_II,1,Heavy supplier can serve domestic framework orders.

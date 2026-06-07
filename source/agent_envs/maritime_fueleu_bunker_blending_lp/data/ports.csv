@@ -1,0 +1,11 @@
+port_id,port_name,region,is_eu_port,ops_available,shore_power_price_usd_per_mwh,monthly_ops_mwh_limit
+RTM,Rotterdam,EU,1,1,43.2,6120
+HAM,Hamburg,EU,1,1,45.7,5480
+ALG,Algeciras,EU,1,1,48.5,4920
+PIR,Piraeus,EU,1,1,51.3,4630
+ANT,Antwerp,EU,1,1,44.6,5750
+SIN,Singapore,Asia,0,0,58.1,4280
+SHA,Shanghai,Asia,0,0,55.4,4010
+BUS,Busan,Asia,0,0,52.9,3560
+LAX,Los Angeles,NorthAmerica,0,1,61.8,3390
+TAN,TangerMed,Africa,0,0,49.9,2860

@@ -1,0 +1,14 @@
+station_id,name,priority_class,demand_scale
+S01,metro trauma corridor,critical,1.0
+S02,airport emergency apron,critical,1.25
+S03,river freight terminal,critical,1.08
+S04,coastal evacuation hub,critical,1.15
+S05,north commuter retail,standard,0.92
+S06,west rural cooperative,remote,0.75
+S07,highland snow route,remote,0.7
+S08,industrial park fleet yard,standard,1.05
+S09,south logistics cluster,standard,1.02
+S10,coastal marina response,remote,0.68
+S11,metro retail reserve,standard,0.97
+S12,turnpike contra-flow service plaza,critical,1.18
+S13,island ferry emergency pier,remote,0.64

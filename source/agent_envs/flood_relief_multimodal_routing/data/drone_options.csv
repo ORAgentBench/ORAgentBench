@@ -1,0 +1,33 @@
+shelter_id,launch_node,flight_minutes,landing_risk,payload_feasible,notes
+H09,S02,34,2,0,too heavy for single drone payload
+H09,S04,28,3,0,too heavy for single drone payload
+H10,S02,42,3,0,too heavy for single drone payload
+H10,S06,38,3,0,too heavy for single drone payload
+H11,S02,36,2,1,clear roof marker
+H11,S06,32,3,1,trees near return
+H12,S04,24,4,1,poor launch clearance at S04 blocks use
+H12,S07,29,2,1,open levee approach
+H13,S02,46,3,0,too heavy for single drone payload
+H13,S04,35,4,0,too heavy and poor clearance
+H14,S06,33,2,0,too heavy for single drone payload
+H14,S10,30,2,0,too heavy for single drone payload
+H15,S10,28,2,0,slightly over payload
+H15,S13,22,3,0,poor launch clearance and over payload
+H16,S06,40,3,0,too heavy for single drone payload
+H16,S07,34,2,0,too heavy for single drone payload
+H17,S07,26,2,1,open parking lot
+H17,S13,20,4,1,poor launch clearance at S13 blocks use
+H18,S04,22,3,1,poor launch clearance at S04 blocks use
+H18,S07,27,2,1,open road shoulder
+H19,S10,38,3,0,over payload
+H19,S12,42,2,0,over payload
+H20,S10,30,2,1,short water crossing
+H20,S12,24,1,1,roof pad available
+H21,S10,44,3,0,over payload
+H21,S13,28,4,0,poor clearance and over payload
+H22,S04,18,3,1,poor launch clearance at S04 blocks use
+H22,S03,31,1,1,clinic parking deck launch
+H23,S02,25,2,1,ferry roof marker
+H23,S08,30,2,1,rail yard launch
+H24,S06,26,2,0,over payload
+H24,S05,37,2,0,over payload

@@ -1,0 +1,9 @@
+{
+  "seed_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 26,
+  "hard_ordinal": 7,
+  "seed_core": "Choose staff starting at fixed times and working continuous shifts so every 24-hour demand interval is covered with minimum staffing.",
+  "synthetic_expansion": "Expanded to a weekly 24-hour convenience-store roster with role/skill coverage, day-type demand tables, delivery/promo adjustments, handoff windows, template availability, labor budget, relief-share controls, and contextual footfall/vendor tables.",
+  "scale_choice": "Medium L3 target: moderate weekly data and integer template-count variables; the intended modeling craft is a compact shift-template coverage matrix rather than person-level assignment.",
+  "public_data_policy": "All evaluator rules are visible in AGENT_BRIEF.md, PROBLEM_STATEMENT.md, and public data files. Reference objectives and solved rosters are hidden."
+}

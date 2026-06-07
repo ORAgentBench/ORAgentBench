@@ -1,0 +1,4 @@
+bus_id,start_min,end_min,max_charge_kw,energy_multiplier,reason
+B03,570,900,70,1.000,battery thermal-management fault limits charge acceptance
+B08,610,900,84,1.028,HVAC compressor alert increases draw and limits fast charging
+B13,620,900,150,1.018,pack imbalance warning requires conservative monitoring

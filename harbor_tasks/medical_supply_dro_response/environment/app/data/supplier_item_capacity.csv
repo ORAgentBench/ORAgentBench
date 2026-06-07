@@ -1,0 +1,17 @@
+supplier_id,item_id,max_reserved_capacity,labor_hours_per_unit,min_batch_quantity,setup_hours,setup_cost
+S_OXYGEN,oxygen,1700,1.0,120,95,1800
+S_OXYGEN,antiviral,0,0,0,0,0
+S_OXYGEN,ppe,1800,0.18,1500,80,1500
+S_OXYGEN,dialysis,0,0,0,0,0
+S_PHARMA,oxygen,0,0,0,0,0
+S_PHARMA,antiviral,5200,0.36,420,120,2400
+S_PHARMA,ppe,1400,0.12,1500,80,1500
+S_PHARMA,dialysis,0,0,0,0,0
+S_TEXTILE,oxygen,0,0,0,0,0
+S_TEXTILE,antiviral,0,0,0,0,0
+S_TEXTILE,ppe,14500,0.08,1500,80,1500
+S_TEXTILE,dialysis,0,0,0,0,0
+S_FLUIDS,oxygen,350,1.4,120,95,1800
+S_FLUIDS,antiviral,0,0,0,0,0
+S_FLUIDS,ppe,0,0,0,0,0
+S_FLUIDS,dialysis,1450,1.1,90,90,1700

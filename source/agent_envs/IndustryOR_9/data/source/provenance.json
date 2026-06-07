@@ -1,0 +1,11 @@
+{
+  "source": "datasets/IndustryOR_fixedV2.jsonl id=9 hard Haus Toys product mix problem",
+  "original_problem_summary": "Choose quantities of toy trucks, airplanes, boats, and trains to maximize profit under wood and steel limits, with truck/train exclusion, boat-implies-airplane, and boat quantity no larger than train quantity.",
+  "transformation": [
+    "Expanded four toy types into eight SKU-level catalog products across the same four seed families.",
+    "Expanded one-shot wood and steel limits into 12 monthly material availability tables, preserving wood and steel as binding in-house resource constraints.",
+    "Added plants, labor capacity, setup campaigns, supplier outsourcing, channel demand, inventory, backorder service, warehouse limits, launch fixed costs, and holiday fulfillment windows.",
+    "Kept every enforceable business rule in public data or public documentation; hidden eval scripts only check public rules."
+  ],
+  "synthetic_data_notice": "All company names, costs, capacities, demand, and supplier data are synthetic and generated for benchmark use from the id=9 model skeleton."
+}

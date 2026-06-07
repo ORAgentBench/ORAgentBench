@@ -1,0 +1,5 @@
+sprayer_id,tank_capacity_liters,initial_mix_id,initial_liters,shift_start_min,shift_end_min,speed_kmph,base_ha_per_hour,nozzle_lpm,access_class,steep_allowed
+SP01,1720,MIX_A,1510,360,1125,18.4,18.2,42.0,all,1
+SP02,1765,MIX_B,1545,360,1300,17.8,17.6,39.5,all,1
+SP03,1685,MIX_C,1490,370,1195,16.9,16.8,38.0,light,0
+SP04,1810,MIX_A,1580,365,1155,18.0,17.9,40.5,all,0

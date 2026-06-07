@@ -1,0 +1,105 @@
+{
+  "best_bound": 216495021.89352,
+  "best_bound_source": "reference_objective_no_valid_global_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "feasible": true,
+    "objective": 216495021.89352
+  },
+  "generated_at": "2026-05-25T05:04:50.728989+00:00",
+  "mip_gap": 0.0005,
+  "notes": [
+    "Reference objective is used as the quality anchor; no valid global upper bound is claimed for this heuristic/nonlinear scenario formulation."
+  ],
+  "objective_sense": "maximize",
+  "quality_formula": "if no valid global bound, anchor quality at the reference objective; improvements are clipped to the maximum quality score",
+  "reference_objective": 216495021.89352,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/cycling_network_design_reference_solution.json",
+  "solver_summary": {
+    "average_impedance": 0.609448434,
+    "budgets": {
+      "capex_mcad": 64.7,
+      "downtown_disruption_project_count": 11,
+      "edge_cost_km_equivalent": 18.25,
+      "equity_capex_fraction": 0.627512,
+      "equity_capex_mcad": 40.6,
+      "node_cost_km_equivalent": 5.67,
+      "selected_project_count": 27
+    },
+    "candidate_path_bound": null,
+    "candidate_path_gap": null,
+    "candidate_path_objective": null,
+    "candidate_path_options": null,
+    "equity_origin_objective": 155496500.41208,
+    "errors": [],
+    "feasible": true,
+    "max_options_per_od": 12,
+    "model_size": {
+      "binary_variables": 45,
+      "constraints": "evaluated by public scenario shortest-path checker",
+      "variables": 45
+    },
+    "objective": 216495021.89352,
+    "reachable_od_count": 1313,
+    "scenario_summaries": {
+      "ARTERIAL_INCIDENT": {
+        "average_impedance": 0.562483477,
+        "objective": 201404269.00825,
+        "reachable_od_count": 306,
+        "weight": 0.1
+      },
+      "BASE": {
+        "average_impedance": 0.631293103,
+        "objective": 223394915.37075,
+        "reachable_od_count": 336,
+        "weight": 0.62
+      },
+      "BRIDGE_DECK_WORK": {
+        "average_impedance": 0.553881466,
+        "objective": 197700481.19,
+        "reachable_od_count": 335,
+        "weight": 0.16
+      },
+      "RAIL_UNDERPASS_CLOSURE": {
+        "average_impedance": 0.609811063,
+        "objective": 218480587.27025,
+        "reachable_od_count": 336,
+        "weight": 0.12
+      }
+    },
+    "selected_projects": [
+      "PE_01",
+      "PE_02",
+      "PE_05",
+      "PE_06",
+      "PE_07",
+      "PE_11",
+      "PE_12",
+      "PE_15",
+      "PE_17",
+      "PE_18",
+      "PE_19",
+      "PE_20",
+      "PE_21",
+      "PE_23",
+      "PE_24",
+      "PE_BR02",
+      "PE_BR03",
+      "PE_BR04",
+      "PN_N02",
+      "PN_N21",
+      "PN_N22",
+      "PN_N23",
+      "PN_N30",
+      "PN_N31",
+      "PN_N32",
+      "PN_N33",
+      "PN_N42"
+    ],
+    "solver_status": "HEURISTIC_LOCAL_SEARCH",
+    "solver_status_name": "HEURISTIC_LOCAL_SEARCH"
+  },
+  "task_name": "cycling_network_design",
+  "time_limit_seconds": 300.0
+}

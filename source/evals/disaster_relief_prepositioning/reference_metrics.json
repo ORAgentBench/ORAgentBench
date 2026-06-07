@@ -1,0 +1,66 @@
+{
+  "best_bound": 794467.0932143417,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 794467.0931814096,
+    "total_cost": 794467.0931814096
+  },
+  "generated_at": "2026-05-16T14:05:29.173886+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 794467.0931814096,
+  "reference_objective_source": "objective",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/disaster_relief_prepositioning_reference_solution.csv",
+  "solver_summary": {
+    "evaluation": {
+      "error_count": 0,
+      "errors": [],
+      "expected_scenario_cost": 144663.3519985159,
+      "feasible": true,
+      "first_stage_cost": 552133.3043654,
+      "objective": 794467.0931814096,
+      "open_warehouses": [
+        "W_AIRBASE",
+        "W_CENTRAL",
+        "W_EAST",
+        "W_HIGHLAND",
+        "W_NORTH",
+        "W_PORT"
+      ],
+      "scenario_costs": {
+        "S01_MODERATE_QUAKE": 97853.64528692243,
+        "S02_BRIDGE_QUAKE": 125987.44472879512,
+        "S03_NIGHT_QUAKE": 146972.66029476648,
+        "S04_AFTERSHOCK_NORTH": 156323.90403917417,
+        "S05_COASTAL_SURGE": 117854.60292392113,
+        "S06_PORT_CLOSURE": 186099.5116117208,
+        "S07_RAIN_LANDSLIDE": 105616.05489471345,
+        "S08_MOUNTAIN_ISOLATION": 157093.8778297522,
+        "S09_HEAT_WAVE_GRID": 109655.87702107665,
+        "S10_REGIONAL_OUTAGE": 133052.02543911664,
+        "S11_HIGHWAY_BREAK": 132398.56731252605,
+        "S12_HOSPITAL_SURGE": 145381.3231764489,
+        "S13_RURAL_FIRE": 87511.9044436826,
+        "S14_SMOKE_EVAC": 143113.79089531282,
+        "S15_WORST_PLAUSIBLE": 735417.3248030017,
+        "S16_FAST_RECOVERY": 60224.523027764575
+      },
+      "tail_risk_cost": 279058.3909071251,
+      "total_cost": 794467.0931814096
+    },
+    "solver": {
+      "best_bound": 794467.0932143417,
+      "gap": 0.0,
+      "nodes": 15,
+      "objective": 794467.0932143417,
+      "solving_time": 10.626357,
+      "status": "optimal"
+    }
+  },
+  "task_name": "disaster_relief_prepositioning",
+  "time_limit_seconds": 300.0
+}

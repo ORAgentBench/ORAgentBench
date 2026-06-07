@@ -1,0 +1,8 @@
+{
+  "feasibility_tolerance": 1e-06,
+  "gpu_minute_cost": 0.0217,
+  "gpu_minutes_budget": 15400.25,
+  "privacy_budget": 4350.75,
+  "upload_budget_mb": 48500.5,
+  "upload_mb_cost": 0.0048
+}

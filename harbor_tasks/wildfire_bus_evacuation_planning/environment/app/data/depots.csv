@@ -1,0 +1,4 @@
+depot_id,name,stage_capacity,stage_cost_per_bus,release_delay_min,x,y
+D1,West Transit Yard,4,420,0,0,0
+D2,South School Bus Yard,4,360,0,5,1
+D3,North Park Ride,4,310,0,0,9

@@ -1,0 +1,12 @@
+task: IndustryOR_6_easy
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 0
+  data_scale: 0
+  problem_understanding: 1
+  total: 2
+  level: L1
+  band: easy
+rationale: "Single-quarter continuous production, subcontracting, material, shipment, inventory, and warehouse LP with compact public tables."

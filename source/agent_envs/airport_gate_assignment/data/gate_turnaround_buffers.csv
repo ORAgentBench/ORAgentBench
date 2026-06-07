@@ -1,0 +1,6 @@
+previous_region,next_region,previous_aircraft_class_min,next_aircraft_class_min,extra_buffer_minutes,reason
+international,domestic,2,1,18,wide-body international arrivals need extra cleaning and customs sweep before domestic boarding
+international,schengen,2,1,16,wide-body international to Schengen turn needs border-control reset
+domestic,international,1,2,14,domestic arrival before wide-body international departure needs security sweep
+schengen,international,1,2,14,Schengen arrival before wide-body international departure needs security sweep
+international,international,2,2,18,two international wide-body turns require full sterile-area reset

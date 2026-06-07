@@ -1,0 +1,45 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 605404.9108190835,
+    "score": 605404.9108190835,
+    "total_cost": 605404.9108190835
+  },
+  "generated_at": "2026-05-19T09:36:46.477320+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 605404.9108190835,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/steel_scc_ladle_energy_reschedule_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": null,
+    "best_parameters": {
+      "bof_index_weight": 4,
+      "bof_offset": 0,
+      "bof_sequence_weight": 0,
+      "cutback_sequences": [],
+      "ladle_family_weight": 1,
+      "ladle_index_weight": 0,
+      "ladle_offset": 2,
+      "ladle_sequence_weight": 0,
+      "lf_offset": 0,
+      "rh_offset": 0,
+      "rh_sequence_weight": 1
+    },
+    "candidate_count": 1537,
+    "evaluation_error_count": 0,
+    "mip_gap": 0.0005,
+    "objective": 605404.9108190835,
+    "row_count": 720,
+    "solution_path": "reference_solutions/steel_scc_ladle_energy_reschedule_reference_solution.csv",
+    "status": "heuristic_feasible",
+    "time_limit_seconds": 300.0
+  },
+  "task_name": "steel_scc_ladle_energy_reschedule",
+  "time_limit_seconds": 300.0
+}

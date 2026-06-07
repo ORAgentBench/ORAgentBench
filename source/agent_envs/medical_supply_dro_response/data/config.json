@@ -1,0 +1,15 @@
+{
+  "ambiguity_radius": 0.28,
+  "fairness_gap": 0.1,
+  "late_response_penalty_per_load_hour": 7.5,
+  "max_open_warehouses": 5,
+  "min_active_suppliers": 3,
+  "min_open_cold_chain_warehouses": 2,
+  "oxygen_return_fraction": 0.55,
+  "oxygen_return_lag_periods": 2,
+  "planning_budget": 2450000,
+  "quality_release_default_lag_periods": 0,
+  "quantity_tolerance": 1e-05,
+  "tail_risk_alpha": 0.75,
+  "tail_risk_weight": 0.12
+}

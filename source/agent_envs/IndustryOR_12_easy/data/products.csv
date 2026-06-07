@@ -1,0 +1,5 @@
+product_id,base_variable_cost,initial_inventory,max_production,terminal_min_inventory
+CTR_1500_ROUND,5.0,180,900,80
+CTR_2500_RECT,8.0,160,1150,70
+CTR_4000_DEEP,10.0,140,950,60
+CTR_6000_SQUARE,12.0,110,800,50

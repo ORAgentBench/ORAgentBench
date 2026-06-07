@@ -1,0 +1,12 @@
+task: cycling_network_design
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 2
+  total: 15
+  level: L4
+  band: medium
+rationale: "Scenario-weighted cycling network design couples project selection with shortest-path accessibility over 348 OD pairs, high-stress edge and node passability, closure scenarios, budget/equity/dependency/corridor rules, and path-based or repair-style solution strategies."

@@ -1,0 +1,4 @@
+product_id,conversion_cost,processing_hours_per_unit,holding_cost,initial_inventory,max_production,warehouse_space_units,min_fill_rate
+PROD_I,18,2.0,5.0,150,2600,1.0,0.92
+PROD_II,32,4.0,5.0,100,1800,1.35,0.9
+PROD_III,28,3.0,5.0,120,1900,1.15,0.88

@@ -1,0 +1,13 @@
+project_id,supplier_id,method,region,permanence_years,available_tonnes,price_per_tonne,fixed_onboarding_kusd,min_contract_tonnes,verification_score,community_score
+P01,mineral_north,mineralization,NA,1000,1510,238.40,34.70,260,0.940,0.610
+P02,biochar_delta,biochar,LATAM,130,1325,116.80,22.30,190,0.870,0.790
+P03,dac_alpine,dac_storage,EU,1000,980,294.60,41.50,140,0.960,0.550
+P04,blue_carbon_bay,blue_carbon,APAC,45,870,88.90,18.20,120,0.760,0.880
+P05,bio_oil_plains,bio_oil,NA,500,1185,172.50,27.40,180,0.900,0.640
+P06,enhanced_weathering_uk,weathering,EU,200,1080,134.70,25.10,160,0.840,0.700
+P07,rice_methane_stack,soil_carbon,APAC,35,760,64.80,12.60,100,0.720,0.820
+P08,dac_desert,dac_storage,NA,1000,1250,281.30,39.90,150,0.950,0.580
+P09,biochar_forest,biochar,EU,130,930,121.40,19.80,130,0.860,0.750
+P10,kelp_sinking_pilot,ocean_cdr,APAC,100,640,154.20,16.40,90,0.800,0.910
+P11,mineral_tailings,mineralization,LATAM,1000,1045,206.70,31.20,150,0.910,0.660
+P12,urban_wood_vault,biomass_storage,NA,300,720,143.50,17.70,110,0.880,0.730

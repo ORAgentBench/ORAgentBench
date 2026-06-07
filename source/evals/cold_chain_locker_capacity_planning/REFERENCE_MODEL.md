@@ -1,0 +1,1 @@
+Use binary open variables, integer module counts, continuous assignment and unmet variables. Enforce open links, temperature matching, module capacity, module bounds, staff and energy limits, demand balance, service floors, and feasible arcs. Minimize opening, module, delivery, and unmet costs.

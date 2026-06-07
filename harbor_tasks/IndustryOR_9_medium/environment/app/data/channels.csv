@@ -1,0 +1,4 @@
+channel_id,description,price_multiplier,backorder_penalty_multiplier
+C_BIGBOX,national big-box retail chains,0.98,1.1
+C_SPECIALTY,specialty toy stores,1.08,1.2
+C_ECOMM,direct-to-consumer e-commerce,1.12,1.0

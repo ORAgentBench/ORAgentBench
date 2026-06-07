@@ -1,0 +1,13 @@
+plant_id,product_id,qualified_from_month,min_batch_tons_if_produced,max_monthly_output_tons,setup_cost_per_month,rule_note
+P_NORTH,BINDER_STD,2026-01,0,20000,2500,standard product line already validated
+P_NORTH,BINDER_LOWCO2,2026-01,1200,9000,7000,low-carbon product requires slag silo and QA setup
+P_NORTH,BINDER_FASTSET,2026-03,800,4500,18000,fast-set additive line is qualified only after February commissioning
+P_RIVER,BINDER_STD,2026-01,0,20000,2500,standard product line already validated
+P_RIVER,BINDER_LOWCO2,2026-01,1200,9500,6500,low-carbon product requires slag silo and QA setup
+P_RIVER,BINDER_FASTSET,2026-01,900,5200,16000,certified fast-set line for infrastructure customers
+P_LAKE,BINDER_STD,2026-01,0,18000,2500,standard product line already validated
+P_LAKE,BINDER_LOWCO2,2026-01,1000,8000,6200,low-carbon product requires slag silo and QA setup
+P_LAKE,BINDER_FASTSET,2026-01,700,4200,14000,smaller certified fast-set line with lower monthly cap
+P_SOUTH,BINDER_STD,2026-01,0,19000,2500,standard product line already validated
+P_SOUTH,BINDER_LOWCO2,2026-01,1000,8500,6000,low-carbon product requires slag silo and QA setup
+P_SOUTH,BINDER_FASTSET,2026-02,800,4500,15000,fast-set line can run after January validation batch

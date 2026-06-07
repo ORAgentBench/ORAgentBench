@@ -1,0 +1,35 @@
+{
+  "environment_name": "bike_share_rebalancing",
+  "instance_name": "nyc_overnight_static_rebalancing_derived",
+  "source_inspiration": {
+    "article_title": "A Data-Driven Optimization Framework for Static Rebalancing Operations in Bike Sharing Systems",
+    "journal": "INFORMS Journal on Computing",
+    "publication_year": 2024,
+    "repository": "https://github.com/INFORMSJoC/2022.0182"
+  },
+  "time_unit": "minutes_after_midnight",
+  "planning_horizon": {
+    "start_minute": 0,
+    "end_minute": 420
+  },
+  "travel_formula": {
+    "base_travel_minutes": 5,
+    "manhattan_minutes_per_grid": 4
+  },
+  "scoring": {
+    "handling_cost_per_minute": 1.6,
+    "classic_shortage_penalty_per_bike": 95.0,
+    "classic_surplus_penalty_per_bike": 45.0,
+    "ebike_shortage_penalty_per_bike": 145.0,
+    "ebike_surplus_penalty_per_bike": 70.0
+  },
+  "solution_columns": [
+    "vehicle_id",
+    "stop_sequence",
+    "station_id",
+    "arrival_minute",
+    "departure_minute",
+    "classic_delta",
+    "ebike_delta"
+  ]
+}

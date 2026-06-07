@@ -1,0 +1,14 @@
+{
+  "data_policy": "Synthetic feeder, battery, tariff, load, and solar data fixed as of 2026-05-18.",
+  "realism_adjustment": "Battery ratings, feeder load forecasts, solar forecasts, critical-load estimates, and tariff values were given sensor-like decimals and small site/hour perturbations.",
+  "scale_reduction": "Nine battery sites and twenty-four hourly periods with deterministic load and solar forecasts.",
+  "scenario": "Community battery dispatch for distribution-feeder peak shaving.",
+  "sources": [
+    {
+      "retained_structure": "Used only for tabular scale and realistic numeric ranges; no source instance is copied.",
+      "title": "ORAgentBench local datasets",
+      "url": "ORAgentBench/source/datasets",
+      "year": 2026
+    }
+  ]
+}

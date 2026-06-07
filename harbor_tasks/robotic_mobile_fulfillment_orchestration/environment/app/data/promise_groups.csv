@@ -1,0 +1,17 @@
+group_id,order_id,target_spread_slots,description
+PG_EXPRESS_NORTH,O003,8,orders in this customer promise group should complete close together
+PG_EXPRESS_NORTH,O014,8,orders in this customer promise group should complete close together
+PG_EXPRESS_NORTH,O025,8,orders in this customer promise group should complete close together
+PG_EXPRESS_NORTH,O037,8,orders in this customer promise group should complete close together
+PG_COLD_ROUTE,O005,10,orders in this customer promise group should complete close together
+PG_COLD_ROUTE,O012,10,orders in this customer promise group should complete close together
+PG_COLD_ROUTE,O020,10,orders in this customer promise group should complete close together
+PG_COLD_ROUTE,O036,10,orders in this customer promise group should complete close together
+PG_CONTROLLED_BATCH,O009,9,orders in this customer promise group should complete close together
+PG_CONTROLLED_BATCH,O018,9,orders in this customer promise group should complete close together
+PG_CONTROLLED_BATCH,O027,9,orders in this customer promise group should complete close together
+PG_CONTROLLED_BATCH,O040,9,orders in this customer promise group should complete close together
+PG_FRAGILE_DROP,O007,11,orders in this customer promise group should complete close together
+PG_FRAGILE_DROP,O016,11,orders in this customer promise group should complete close together
+PG_FRAGILE_DROP,O024,11,orders in this customer promise group should complete close together
+PG_FRAGILE_DROP,O033,11,orders in this customer promise group should complete close together

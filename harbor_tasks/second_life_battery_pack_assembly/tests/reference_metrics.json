@@ -1,0 +1,27 @@
+{
+  "best_bound": 76048.51514279468,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "profit": 76022.0295675
+  },
+  "generated_at": "2026-05-19T06:41:25.963289+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 76022.0295675,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/second_life_battery_pack_assembly_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 76048.51514279468,
+    "evaluation_profit": 76022.0295675,
+    "mip_gap": 0.00034839342550270995,
+    "objective": 76022.0295675,
+    "solution": "reference_solutions/second_life_battery_pack_assembly_reference_solution.csv",
+    "status": "gaplimit"
+  },
+  "task_name": "second_life_battery_pack_assembly",
+  "time_limit_seconds": 300.0
+}

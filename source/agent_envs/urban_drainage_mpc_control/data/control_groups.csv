@@ -1,0 +1,9 @@
+group_id,max_active_controls_per_slot,max_group_starts_per_scenario,description
+north_gravity,2,99,shared inspection crew for north gravity gates
+central_pumps,1,4,only one central pump can be staffed at a time
+central_gravity,1,99,museum corridor flow gate
+south_outfall,2,4,south tide-exposed outfall resources
+south_gravity,1,99,south feeder gate
+east_outfall,2,4,east tide-exposed outfall resources
+east_gravity,1,99,east feeder gate
+central_relief,1,2,combined-sewer relief gates share a receiving channel

@@ -1,0 +1,188 @@
+{
+  "agents": {
+    "codex / gpt-5.3-codex": {
+      "agent": "codex / gpt-5.3-codex",
+      "count_summary": [
+        {
+          "difficulty": "easy",
+          "feasible_quality_raw_0.7_to_1": 1,
+          "feasible_quality_raw_gt_1": 18,
+          "feasible_quality_raw_lt_0.7": 9,
+          "n_attempts": 32,
+          "other_no_feasible": 4,
+          "timeout_no_feasible": 0
+        },
+        {
+          "difficulty": "medium",
+          "feasible_quality_raw_0.7_to_1": 7,
+          "feasible_quality_raw_gt_1": 11,
+          "feasible_quality_raw_lt_0.7": 9,
+          "n_attempts": 41,
+          "other_no_feasible": 13,
+          "timeout_no_feasible": 1
+        },
+        {
+          "difficulty": "hard",
+          "feasible_quality_raw_0.7_to_1": 0,
+          "feasible_quality_raw_gt_1": 7,
+          "feasible_quality_raw_lt_0.7": 3,
+          "n_attempts": 34,
+          "other_no_feasible": 17,
+          "timeout_no_feasible": 7
+        },
+        {
+          "difficulty": "all",
+          "feasible_quality_raw_0.7_to_1": 8,
+          "feasible_quality_raw_gt_1": 36,
+          "feasible_quality_raw_lt_0.7": 21,
+          "n_attempts": 107,
+          "other_no_feasible": 34,
+          "timeout_no_feasible": 8
+        }
+      ],
+      "n_agent_task_scores": 107,
+      "n_raw_trials": 107,
+      "pass_summary": [
+        {
+          "difficulty": "easy",
+          "n_attempts": 32,
+          "n_tasks": 32,
+          "pass_all_attempts": 19,
+          "pass_all_attempts_rate": 0.59375,
+          "pass_at_attempts": 19,
+          "pass_at_attempts_rate": 0.59375
+        },
+        {
+          "difficulty": "medium",
+          "n_attempts": 41,
+          "n_tasks": 41,
+          "pass_all_attempts": 17,
+          "pass_all_attempts_rate": 0.4146341463414634,
+          "pass_at_attempts": 17,
+          "pass_at_attempts_rate": 0.4146341463414634
+        },
+        {
+          "difficulty": "hard",
+          "n_attempts": 34,
+          "n_tasks": 34,
+          "pass_all_attempts": 7,
+          "pass_all_attempts_rate": 0.20588235294117646,
+          "pass_at_attempts": 7,
+          "pass_at_attempts_rate": 0.20588235294117646
+        },
+        {
+          "difficulty": "all",
+          "n_attempts": 107,
+          "n_tasks": 107,
+          "pass_all_attempts": 43,
+          "pass_all_attempts_rate": 0.40186915887850466,
+          "pass_at_attempts": 43,
+          "pass_at_attempts_rate": 0.40186915887850466
+        }
+      ],
+      "score_summary": [
+        {
+          "attempts_per_task": "1",
+          "avg_feasibility": 0.875,
+          "avg_quality_normalized": 0.5849809049989235,
+          "avg_total_normalized": 0.6816539366659489,
+          "difficulty": "easy",
+          "n_attempts": 32,
+          "n_tasks": 32,
+          "std_feasibility": 0.3360107525161235,
+          "std_quality_normalized": 0.4868478738660648,
+          "std_total_normalized": 0.38914611128364157
+        },
+        {
+          "attempts_per_task": "1",
+          "avg_feasibility": 0.6585365853658537,
+          "avg_quality_normalized": 0.35056559373716745,
+          "avg_total_normalized": 0.4532225909467295,
+          "difficulty": "medium",
+          "n_attempts": 41,
+          "n_tasks": 41,
+          "std_feasibility": 0.48009145470217307,
+          "std_quality_normalized": 0.4213943561657886,
+          "std_total_normalized": 0.3988277893114603
+        },
+        {
+          "attempts_per_task": "1",
+          "avg_feasibility": 0.29411764705882354,
+          "avg_quality_normalized": 0.19532668183783167,
+          "avg_total_normalized": 0.22825700357816225,
+          "difficulty": "hard",
+          "n_attempts": 34,
+          "n_tasks": 34,
+          "std_feasibility": 0.4624972900628804,
+          "std_quality_normalized": 0.3919451996143028,
+          "std_total_normalized": 0.39392765491417325
+        },
+        {
+          "attempts_per_task": "1",
+          "avg_feasibility": 0.6074766355140186,
+          "avg_quality_normalized": 0.3713428550063148,
+          "avg_total_normalized": 0.4500541151755495,
+          "difficulty": "all",
+          "n_attempts": 107,
+          "n_tasks": 107,
+          "std_feasibility": 0.49061011969107465,
+          "std_quality_normalized": 0.4561080726071507,
+          "std_total_normalized": 0.4296484322447218
+        }
+      ],
+      "usage_summary": [
+        {
+          "avg_exec_minutes": 8.896341082812503,
+          "avg_exec_nonzero_minutes": 8.896341082812503,
+          "calls": 32,
+          "cost_usd": 9.45204085,
+          "difficulty": "easy",
+          "n_cache_tokens": 9066112,
+          "n_input_tokens": 10381971,
+          "n_output_tokens": 397337,
+          "nonzero_calls": 32
+        },
+        {
+          "avg_exec_minutes": 15.871782612592593,
+          "avg_exec_nonzero_minutes": 15.871782612592593,
+          "calls": 45,
+          "cost_usd": 26.9588795,
+          "difficulty": "medium",
+          "n_cache_tokens": 31006720,
+          "n_input_tokens": 34018194,
+          "n_output_tokens": 1161616,
+          "nonzero_calls": 45
+        },
+        {
+          "avg_exec_minutes": 23.607874912962966,
+          "avg_exec_nonzero_minutes": 23.607874912962966,
+          "calls": 36,
+          "cost_usd": 30.510821599999996,
+          "difficulty": "hard",
+          "n_cache_tokens": 39888512,
+          "n_input_tokens": 43114760,
+          "n_output_tokens": 1277457,
+          "nonzero_calls": 36
+        },
+        {
+          "avg_exec_minutes": 16.361032115781697,
+          "avg_exec_nonzero_minutes": 16.361032115781697,
+          "calls": 113,
+          "cost_usd": 66.92174195000007,
+          "difficulty": "all",
+          "n_cache_tokens": 79961344,
+          "n_input_tokens": 87514925,
+          "n_output_tokens": 2836410,
+          "nonzero_calls": 113
+        }
+      ]
+    }
+  },
+  "n_agent_task_scores": 107,
+  "n_agents": 1,
+  "n_missing_step_rewards": 11,
+  "n_multi_step_raw_trials": 8,
+  "n_raw_trials": 107,
+  "n_unknown_difficulty_raw_trials": 0,
+  "n_unknown_difficulty_task_scores": 0
+}

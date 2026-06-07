@@ -1,0 +1,13 @@
+start_min,end_min,tariff_per_kwh,max_active_autoclaves,label
+0,360,0.084,3,night_valley
+360,960,0.151,2,day_ramp
+960,1260,0.238,1,peak_power
+1260,1800,0.132,2,evening
+1800,2520,0.092,3,night_valley
+2520,3120,0.164,2,day_ramp
+3120,3420,0.247,1,peak_power
+3420,4320,0.119,2,late_window
+4320,4680,0.088,3,night_valley
+4680,5280,0.158,2,day_ramp
+5280,5580,0.241,1,peak_power
+5580,5760,0.136,2,evening

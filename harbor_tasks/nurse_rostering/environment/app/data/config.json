@@ -1,0 +1,68 @@
+{
+  "environment_name": "nurse_rostering",
+  "instance_id": "W7-01",
+  "data_mode": "processed_real_instance_full_augmented_multiskill",
+  "source_paper": {
+    "title": "Solving a real-world nurse rostering problem by Simulated Annealing",
+    "doi": "10.1016/j.orhc.2023.100379",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S2211692323000024",
+    "dataset_url": "https://bitbucket.org/satt/nrp-instances",
+    "source_file": "Dataset/W7-01.json"
+  },
+  "source_number_of_days": 31,
+  "feasibility_tolerance": 1e-06,
+  "mip_gap": 0.0005,
+  "objective_weights": {
+    "insufficient_staffing": 80,
+    "understaffing": 5,
+    "exceeding_staffing": 10,
+    "standard_shift": 5,
+    "preferences": 1,
+    "incompatibility": 1,
+    "workteam": 1,
+    "charge_coverage": 1,
+    "fairness": 1,
+    "preassignment_soft": 10
+  },
+  "real_instance_stats": {
+    "days": 31,
+    "nurses": 20,
+    "contracts": 4,
+    "skills": 3,
+    "detailed_shifts": 17,
+    "coverage_rows": 155,
+    "preassignments": 225,
+    "contract_rest_rules": 8,
+    "contract_dayoff_rules": 4,
+    "period_consecutiveness_rules": 3,
+    "incompatibility_rules": 3,
+    "charge_coverage_rules": 2,
+    "fairness_rules": 3,
+    "eligible_nurse_shift_skill_tuples": 124,
+    "assignment_options_before_coverage_filter": 3844
+  },
+  "solution_schema": {
+    "file": "submissions/solution.csv",
+    "columns": [
+      "nurse_id",
+      "day",
+      "shift_id",
+      "skill_id"
+    ],
+    "notes": "shift_id may be a detailed shift or a special status code A/S/R; R rows are optional because omission means rest."
+  },
+  "notes": [
+    "The public CSV files are processed from the complete smallest public real instance W7-01.",
+    "Coverage is period-skill-day; the original Early demand is augmented into general, charge, and medication skill rows.",
+    "The public instance has been augmented from one source skill to three explicit clinical skills: general nursing, charge coordination, and medication/IV therapy.",
+    "A and S are explicit non-coverage roster states; R is rest and may be omitted.",
+    "Contract assignment and working-time bounds use the source average-time convention: detailed shifts plus A/S on contract working weekdays.",
+    "Additional explicit real-world rules include recovery rest after long streaks, required day off after six counted assignments, period run-length bounds, incompatibility pairs, charge coverage, and fairness penalties.",
+    "The reference solver is configured with SCIP relative gap=0.0005."
+  ],
+  "special_status_codes": {
+    "A": "counted absence or administrative assignment from the source roster",
+    "S": "sick/special non-coverage status from the source roster",
+    "R": "rest; may be omitted from solution.csv"
+  }
+}

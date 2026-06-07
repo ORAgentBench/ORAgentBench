@@ -1,0 +1,7 @@
+row_type,day,kiosk_id,value
+deliver_charged,d01,ks01,10
+pickup_depleted,d01,ks01,8
+charge_onsite,d01,ks01,5
+charged_inventory,d01,ks01,30
+depleted_inventory,d01,ks01,12
+unmet,d01,ks01,0

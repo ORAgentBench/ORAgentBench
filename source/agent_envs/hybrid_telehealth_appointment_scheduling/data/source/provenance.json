@@ -1,0 +1,23 @@
+{
+  "data_policy": "Synthetic patient, provider, slot, and resource tables reflecting common ambulatory-care scheduling rules.",
+  "scale_reduction": "Ten providers, thirty slots, and seventy-two appointments; no stochastic recourse is included.",
+  "scenario": "Hybrid telehealth and in-person appointment scheduling for a multi-specialty ambulatory clinic.",
+  "sources": [
+    {
+      "title": "Managing appointment-based services with electronic visits",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377221724000274",
+      "year": 2024
+    },
+    {
+      "title": "Integrated distributionally robust model for two-echelon patient appointment scheduling",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0360835224007149",
+      "year": 2024
+    },
+    {
+      "retained_structure": "Used only for scale and numeric realism cues such as scheduling windows, service penalties, and resource capacities; no source instance is copied.",
+      "title": "ORAgentBench/source/datasets/OptMATH_Bench_166.jsonl and IndustryOR_fixedV2.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    }
+  ]
+}

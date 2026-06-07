@@ -1,0 +1,5 @@
+customer_id,description,delay_penalty_multiplier,max_quarterly_backlog_fraction,min_horizon_fill_rate
+C_DOMESTIC,domestic framework contracts,1.00,0.18,0.965
+C_EXPORT,export distributor contracts,1.15,0.14,0.975
+C_AFTERMARKET,aftermarket service kits,0.85,0.22,0.955
+C_STRATEGIC,strategic OEM account,1.45,0.08,0.990

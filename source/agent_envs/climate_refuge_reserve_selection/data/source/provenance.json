@@ -1,0 +1,33 @@
+{
+  "task": "climate_refuge_reserve_selection",
+  "snapshot_date": "2026-05-22",
+  "source_papers": [
+    {
+      "title": "Multi-objective optimization can balance trade-offs among boreal caribou, biodiversity, and climate change objectives when conservation hotspots do not overlap",
+      "year": "2022",
+      "venue": "Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-022-15274-8",
+      "retained_structure": "multi-objective conservation planning with biodiversity and climate adaptation tradeoffs",
+      "adaptation": "changed boreal conservation prioritization into coastal wetland parcel action selection with scenario targets and regional implementation constraints"
+    },
+    {
+      "title": "Designing compact, connected and gap-free reserves with systematic reserve site selection models",
+      "year": "2024",
+      "venue": "Applied Mathematical Modelling",
+      "doi": "10.1016/j.apm.2024.06.001",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0307904X24002798",
+      "retained_structure": "systematic reserve site selection with realistic spatial implementation concerns",
+      "adaptation": "kept only lightweight adjacency/conflict and regional corridor rules to stay L2 rather than full connected reserve design"
+    },
+    {
+      "title": "Coco: conservation design for optimal ecological connectivity",
+      "year": "2023",
+      "venue": "Frontiers in Ecology and Evolution",
+      "url": "https://www.frontiersin.org/articles/10.3389/fevo.2023.1149571/full",
+      "retained_structure": "ecological connectivity motivation for reserve design",
+      "adaptation": "represented connectivity through parcel-feature factors and migration-corridor requirements instead of graph connectivity optimization"
+    }
+  ],
+  "data_generation": "Generated with seed 20260524: 260 parcels, 100 conservation features, 24 climate/development scenarios, 4030 sparse parcel-feature rows, regional requirements and conflict pairs.",
+  "anti_memorization_changes": "The final task is a coastal climate-refuge parcel action selection problem with protect/restore/easement choices, robust feature coverage floors, regional access rules, and budget knapsack constraints; no source paper formulation directly solves it."
+}

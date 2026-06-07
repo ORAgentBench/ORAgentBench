@@ -1,0 +1,4 @@
+station_id,station_type,x,y,open_order_capacity,pod_visits_per_slot,max_units_per_visit,charger_slots,allows_cold,allows_hazmat
+ST_A,standard,7,2,7,2,9,1,0,0
+ST_B,cold_chain,15,2,6,2,8,1,1,0
+ST_C,controlled,23,2,5,2,7,1,1,1

@@ -1,0 +1,13 @@
+block_id,day,room,regular_minutes,open_cost,allowed_specialties,pediatric_capable,cardiac_capable,icu_direct,max_cases,max_high_acuity
+D1_OR1,1,OR1,480,5200,cardio|neuro|general,0,1,1,4,2
+D1_OR2,1,OR2,480,4300,general|urology|ent,0,0,0,4,1
+D1_OR3,1,OR3,450,4600,ortho|general|ent,1,0,0,4,1
+D2_OR1,2,OR1,480,5000,ortho|urology|general,0,0,1,4,2
+D2_OR2,2,OR2,480,5400,cardio|general|urology,0,1,1,4,2
+D3_OR1,3,OR1,480,5300,neuro|cardio|general,0,1,1,4,2
+D3_OR2,3,OR2,480,4300,general|urology|ent,1,0,0,4,1
+D3_OR3,3,OR3,450,4700,ortho|general|urology,0,0,0,4,1
+D4_OR1,4,OR1,480,5400,cardio|neuro|general,0,1,1,4,2
+D4_OR2,4,OR2,480,4500,ortho|ent|general,1,0,0,4,1
+D5_OR1,5,OR1,480,4300,general|urology|ent,0,0,0,4,1
+D5_OR2,5,OR2,480,4600,ortho|ent|general,1,0,0,4,1

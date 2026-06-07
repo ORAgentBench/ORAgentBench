@@ -1,0 +1,4 @@
+rule_id,port_id,day,max_reefer_transfer_teu,max_dg1_transfer_teu,description
+TL_SGN_D5,SGN,5,99,4,Temporary hazmat inspection lane at SGN caps DG1 transshipment volume on day 5.
+TL_SIN_D7,SIN,7,99,4,SIN chemical-goods yard inspection cap limits DG1 transfers during the slowdown window.
+TL_SIN_D10,SIN,10,5,99,Limited reefer technician coverage caps day-10 reefer transshipment plugs at SIN.

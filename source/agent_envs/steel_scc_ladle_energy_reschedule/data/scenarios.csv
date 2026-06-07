@@ -1,0 +1,5 @@
+scenario_id,description,weight,start_offset_min
+BASE,published nominal plant day,0.46,0
+BOF_SLOW,converter endpoint corrections slow BOF work,0.19,0
+RH_OUTAGE,one vacuum station has a delayed restart,0.18,0
+OXYGEN_TIGHT,ASU output is tighter during the midday production wave,0.17,0

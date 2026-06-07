@@ -1,0 +1,5 @@
+variable,product,channel,quantity
+production,TBL_STD,,0
+outsourcing,TBL_STD,,0
+sales,TBL_STD,C_RETAIL,0
+inventory,TBL_STD,,0

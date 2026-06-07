@@ -1,0 +1,7 @@
+scenario_id,description,probability,call_multiplier,drone_speed_multiplier,ground_time_multiplier,kit_reserve_factor,no_fly,weather_severity
+S1,typical weekday pattern,0.34,1.00,1.00,1.00,2.20,0,0
+S2,heavy rain and low ceiling,0.20,1.12,0.74,1.14,2.50,0,1
+S3,heatwave overdose surge,0.14,1.33,0.88,1.08,2.80,0,1
+S4,festival-night downtown surge,0.12,1.48,0.82,1.22,3.05,0,1
+S5,thunderstorm restricted-flight period,0.08,1.24,0.55,1.36,3.10,0,2
+S6,west corridor closure,0.12,1.18,0.70,1.18,2.70,0,2

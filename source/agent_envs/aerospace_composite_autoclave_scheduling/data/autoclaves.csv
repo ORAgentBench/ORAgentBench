@@ -1,0 +1,4 @@
+autoclave_id,width_cm,height_cm,vacuum_ports,thermocouple_ports,energy_kw,operator_skill,uniformity_class
+AC1,620,244,26,18,590,large_vessel,standard
+AC2,552,224,22,16,515,standard_vessel,standard
+AC3,486,204,18,18,465,precision_vessel,tight

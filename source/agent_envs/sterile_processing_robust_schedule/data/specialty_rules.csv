@@ -1,0 +1,6 @@
+specialty,allowed_service_lines,assembly_skill_group,requires_bi_indicator,max_emergency_cases,case_mix_weight
+ortho,"ortho,flex",bone,1,1,1.18
+robotics,"robotics,flex",robot,0,1,1.25
+general,"general,flex",general,0,2,0.92
+cardiac,cardiac,cardiac,1,0,1.34
+neuro,"neuro,flex",neuro,1,0,1.29

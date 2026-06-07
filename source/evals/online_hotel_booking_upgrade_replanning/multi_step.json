@@ -1,0 +1,8 @@
+{
+  "reward_strategy": "mean",
+  "steps": [
+    {"name": "initial_plan", "agent_timeout_sec": 1800, "verifier_timeout_sec": 300, "min_reward": 0.3},
+    {"name": "step2_replan", "agent_timeout_sec": 900, "verifier_timeout_sec": 300, "min_reward": 0.3},
+    {"name": "step3_final_replan", "agent_timeout_sec": 900, "verifier_timeout_sec": 300}
+  ]
+}

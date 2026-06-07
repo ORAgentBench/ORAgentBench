@@ -1,0 +1,17 @@
+{
+  "benefit_scale": 6200.0,
+  "coordinator_fte_budget": 92.0,
+  "cost_scale": 0.036,
+  "description": "Synthetic clinical trial site portfolio instance with scenario enrollment, equity and activation constraints.",
+  "feasibility_tolerance": 1e-06,
+  "maximum_inexperienced_sites": 26,
+  "maximum_sites": 138,
+  "minimum_cold_chain_sites": 14,
+  "minimum_quality_average": 0.812,
+  "minimum_sites": 88,
+  "monitoring_hours_budget": 3275.0,
+  "monthly_budget": 1435000.0,
+  "recruitment_months": 8.0,
+  "robust_floor_weight": 0.34,
+  "startup_budget": 8350000.0
+}

@@ -1,0 +1,15 @@
+control_id,control_type,from_basin,to_node,group_id,max_volume_ml,min_positive_volume_ml,ramp_volume_ml,energy_kwh_per_ml,movement_cost_per_ml,start_cost,max_starts,tide_limited,first_flush_sensitive,travel_delay_slots
+G_N1,gate,B01,B04,north_gravity,13.35,0.0,4.85,0.18,2.42,9.5,99,0,1,1
+G_N2,gate,B02,B05,north_gravity,10.84,0.0,3.92,0.16,2.27,8.7,99,0,1,1
+G_N3,gate,B03,B06,north_gravity,10.63,0.0,4.38,0.13,1.86,7.4,99,0,0,2
+P_C1,pump,B04,WWTP,central_pumps,17.72,3.85,6.83,96.4,4.62,214.0,6,0,1,0
+P_C2,pump,B05,WWTP,central_pumps,12.18,2.92,5.37,87.1,4.08,173.5,5,0,1,0
+G_C1,gate,B06,B12,central_gravity,13.76,0.0,3.88,0.15,2.06,7.9,99,0,1,2
+P_S1,pump,B07,O_south,south_outfall,18.68,3.96,5.86,113.6,5.14,236.0,5,1,1,0
+G_S1,gate,B08,O_south,south_outfall,16.82,0.0,4.87,0.2,2.36,11.2,99,1,0,0
+G_S2,gate,B09,B08,south_gravity,9.74,0.0,3.82,0.12,1.94,6.8,99,0,1,1
+P_E1,pump,B10,O_east,east_outfall,15.74,3.42,5.84,105.7,4.57,209.0,5,1,0,0
+G_E1,gate,B11,B10,east_gravity,9.82,0.0,3.91,0.12,1.76,6.9,99,0,1,1
+G_E2,gate,B12,O_east,east_outfall,19.56,0.0,5.77,0.22,2.18,12.1,99,1,0,0
+X_CS1,gate,B04,O_central,central_relief,12.16,0.0,3.38,0.25,7.38,18.5,3,1,1,0
+X_CS2,gate,B07,O_central,central_relief,11.28,0.0,3.31,0.23,6.92,17.7,3,1,1,0

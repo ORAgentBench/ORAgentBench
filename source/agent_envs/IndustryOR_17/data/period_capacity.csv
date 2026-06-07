@@ -1,0 +1,5 @@
+period_id,max_trips,fuel_liters,prep_hours,capacity_note
+P1,6,3200,7.2,Limited early aircraft release
+P2,8,4300,9.0,Fullest window after staging
+P3,6,3500,7.0,Evening wind cutoff
+P4,7,3900,7.8,Next-morning surge capacity

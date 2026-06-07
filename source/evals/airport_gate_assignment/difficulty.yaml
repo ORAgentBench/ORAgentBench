@@ -1,0 +1,12 @@
+task: airport_gate_assignment
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 1
+  data_scale: 2
+  problem_understanding: 3
+  total: 12
+  level: L4
+  band: medium
+rationale: "Gate-assignment MIP with 28 flights and 12 gates couples robust occupancy, gate compatibility, adjacent and MARS conflicts, aircraft rotations, handler, landside, taxiway, remote-stand, and connection-walk rules in a dense assignment packet."

@@ -1,0 +1,9 @@
+{
+  "active_stop_cost": 145.0,
+  "ambiguity_worst_case_weight": 0.28,
+  "carbon_price_per_kg": 0.058,
+  "hardening_notes": "Expanded to 13 stations and 16 scenarios; added depot-product shift loading caps and take-or-pay terminal-depot commitments.",
+  "max_kl_per_active_stop": 58.0,
+  "notes": "Objective is regular inbound cost plus an epsilon-contamination distributionally robust scenario cost: (1-epsilon)*empirical_expected_cost + epsilon*worst_observed_scenario_cost.",
+  "planning_horizon_days": 6
+}

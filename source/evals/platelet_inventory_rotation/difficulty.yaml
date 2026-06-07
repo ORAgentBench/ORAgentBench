@@ -1,0 +1,12 @@
+task: platelet_inventory_rotation
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 1
+  total: 6
+  level: L2
+  band: easy
+rationale: "Perishable platelet inventory LP over 6 hospitals and 8 days with age-bucket carryover, daily ordering, transfusion choices, expiration waste, storage and reserve floors, service floors, and shortage penalties."

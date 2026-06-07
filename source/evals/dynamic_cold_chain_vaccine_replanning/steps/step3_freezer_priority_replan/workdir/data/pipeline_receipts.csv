@@ -1,0 +1,4 @@
+receipt_type,week,item,from,to,quantity
+product,4,V_PED,in_transit,DC_NORTHEAST,7.0
+product,5,V_MRNA,in_transit,DC_SOUTH,11.0
+material,4,COLD_PACK,supplier,FILL_EAST,20.0

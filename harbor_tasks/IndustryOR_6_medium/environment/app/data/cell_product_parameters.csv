@@ -1,0 +1,9 @@
+cell_id,product_id,qualified_from_quarter,min_batch_units_if_setup,max_units_per_quarter,setup_cost_per_quarter,labor_efficiency_multiplier,conversion_cost_multiplier
+CELL_A,PROD_I,2026Q1,450,5400,12000,1.1,0.98
+CELL_A,PROD_II,2026Q1,320,3600,15000,1.0,1.02
+CELL_A,PROD_III,2026Q1,280,3100,17000,0.94,1.05
+CELL_A,PROD_IV,2026Q1,360,4200,13000,1.08,1.0
+CELL_B,PROD_I,2026Q1,400,4500,11000,1.03,1.0
+CELL_B,PROD_II,2026Q1,350,3900,14500,1.08,0.98
+CELL_B,PROD_III,2026Q1,300,3900,15000,1.1,0.96
+CELL_B,PROD_IV,2026Q1,320,3600,12500,1.0,1.02

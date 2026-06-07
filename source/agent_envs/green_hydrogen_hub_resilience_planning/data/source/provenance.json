@@ -1,0 +1,29 @@
+{
+  "data_policy": "Synthetic medium-scale instance calibrated from public hydrogen-hub operating motifs; no proprietary or live data is used.",
+  "scale": "4 production sites, 6 customers, 24 lanes, 12 hourly periods, 6 weighted scenarios.",
+  "snapshot_date": "2026-05-17",
+  "source_basis": [
+    {
+      "doi": "10.1016/j.apenergy.2024.123328",
+      "retained_structure": "multi-stage hydrogen supply chain decisions under demand and transport-capacity uncertainty",
+      "title": "Effective hydrogen supply chain management framework considering nonlinear multi-stage process uncertainties",
+      "venue": "Applied Energy",
+      "year": 2024
+    },
+    {
+      "doi": "10.1016/j.compchemeng.2024.108820",
+      "retained_structure": "multi-period production, storage, transport, cost-emissions tradeoff",
+      "title": "Designing a centralized storage hydrogen supply chain network with multi-period and bi-objective optimization",
+      "venue": "Computers & Chemical Engineering",
+      "year": 2024
+    },
+    {
+      "doi": "10.1016/j.enconman.2023.118010",
+      "retained_structure": "multi-timescale renewable volatility, demand uncertainty, and lead-time realism",
+      "title": "Techno-economic analysis for design and management of international green hydrogen supply chain under uncertainty",
+      "venue": "Energy Conversion and Management",
+      "year": 2024
+    }
+  ],
+  "task_id": "green_hydrogen_hub_resilience_planning"
+}

@@ -1,0 +1,33 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 314923.52011595364,
+    "total_cost": 314923.52011595364
+  },
+  "generated_at": "2026-05-21T17:18:24.965538+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 314923.52011595364,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/aerospace_composite_autoclave_scheduling_reference_solution.json",
+  "solver_summary": {
+    "batch_count": 13,
+    "best_bound": null,
+    "candidate_count": 270,
+    "elapsed_seconds": 14.479966163635254,
+    "method": "multi_start_batch_pack_schedule_repair",
+    "mip_gap": 0.0005,
+    "objective": 314923.52011595364,
+    "scheduled_parts": 68,
+    "solution_path": "reference_solutions/aerospace_composite_autoclave_scheduling_reference_solution.json",
+    "status": "heuristic_solution_written",
+    "time_limit_seconds": 300.0
+  },
+  "task_name": "aerospace_composite_autoclave_scheduling",
+  "time_limit_seconds": 300.0
+}

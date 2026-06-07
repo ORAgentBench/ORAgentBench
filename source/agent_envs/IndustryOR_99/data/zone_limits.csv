@@ -1,0 +1,4 @@
+zone_id,description,max_area_cm2,max_weight_kg
+CONTROL,Control and compute bay,70.0,6.0
+POWER,Power electronics bay,48.0,5.2
+COMMS,Communications mezzanine,28.0,2.7

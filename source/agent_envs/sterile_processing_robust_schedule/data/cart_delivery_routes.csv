@@ -1,0 +1,8 @@
+route_id,room_id,elevator_id,travel_minutes,cart_load_minutes,room_settle_minutes,min_room_setup_buffer_min,max_staging_lead_min,max_tray_sets_per_cart,robot_cart_approved,implant_approved,handling_cost_per_tray
+R_NORTH_1,OR1,E_NORTH,7.8,11.0,9.0,20,99,7,0,1,7.9
+R_NORTH_2,OR2,E_NORTH,8.4,11.1,9.6,24,107,6,0,1,6.98
+R_CORE_ROBOT,OR3,E_CORE,6.6,13.4,11.7,27,113,6,1,1,8.43
+R_CORE_GEN,OR4,E_CORE,5.6,9.1,7.3,16,93,6,0,0,6.04
+R_SOUTH_CARD,OR5,E_SOUTH,12.0,13.4,11.5,30,133,8,0,1,11.13
+R_SOUTH_NEURO,OR6,E_SOUTH,12.4,14.8,12.7,31,136,5,0,1,10.53
+R_CORE_FLEX,OR7,E_CORE,7.3,9.7,8.2,21,91,7,1,0,7.88

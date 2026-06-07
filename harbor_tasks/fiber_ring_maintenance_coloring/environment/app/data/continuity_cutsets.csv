@@ -1,0 +1,34 @@
+cutset_id,link_id,max_out_in_window,reason
+CUT_NORTH_CORE,L01,1,HubA-CoreB and CoreB-East1 cannot both be dark in the same outage window
+CUT_NORTH_CORE,L02,1,HubA-CoreB and CoreB-East1 cannot both be dark in the same outage window
+CUT_EAST_HOSPITAL,L03,1,Hospital east access must keep at least one of its two feeder spans alive
+CUT_EAST_HOSPITAL,L04,1,Hospital east access must keep at least one of its two feeder spans alive
+CUT_CLOUD_BACKBONE,L05,1,CloudDC backbone cannot lose both university and west-hub feeder spans at once
+CUT_CLOUD_BACKBONE,L06,1,CloudDC backbone cannot lose both university and west-hub feeder spans at once
+CUT_WEST_AIRPORT,L07,1,Airport corridor must retain one west-side route during passenger-service windows
+CUT_WEST_AIRPORT,L08,1,Airport corridor must retain one west-side route during passenger-service windows
+CUT_FINANCE_STADIUM,L09,1,Finance and stadium cross-connects share a rollback domain with water-plant protection
+CUT_FINANCE_STADIUM,L14,1,Finance and stadium cross-connects share a rollback domain with water-plant protection
+CUT_FINANCE_STADIUM,L18,1,Finance and stadium cross-connects share a rollback domain with water-plant protection
+CUT_SOUTH_UNIVERSITY,L10,1,South university feeder cannot lose both port-side spans in one window
+CUT_SOUTH_UNIVERSITY,L11,1,South university feeder cannot lose both port-side spans in one window
+CUT_NORTH_HOSPITAL,L01,1,North hospital protection cannot lose both hub-facing alternatives at once
+CUT_NORTH_HOSPITAL,L17,1,North hospital protection cannot lose both hub-facing alternatives at once
+CUT_CLOUD_STADIUM,L19,1,Cloud/stadium continuity path
+CUT_CLOUD_STADIUM,L23,1,Cloud/stadium continuity path
+CUT_SOUTH_AIRPORT,L20,1,Airport south alternate path
+CUT_SOUTH_AIRPORT,L28,1,Airport south alternate path
+CUT_NORTH_BACKHAUL,L29,1,
+CUT_NORTH_BACKHAUL,L30,1,
+CUT_NORTH_BACKHAUL,L35,1,
+CUT_NORTH_BACKHAUL,L36,1,
+CUT_CLOUD_EAST,L31,1,
+CUT_CLOUD_EAST,L32,1,
+CUT_CLOUD_EAST,L37,1,
+CUT_CLOUD_EAST,L38,1,
+CUT_SUNDAY_CORE,L39,2,
+CUT_SUNDAY_CORE,L40,2,
+CUT_SUNDAY_CORE,L41,2,
+CUT_SUNDAY_CORE,L42,2,
+CUT_SUNDAY_CORE,L43,2,
+CUT_SUNDAY_CORE,L44,2,

@@ -1,0 +1,12 @@
+task: carbon_aware_compute_scheduling
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 1
+  constraint_coupling: 1
+  dynamic_structure: 1
+  data_scale: 2
+  problem_understanding: 1
+  total: 6
+  level: L2
+  band: easy
+rationale: "Clean interval-assignment MIP schedules 56 workloads across eligible regions and starts with slot capacity, latency and residency eligibility, deadline windows, and a portfolio green-energy share."

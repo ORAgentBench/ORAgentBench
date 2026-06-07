@@ -1,0 +1,4 @@
+patient_id,first_service_id,second_service_id,sequence_note,min_gap_minutes,max_gap_minutes,caregiver_relation
+p0,s3,s6,Wound care should finish before mobility support begins so the patient is not repositioned before dressing is complete.,0,45,different
+p5,s1,s5,"Routine check-in should happen before telemetry setup, but the follow-up should still feel like the same care episode.",0,210,different
+p6,s5,s4,Telemetry setup should precede infusion preparation for this optional case.,15,90,different

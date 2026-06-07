@@ -1,0 +1,6 @@
+stream_id,description,min_clients,max_clients,min_examples,min_secure_enclave_clients
+vision_quality,Shelf and package image updates,64,132,360000,24
+speech_assist,Short voice-command updates,58,124,310000,18
+demand_signal,Retail demand telemetry updates,72,148,420000,22
+fleet_safety,Driver and route safety updates,54,118,295000,20
+home_energy,Residential energy profile updates,62,136,340000,21

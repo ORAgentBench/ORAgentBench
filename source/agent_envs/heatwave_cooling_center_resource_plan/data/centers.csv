@@ -1,0 +1,15 @@
+center_id,district,open_cost,base_capacity_people,ada_rating
+c01,central,2970,443,2
+c02,west,3340,496,3
+c03,north,3710,549,1
+c04,central,4080,602,2
+c05,west,4450,655,3
+c06,north,2620,708,1
+c07,central,2990,401,2
+c08,west,3360,454,3
+c09,north,3730,507,1
+c10,central,4100,560,2
+c11,west,4470,613,3
+c12,north,2640,666,1
+c13,central,3010,719,2
+c14,west,3380,412,3

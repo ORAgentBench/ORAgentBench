@@ -1,0 +1,10 @@
+crew_id,initial_station,ready_time,qualified_directions,min_rest_minutes,max_single_train_duty_minutes
+CR1,W0,0,east|west,18,230
+CR2,E2,0,west|east,18,230
+CR3,W0,0,east|west,16,220
+CR4,C1,35,west|east,15,200
+CR5,W0,45,east,15,190
+CR6,E2,45,west,15,190
+CR7,W0,80,east|west,20,230
+CR8,C1,120,east|west,12,180
+CR9,E2,150,west|east,12,180

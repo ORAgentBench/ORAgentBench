@@ -1,0 +1,39 @@
+{
+  "best_bound": 353.0,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "feasible": true,
+    "total_cost": 353.0
+  },
+  "generated_at": "2026-05-16T14:39:29.845123+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 353.0,
+  "reference_objective_source": "total_cost",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/nurse_rostering_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 353.0,
+    "evaluation": {
+      "assignment_count": 466,
+      "cost_breakdown": {
+        "exceeding_staffing": 10.0,
+        "incompatibility": 288.0,
+        "insufficient_staffing": 0.0,
+        "standard_shift": 5.0,
+        "understaffing": 50.0
+      },
+      "errors": [],
+      "feasible": true,
+      "minimum_coverage_shortfall": 0,
+      "optimal_coverage_shortfall": 10,
+      "total_cost": 353.0
+    },
+    "mip_gap": 0.0,
+    "objective": 353.0,
+    "solver_status": 2
+  },
+  "task_name": "nurse_rostering",
+  "time_limit_seconds": 300.0
+}

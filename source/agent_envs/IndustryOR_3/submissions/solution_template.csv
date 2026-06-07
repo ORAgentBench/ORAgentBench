@@ -1,0 +1,12 @@
+variable,month,product,plant,supplier,channel,quantity
+workforce,2026-01,,P_NORTH,,,0
+hire,2026-01,,P_NORTH,,,0
+fire,2026-01,,P_NORTH,,,0
+regular_production,2026-01,TBL_STD,P_NORTH,,,0
+overtime_production,2026-01,TBL_STD,P_NORTH,,,0
+setup,2026-01,TBL_STD,P_NORTH,,,0
+supplier_use,2026-01,,,S_FAST,,0
+outsourcing,2026-01,TBL_STD,,S_FAST,,0
+sales,2026-01,TBL_STD,,,C_RETAIL,0
+backorder,2026-01,TBL_STD,,,C_RETAIL,0
+inventory,2026-01,TBL_STD,,,,0

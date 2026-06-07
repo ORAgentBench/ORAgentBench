@@ -1,0 +1,12 @@
+task: community_battery_peak_shaving
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 1
+  total: 5
+  level: L2
+  band: easy
+rationale: "Community battery LP schedules hourly import, charge, discharge, SOC, and unserved critical load with efficiency losses, reserve readiness, site import limits, final SOC, and aggregate peak shaving."

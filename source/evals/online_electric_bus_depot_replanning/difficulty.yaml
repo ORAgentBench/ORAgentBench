@@ -1,0 +1,12 @@
+task: online_electric_bus_depot_replanning
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 3
+  total: 17
+  level: L5
+  band: hard
+rationale: "Online electric-bus depot replanning combines trip chaining, SOC state, charger compatibility, setup and outage windows, feeder/site caps, reserve checkpoints, incident session limits, bus derates, hidden future trips, and frozen commitments, making rolling construction and repair central."

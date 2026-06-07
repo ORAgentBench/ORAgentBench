@@ -1,0 +1,18 @@
+{
+  "environment_name": "IndustryOR_6",
+  "objective_sense": "minimize_total_cost",
+  "planning_horizon_quarters": 8,
+  "solver_mip_gap": 0.0005,
+  "feasibility_tolerance": 1e-05,
+  "binary_tolerance": 1e-05,
+  "solution_columns": [
+    "variable",
+    "quarter",
+    "product",
+    "cell",
+    "supplier",
+    "customer",
+    "material",
+    "quantity"
+  ]
+}

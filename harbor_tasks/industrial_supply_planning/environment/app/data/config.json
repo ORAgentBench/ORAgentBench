@@ -1,0 +1,13 @@
+{
+  "product": "bulk cementitious binder",
+  "unit": "tons",
+  "currency": "USD",
+  "initial_inventory_policy": "zero at every distribution center",
+  "objective": "minimize conversion, product setup, raw material, overtime, fixed operating, startup, activated-lane, transport, holding, and shortage costs",
+  "planning_notes": "Multi-product instance with plant-specific conversion economics, raw-material bill-of-materials, shared plant capacity, distribution inventory, activated transportation lanes, exception business rules, and monthly CO2 budgets.",
+  "feasibility_tolerance": 1e-5,
+  "binary_tolerance": 1e-6,
+  "planning_horizon_months": 6,
+  "solution_schema": "variable,month,item,from,to,quantity_tons",
+  "notes": "All data are anonymized and represent a realistic industrial planning structure."
+}

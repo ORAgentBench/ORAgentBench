@@ -1,0 +1,12 @@
+task: IndustryOR_99_medium
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 0
+  data_scale: 1
+  problem_understanding: 2
+  total: 9
+  level: L3
+  band: medium
+rationale: "Medium discrete reliability allocation has spare-level choice variables, log reliability objective, budget, weight, power, zone, supplier, safety-critical, and interface-balance rules over compact tables."

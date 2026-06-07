@@ -1,0 +1,6 @@
+scenario_id,terminal_id,day,resource_type,capacity_teu,overflow_cost_per_teu
+S03,DUI,2,reefer_plug,3,420
+S04,DUI,2,reefer_plug,8,460
+S06,DUI,1,hazmat_inspection,2,380
+S07,ANT,1,hazmat_inspection,5,520
+S08,ANT,2,reefer_plug,3,440

@@ -1,0 +1,6 @@
+note_id,note
+N1,Cold orders must stay on a station certified for cold-chain handling until the order is complete.
+N2,Hazmat picks use the controlled station and force a cleaning gap before the same robot handles ordinary or cold food products.
+N3,Peak aisle capacity is tight in the middle of the wave; batching by pod can help but increases order split and lateness risk.
+N4,Robot maintenance windows are firm downtime: neither charging nor carrying a pod can overlap those slots.
+N5,Customer promise groups reward completing related orders close together rather than letting one order lag far behind the rest.

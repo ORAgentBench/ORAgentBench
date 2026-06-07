@@ -1,0 +1,17 @@
+relation_code,relation,first_item_id,second_item_id,interpretation
+6,above,1,0,Item 1 must be above item 0 when both cases are in the same bin.
+6,above,1,7,Item 1 must be above item 7 when both cases are in the same bin.
+6,above,2,0,Item 2 must be above item 0 when both cases are in the same bin.
+6,above,2,7,Item 2 must be above item 7 when both cases are in the same bin.
+6,above,3,0,Item 3 must be above item 0 when both cases are in the same bin.
+6,above,3,7,Item 3 must be above item 7 when both cases are in the same bin.
+6,above,4,0,Item 4 must be above item 0 when both cases are in the same bin.
+6,above,4,7,Item 4 must be above item 7 when both cases are in the same bin.
+6,above,5,0,Item 5 must be above item 0 when both cases are in the same bin.
+6,above,5,7,Item 5 must be above item 7 when both cases are in the same bin.
+6,above,6,0,Item 6 must be above item 0 when both cases are in the same bin.
+6,above,6,7,Item 6 must be above item 7 when both cases are in the same bin.
+6,above,8,0,Item 8 must be above item 0 when both cases are in the same bin.
+6,above,8,7,Item 8 must be above item 7 when both cases are in the same bin.
+6,above,9,0,Item 9 must be above item 0 when both cases are in the same bin.
+6,above,9,7,Item 9 must be above item 7 when both cases are in the same bin.

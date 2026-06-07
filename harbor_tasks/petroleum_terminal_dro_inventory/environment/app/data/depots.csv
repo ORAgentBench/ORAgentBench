@@ -1,0 +1,5 @@
+depot_id,region,initial_E10,initial_ULSD,initial_JET_A,cap_E10,cap_ULSD,cap_JET_A,reserve_E10,reserve_ULSD,reserve_JET_A
+D_METRO,metro,164.7,118.3,36.4,324.5,248.8,88.6,37.5,31.2,8.0
+D_WEST,western suburbs,133.8,97.5,18.5,276.1,221.4,55.0,29.0,27.4,4.0
+D_SOUTH,industrial south,121.2,142.6,42.1,259.7,292.9,104.2,25.5,38.6,13.0
+D_HIGHLAND,highland corridor,96.4,88.9,7.5,218.6,204.3,36.7,21.0,24.5,2.0

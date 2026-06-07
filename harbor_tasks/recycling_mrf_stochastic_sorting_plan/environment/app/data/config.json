@@ -1,0 +1,16 @@
+{
+  "description": "Synthetic but calibrated MRF stochastic sorting instance based on recycling operations literature; all numbers frozen for benchmark use.",
+  "feasibility_tolerance": 1e-05,
+  "labor_cost_per_hour": 74.5,
+  "qc_test_cost": 318.0,
+  "required_open_container_lines": 1,
+  "required_open_fiber_lines": 2,
+  "required_open_plastic_lines": 2,
+  "residue_disposal_cost_per_ton": 96.0,
+  "tail_contract_shortfall_penalty": 185.0,
+  "ton_increment": 0.1,
+  "total_labor_hours_budget": 142.0,
+  "total_qc_tests": 28,
+  "unprocessed_priority_penalty_per_ton": 145.0,
+  "unprocessed_regular_penalty_per_ton": 38.0
+}

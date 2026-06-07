@@ -1,0 +1,40 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 119255.66622681647,
+    "total_cost": 119255.66622681647
+  },
+  "generated_at": "2026-05-20T06:28:08.143062+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 119255.66622681647,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/petroleum_terminal_dro_inventory_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": null,
+    "candidate_count": 156,
+    "evaluation_objective": 119255.66622681647,
+    "expected_scenario_cost": 77511.78267853415,
+    "method": "deterministic multi-start inventory-buffer construction with scenario dispatch repair and inbound surplus trimming",
+    "mip_gap": null,
+    "objective": 119255.66622681647,
+    "regular_cost": 40063.915935739846,
+    "selected": {
+      "buffer_scale": 0.674,
+      "emergency_bias": 0.55,
+      "mode": "cost"
+    },
+    "solution": "reference_solutions/petroleum_terminal_dro_inventory_reference_solution.csv",
+    "status": "heuristic_feasible",
+    "trim_trials": 468,
+    "trimmed_lanes": 3,
+    "worst_scenario_cost": 83511.667009043
+  },
+  "task_name": "petroleum_terminal_dro_inventory",
+  "time_limit_seconds": 300.0
+}

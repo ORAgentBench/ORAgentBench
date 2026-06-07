@@ -1,0 +1,12 @@
+{
+  "planning_horizon_hours": 36,
+  "costs": {
+    "wait_cost_per_hour": 1800.0,
+    "tardiness_cost_per_hour": 9000.0,
+    "berth_deviation_cost": 950.0,
+    "crane_energy_cost_per_crane_hour": 120.0,
+    "diesel_carbon_tax_per_ton": 95.0,
+    "electricity_cost_per_mwh": 105.0,
+    "shore_power_hookup_cost": 650.0
+  }
+}

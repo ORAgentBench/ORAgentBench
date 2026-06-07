@@ -1,0 +1,12 @@
+task: online_hotel_booking_upgrade_replanning
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 10
+  level: L3
+  band: medium
+rationale: "Rolling hotel booking acceptance with room-type upgrade assignment, length-of-stay room capacity, accessible inventory, breakfast and housekeeping limits, team capacities, channel acceptance policies, OTA share control, and prior commitment rules in a compact MIP."

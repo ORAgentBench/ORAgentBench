@@ -1,0 +1,38 @@
+{
+  "data_generation": "Deterministic synthetic metro telecom repair instance with non-round coordinates, travel times, SLA penalties, van stock, and staged ticket arrivals. Later-wave tickets and travel rows are only released through multi-step workdirs.",
+  "primary_sources": [
+    {
+      "doi": "10.1016/j.tre.2023.103225",
+      "retained_structure": "dynamic technician routing, rolling arrivals, geography-driven routing cost, and ALNS-style motivation",
+      "title": "Tactical planning for dynamic technician routing and scheduling problems",
+      "venue": "Transportation Research Part E",
+      "year": 2023
+    },
+    {
+      "doi": "10.3390/math11214562",
+      "retained_structure": "skills, technician heterogeneity, task profits/priorities, and local-search reference logic",
+      "title": "The Field Technician Scheduling Problem with Experience-Dependent Service Times",
+      "venue": "Mathematics",
+      "year": 2023
+    },
+    {
+      "doi": "10.1080/03155986.2017.1335047",
+      "retained_structure": "technician skills, time windows, travel, overtime, and parts inventory",
+      "title": "Mixed integer linear programming for a multi-attribute technician routing and scheduling problem",
+      "venue": "INFOR",
+      "year": 2017
+    }
+  ],
+  "scale": {
+    "technicians": 9,
+    "tickets_by_wave": {
+      "1": 20,
+      "2": 17,
+      "3": 14
+    },
+    "tickets_total": 51
+  },
+  "snapshot_date": "2026-05-22",
+  "source_type": "synthesized benchmark data anchored in technician-routing literature",
+  "task": "online_field_service_repair_dispatch"
+}

@@ -1,0 +1,7 @@
+relay_id,max_trips_per_aircraft,reason
+R_NORTH_PASS,1,Ridge drop operations require separate airframes for redundant approach checks
+R_CIVIC_CORE,1,Urban rooftop crane coordination may not rely on one aircraft for both drops
+R_CEDAR_RIDGE,1,Ridge alternate approach requires airframe diversity
+R_FERRY_POINT,1,Ferry point coastal gust operations require separate airframes
+R_MOUNTAIN_CACHE,1,High mountain approach requires independent airframe checks
+R_ISLAND_NODE,1,Island site requires redundant approach crews

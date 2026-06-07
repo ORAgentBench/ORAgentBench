@@ -1,0 +1,1 @@
+Perishable inventory LP with age buckets, daily ordering, FIFO-free transfusion choices, age advancement, expiration, storage capacity, daily reserve floors, service floors, and shortage/waste penalties.

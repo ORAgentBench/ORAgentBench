@@ -1,0 +1,6 @@
+altruist_id,reveal_wave,hospital_id,region,donor_blood,first_available_day,chain_start_value
+A01,1,H02,North,AB,D1,61.88
+A02,1,H05,Metro,B,D2,71.84
+A03,2,H07,South,A,D1,80.98
+A04,2,H03,Lake,O,D2,88.14
+A05,3,H08,South,AB,D2,96.15

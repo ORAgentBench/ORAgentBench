@@ -1,0 +1,7 @@
+month,crew_group,available_units,note
+2026-01,VALIDATION_CREW,13.0,Restart month has full validation crew
+2026-02,VALIDATION_CREW,12.0,Priority qualification checks consume crew attention
+2026-03,VALIDATION_CREW,11.0,Sterile validation window is tight
+2026-04,VALIDATION_CREW,10.0,A1 maintenance reduces shared technician availability
+2026-05,VALIDATION_CREW,12.0,Aftermarket lift restores crew capacity
+2026-06,VALIDATION_CREW,11.0,Quarter close has validation reporting load

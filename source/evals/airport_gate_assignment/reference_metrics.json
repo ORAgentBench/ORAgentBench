@@ -1,0 +1,102 @@
+{
+  "best_bound": 66241.2,
+  "best_bound_source": "bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "score": 66241.2
+  },
+  "generated_at": "2026-05-25T02:30:44.792310+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 66241.2,
+  "reference_objective_source": "score",
+  "solution_path": "reference_solutions/airport_gate_assignment_reference_solution.csv",
+  "solver_summary": {
+    "bound": 66241.2,
+    "evaluation": {
+      "apron_assignments": 2,
+      "error_count": 0,
+      "errors": [],
+      "facility_loads": {
+        "T1|immigration_arrival|A_AFTERNOON": 170.0,
+        "T1|immigration_arrival|A_EVENING": 164.0,
+        "T1|immigration_arrival|A_LATE": 338.0,
+        "T1|immigration_arrival|A_MIDDAY": 174.0,
+        "T1|immigration_arrival|A_MORNING": 165.0,
+        "T1|remote_bus|ALL": 200.0,
+        "T1|security_departure|D_AFTERNOON": 394.0,
+        "T1|security_departure|D_EVENING": 272.0,
+        "T1|security_departure|D_LATE": 568.0,
+        "T1|security_departure|D_MIDDAY": 394.0,
+        "T1|security_departure|D_MORNING": 274.0,
+        "T2|immigration_arrival|A_AFTERNOON": 176.0,
+        "T2|immigration_arrival|A_LATE": 369.0,
+        "T2|immigration_arrival|A_MIDDAY": 278.0,
+        "T2|immigration_arrival|A_MORNING": 182.0,
+        "T2|remote_bus|ALL": 244.0,
+        "T2|security_departure|D_AFTERNOON": 402.0,
+        "T2|security_departure|D_EVENING": 178.0,
+        "T2|security_departure|D_LATE": 561.0,
+        "T2|security_departure|D_MIDDAY": 358.0,
+        "T2|security_departure|D_MORNING": 258.0
+      },
+      "feasible": true,
+      "gate_assignments": 26,
+      "handler_loads": {
+        "H_REMOTE_T1|D_EVENING": 1.0,
+        "H_REMOTE_T2|D_AFTERNOON": 1.0,
+        "H_T1_HEAVY|D_AFTERNOON": 1.0,
+        "H_T1_HEAVY|D_EVENING": 1.0,
+        "H_T1_HEAVY|D_LATE": 2.0,
+        "H_T1_HEAVY|D_MIDDAY": 1.0,
+        "H_T1_HEAVY|D_MORNING": 1.0,
+        "H_T1_LOCAL|D_AFTERNOON": 2.0,
+        "H_T1_LOCAL|D_LATE": 2.0,
+        "H_T1_LOCAL|D_MIDDAY": 2.0,
+        "H_T1_LOCAL|D_MORNING": 1.0,
+        "H_T2_HEAVY|D_AFTERNOON": 1.0,
+        "H_T2_HEAVY|D_LATE": 2.0,
+        "H_T2_HEAVY|D_MIDDAY": 1.0,
+        "H_T2_HEAVY|D_MORNING": 1.0,
+        "H_T2_LOCAL|D_AFTERNOON": 1.0,
+        "H_T2_LOCAL|D_EVENING": 2.0,
+        "H_T2_LOCAL|D_LATE": 2.0,
+        "H_T2_LOCAL|D_MIDDAY": 2.0,
+        "H_T2_LOCAL|D_MORNING": 1.0
+      },
+      "handler_widebody_loads": {
+        "H_T1_HEAVY|D_AFTERNOON": 1.0,
+        "H_T1_HEAVY|D_EVENING": 1.0,
+        "H_T1_HEAVY|D_LATE": 2.0,
+        "H_T1_HEAVY|D_MIDDAY": 1.0,
+        "H_T1_HEAVY|D_MORNING": 1.0,
+        "H_T2_HEAVY|D_AFTERNOON": 1.0,
+        "H_T2_HEAVY|D_LATE": 2.0,
+        "H_T2_HEAVY|D_MIDDAY": 1.0,
+        "H_T2_HEAVY|D_MORNING": 1.0
+      },
+      "objective_terms": {
+        "connection_walk": 3637.2,
+        "remote": 5376.0,
+        "taxi": 2576.0,
+        "terminal_mismatch": 2200.0,
+        "walking": 52452.0
+      },
+      "score": 66241.2
+    },
+    "mip_gap": 0.0,
+    "model_size": {
+      "binary_variables": 1526,
+      "constraints": 6606,
+      "variables": 1526
+    },
+    "objective": 66241.2,
+    "solution_path": "reference_solutions/airport_gate_assignment_reference_solution.csv",
+    "status": 2
+  },
+  "task_name": "airport_gate_assignment",
+  "time_limit_seconds": 300.0
+}

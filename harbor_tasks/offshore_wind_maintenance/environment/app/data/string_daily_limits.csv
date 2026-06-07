@@ -1,0 +1,7 @@
+string_id,max_mandatory_tasks_per_day,max_total_tasks_per_day,reason
+A,1,2,north string switching crew can supervise one mandatory defect at a time
+B,1,2,central string access desk limits concurrent mandatory work
+C,1,2,cable-risk string requires one live isolation package per day
+D,1,2,export string switching orders limit simultaneous defect work
+E,1,2,Far-east switching desk limit
+F,1,2,Export-buffer switching desk limit

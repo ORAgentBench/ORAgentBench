@@ -1,0 +1,6 @@
+machine_id,machine_family,weekly_capacity_tonnes,conversion_cost_per_tonne,deinking_chemical_limit_kg,effluent_cod_limit_kg
+PM1_BOARD,containerboard,3650,31.4,1180,5200
+PM2_BOARD_FAST,containerboard,4420,29.7,1360,6280
+PM3_TISSUE,tissue,1940,48.8,890,2360
+PM4_FINE,printing,2380,44.2,960,2840
+PM5_MOLDED,molded,2170,24.6,820,3150

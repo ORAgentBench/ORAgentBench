@@ -1,0 +1,1 @@
+This L5 task tests dynamic electric-bus vehicle assignment plus depot charging under online disruptions, feeder caps, charger setup/outage rules, SOC recursion, reserve requirements, and frozen replanning.

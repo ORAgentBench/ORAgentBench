@@ -1,0 +1,21 @@
+period_id,aircraft_id,available,max_trips,max_fuel_liters,max_prep_hours,capacity_note
+P1,CARGO_HAWK,1,2,1200,2.4,period-aircraft availability and sortie cap
+P1,SWIFT_MEDIC,1,2,1200,2.4,period-aircraft availability and sortie cap
+P1,GUARDIAN,0,0,0,0,period-aircraft availability and sortie cap
+P1,RIDGE_MULE,1,2,1200,2.4,period-aircraft availability and sortie cap
+P1,COASTAL_SKIMMER,0,0,0,0,period-aircraft availability and sortie cap
+P2,CARGO_HAWK,1,2,1200,2.4,period-aircraft availability and sortie cap
+P2,SWIFT_MEDIC,1,2,1200,2.4,period-aircraft availability and sortie cap
+P2,GUARDIAN,1,2,1200,2.4,period-aircraft availability and sortie cap
+P2,RIDGE_MULE,1,2,1200,2.4,period-aircraft availability and sortie cap
+P2,COASTAL_SKIMMER,1,2,1200,2.4,period-aircraft availability and sortie cap
+P3,CARGO_HAWK,0,0,0,0,period-aircraft availability and sortie cap
+P3,SWIFT_MEDIC,1,2,1200,2.4,period-aircraft availability and sortie cap
+P3,GUARDIAN,1,2,1200,2.4,period-aircraft availability and sortie cap
+P3,RIDGE_MULE,1,2,1200,2.4,period-aircraft availability and sortie cap
+P3,COASTAL_SKIMMER,1,2,1200,2.4,period-aircraft availability and sortie cap
+P4,CARGO_HAWK,1,2,1200,2.4,period-aircraft availability and sortie cap
+P4,SWIFT_MEDIC,1,1,800,1.2,period-aircraft availability and sortie cap
+P4,GUARDIAN,1,2,1200,2.4,period-aircraft availability and sortie cap
+P4,RIDGE_MULE,1,2,1200,2.4,period-aircraft availability and sortie cap
+P4,COASTAL_SKIMMER,1,2,1200,2.4,period-aircraft availability and sortie cap

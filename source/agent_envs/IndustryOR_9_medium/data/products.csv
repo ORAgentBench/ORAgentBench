@@ -1,0 +1,5 @@
+product_id,family_id,description,sales_price,direct_labor_hours,inventory_holding_cost,backorder_cost,warehouse_space_units,launch_fixed_cost,terminal_min_inventory,max_horizon_outsource_share
+TRUCK_CLASSIC,TRUCK,classic wooden dump truck,68,0.58,1.65,4.8,1.0,54000,320,0.24
+PLANE_GLIDER,AIRPLANE,large balsa glider airplane,82,0.64,1.85,5.4,1.1,62000,300,0.3
+BOAT_RESCUE,BOAT,rescue boat playset,90,0.74,2.05,6.2,1.28,76000,220,0.26
+TRAIN_CLASSIC,TRAIN,classic wooden train engine,88,0.8,1.95,5.9,1.18,68000,280,0.24

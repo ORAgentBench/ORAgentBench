@@ -1,0 +1,19 @@
+{
+  "backhaul_lease_penalty_weight": 8.5,
+  "budget_kusd": 6800,
+  "critical_coverage_floor": 0.72,
+  "critical_max_latency_ms": 14.8,
+  "critical_requires_resilient_tower": true,
+  "feasibility_tolerance": 1e-05,
+  "min_backup_power_towers": 4,
+  "min_fiber_ready_towers": 7,
+  "opex_penalty_weight": 14.0,
+  "scale_summary": {
+    "backhaul_groups": 7,
+    "candidate_towers": 37,
+    "coverage_links": 349,
+    "demand_areas": 56,
+    "interference_pairs": 22
+  },
+  "signal_value_multiplier": 0.004
+}

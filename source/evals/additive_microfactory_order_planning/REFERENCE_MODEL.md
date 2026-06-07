@@ -1,0 +1,1 @@
+Mixed-integer production-planning model with printer-material setup binaries, order production quantities, compatibility, certification, printer-hour capacity, material inventory with scrap, fill-rate rules, and profit maximization.

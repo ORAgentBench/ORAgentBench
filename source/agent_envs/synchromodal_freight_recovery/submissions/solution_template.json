@@ -1,0 +1,12 @@
+{
+  "orders": [
+    {
+      "order_id": "O01",
+      "accept": true,
+      "reserved_path": ["L05", "L16"],
+      "scenario_plans": [
+        {"scenario_id": "S01", "path": ["L05", "L16"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+vehicle_id,max_route_distance,reason
+TRK1,82,battery reserve for CBD liftgate route
+TRK2,92,battery reserve for CBD liftgate route
+TRK3,120,diesel permit and fuel reserve
+TRK4,112,diesel permit and fuel reserve
+TRK5,46,compact van urban duty limit

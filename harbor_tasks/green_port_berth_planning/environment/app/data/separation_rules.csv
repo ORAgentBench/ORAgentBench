@@ -1,0 +1,4 @@
+rule_id,vessel_id_a,vessel_id_b,min_berth_gap,note
+SEP1,V04,V07,2,hazardous cargo calls need one berth buffer when simultaneous
+SEP2,V04,V08,2,large high-risk calls cannot work adjacent during overlap
+SEP3,V07,V11,2,IMDG inspection buffer for feeder and alliance call

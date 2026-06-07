@@ -1,0 +1,6 @@
+fixture_type,capacity,setup_buffer_min
+spar_mandrel,13,16
+skin_panel,16,12
+rib_tool,10,10
+radome_shell,7,18
+duct_curve,9,14

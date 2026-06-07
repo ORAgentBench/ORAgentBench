@@ -1,0 +1,14 @@
+{
+  "parent_task": "IndustryOR_6",
+  "variant": "medium",
+  "preserved_core": [
+    "quarterly production, material procurement, subcontracting, inventory, backlog, and service planning"
+  ],
+  "simplifications": [
+    "4 quarters instead of 8",
+    "4 products instead of 6",
+    "2 cells instead of 3",
+    "2 subcontract suppliers instead of 3",
+    "3 customers instead of 4"
+  ]
+}

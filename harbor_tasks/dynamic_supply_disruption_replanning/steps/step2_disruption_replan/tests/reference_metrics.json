@@ -1,0 +1,8 @@
+{
+  "stage": "week2",
+  "objective_sense": "minimize",
+  "reference_objective": 1410586.5335209465,
+  "poor_objective": 1692703.8402251358,
+  "quality_formula": "feasible: quality = clip(2 * (poor_objective - objective) / (poor_objective - reference_objective), 0, 2); infeasible: quality = 0; scalar reward = (feasibility + quality) / 3",
+  "notes": "Reference objective is the validated Harbor oracle week-2 replan cost; poor_objective is 20 percent above reference."
+}

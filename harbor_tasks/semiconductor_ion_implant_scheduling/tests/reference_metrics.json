@@ -1,0 +1,57 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 23660.997790200003,
+    "total_cost": 23660.997790200003
+  },
+  "generated_at": "2026-05-19T09:13:05.719038+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 23660.997790200003,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/semiconductor_ion_implant_scheduling_reference_solution.json",
+  "solver_summary": {
+    "best_bound": null,
+    "event_count": 195,
+    "method": "deterministic multi-start dispatch with clean insertion, reticle/operator checks, setup-aware machine choice, and evaluator-screened incumbent selection",
+    "objective": 23660.997790200003,
+    "selection_summary": {
+      "candidate": "op_fb300_d0.2_r1.8_bw90_sb0.3",
+      "candidate_count": 1475,
+      "components": {
+        "batch_start_cost": 1575.0,
+        "clean_cost": 504.0,
+        "commitment_penalty": 0.0,
+        "flow_time_cost": 16382.967790200004,
+        "setup_cost": 5199.03,
+        "tardiness_cost": 0.0
+      },
+      "diagnostics": {
+        "clean_events": 3,
+        "hot_late_lots": [],
+        "lot_count": 58,
+        "machine_count": 13,
+        "max_buffer_active_lots": {
+          "BAY_NORTH_IMPLANT": 6,
+          "BAY_POWER_HIGH_ENERGY": 3
+        },
+        "missed_commitments": [],
+        "process_events": 192,
+        "scheduled_operations": 192
+      },
+      "feasible_candidate_count": 633,
+      "objective": 23660.997790200003
+    },
+    "solution_path": "reference_solutions/semiconductor_ion_implant_scheduling_reference_solution.json",
+    "status": "heuristic_feasible",
+    "time_limit_seconds": 300.0,
+    "total_cost": 23660.997790200003
+  },
+  "task_name": "semiconductor_ion_implant_scheduling",
+  "time_limit_seconds": 300.0
+}

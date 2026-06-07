@@ -1,0 +1,40 @@
+{
+  "task_name": "stochastic_surgery_capacity_planning",
+  "source_type": "paper_adapted_synthetic_instance",
+  "primary_sources": [
+    {
+      "title": "Stochastic Optimization Approaches for an Operating Room and Anesthesiologist Scheduling Problem",
+      "authors": "Man Yiu Tsang, Karmel S. Shehadeh, Frank E. Curtis, Beth R. Hochman, Tricia E. Brentjens",
+      "year": 2024,
+      "venue": "Operations Research",
+      "doi": "10.1287/opre.2022.0258",
+      "url": "https://pubsonline.informs.org/doi/10.1287/opre.2022.0258",
+      "retained_structure": "elective surgery assignment to OR blocks with anesthesia capacity, stochastic duration scenarios, emergency-room consumption, overtime/idle recourse, and risk-aware scoring"
+    },
+    {
+      "title": "Designing master surgery schedules with downstream unit integration via stochastic programming",
+      "authors": "Daniel Santos, Ines Marques",
+      "year": 2022,
+      "venue": "European Journal of Operational Research",
+      "doi": "10.1016/j.ejor.2021.09.030",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377221721008055",
+      "retained_structure": "downstream ward and ICU capacity integration through scenario-dependent recovery overutilization penalties"
+    }
+  ],
+  "data_policy": "The instance is synthetic and anonymized. It preserves planning structures from the cited papers but does not reproduce patient-level source data.",
+  "snapshot_date": "2026-05-15",
+  "scale": {
+    "elective_cases": 36,
+    "or_blocks": 12,
+    "surgeons": 12,
+    "scenarios": 12,
+    "planning_days": 5,
+    "recovery_nights": 8,
+    "pacu_capacity_buckets": 50
+  },
+  "adaptation_notes": [
+    "Added pediatric, cardiac-monitoring, ICU-direct, high-acuity, infection-control, primary-surgeon, planned-start, and PACU-capacity rules to make the public packet more operationally realistic.",
+    "Used a finite sample-average scenario set with a CVaR-style tail-risk charge to keep the task solvable in a Harbor time limit while still requiring stochastic reasoning.",
+    "Kept data medium-sized so a good feasible solution can be found quickly, while direct hand reasoning remains impractical."
+  ]
+}

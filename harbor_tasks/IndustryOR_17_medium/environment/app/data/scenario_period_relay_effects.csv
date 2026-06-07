@@ -1,0 +1,193 @@
+scenario_id,period_id,relay_id,effectiveness_multiplier,scenario_note
+BASELINE,P1,R_NORTH_PASS,1.00,Baseline scenario uses normal period access quality
+BASELINE,P1,R_PINE_CREEK,1.00,Baseline scenario uses normal period access quality
+BASELINE,P1,R_COAST_LINK,1.00,Baseline scenario uses normal period access quality
+BASELINE,P1,R_HARBOR_EDGE,1.00,Baseline scenario uses normal period access quality
+BASELINE,P1,R_CIVIC_CORE,1.00,Baseline scenario uses normal period access quality
+BASELINE,P2,R_NORTH_PASS,1.00,Baseline scenario uses normal period access quality
+BASELINE,P2,R_PINE_CREEK,1.00,Baseline scenario uses normal period access quality
+BASELINE,P2,R_COAST_LINK,1.00,Baseline scenario uses normal period access quality
+BASELINE,P2,R_HARBOR_EDGE,1.00,Baseline scenario uses normal period access quality
+BASELINE,P2,R_CIVIC_CORE,1.00,Baseline scenario uses normal period access quality
+BASELINE,P3,R_NORTH_PASS,1.00,Baseline scenario uses normal period access quality
+BASELINE,P3,R_PINE_CREEK,1.00,Baseline scenario uses normal period access quality
+BASELINE,P3,R_COAST_LINK,1.00,Baseline scenario uses normal period access quality
+BASELINE,P3,R_HARBOR_EDGE,1.00,Baseline scenario uses normal period access quality
+BASELINE,P3,R_CIVIC_CORE,1.00,Baseline scenario uses normal period access quality
+RIDGE_ICING,P1,R_NORTH_PASS,0.65,Ridge icing reduces repair-kit placement quality
+RIDGE_ICING,P1,R_PINE_CREEK,0.75,Valley approach is affected by icing
+RIDGE_ICING,P1,R_COAST_LINK,1.00,Coastal sites are not the main icing exposure
+RIDGE_ICING,P1,R_HARBOR_EDGE,0.95,Harbor edge has mild icing drag
+RIDGE_ICING,P1,R_CIVIC_CORE,1.00,Urban rooftop remains stable
+RIDGE_ICING,P2,R_NORTH_PASS,0.70,Ridge icing continues into midday
+RIDGE_ICING,P2,R_PINE_CREEK,0.80,Valley approach remains degraded
+RIDGE_ICING,P2,R_COAST_LINK,1.00,Coastal sites are not the main icing exposure
+RIDGE_ICING,P2,R_HARBOR_EDGE,0.95,Harbor edge has mild icing drag
+RIDGE_ICING,P2,R_CIVIC_CORE,1.00,Urban rooftop remains stable
+RIDGE_ICING,P3,R_NORTH_PASS,0.00,Ridge corridor is already closed in the evening
+RIDGE_ICING,P3,R_PINE_CREEK,0.90,Valley winds settle but icing risk remains
+RIDGE_ICING,P3,R_COAST_LINK,1.00,Coastal sites are not the main icing exposure
+RIDGE_ICING,P3,R_HARBOR_EDGE,1.00,Harbor edge is stable by evening
+RIDGE_ICING,P3,R_CIVIC_CORE,0.00,Urban crane crew has stood down
+COASTAL_GUST,P1,R_NORTH_PASS,1.00,Ridge sites are not the main coastal gust exposure
+COASTAL_GUST,P1,R_PINE_CREEK,1.00,Valley sites are not the main coastal gust exposure
+COASTAL_GUST,P1,R_COAST_LINK,0.65,Coastal gusts reduce drop quality
+COASTAL_GUST,P1,R_HARBOR_EDGE,0.70,Harbor approach is gust-constrained
+COASTAL_GUST,P1,R_CIVIC_CORE,1.00,Urban rooftop remains stable
+COASTAL_GUST,P2,R_NORTH_PASS,1.00,Ridge sites are not the main coastal gust exposure
+COASTAL_GUST,P2,R_PINE_CREEK,1.00,Valley sites are not the main coastal gust exposure
+COASTAL_GUST,P2,R_COAST_LINK,0.00,Coastal route is closed in baseline access for P2
+COASTAL_GUST,P2,R_HARBOR_EDGE,0.75,Harbor approach remains gust-constrained
+COASTAL_GUST,P2,R_CIVIC_CORE,1.00,Urban rooftop remains stable
+COASTAL_GUST,P3,R_NORTH_PASS,0.00,Ridge corridor is already closed in the evening
+COASTAL_GUST,P3,R_PINE_CREEK,1.00,Valley sites are not the main coastal gust exposure
+COASTAL_GUST,P3,R_COAST_LINK,0.80,Evening coastal route improves but remains degraded
+COASTAL_GUST,P3,R_HARBOR_EDGE,0.85,Harbor route improves but remains degraded
+COASTAL_GUST,P3,R_CIVIC_CORE,0.00,Urban crane crew has stood down
+BASELINE,P1,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+BASELINE,P1,R_CEDAR_RIDGE,1.00,Expanded relay scenario multiplier
+BASELINE,P1,R_FERRY_POINT,1.00,Expanded relay scenario multiplier
+BASELINE,P2,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+BASELINE,P2,R_CEDAR_RIDGE,1.00,Expanded relay scenario multiplier
+BASELINE,P2,R_FERRY_POINT,1.00,Expanded relay scenario multiplier
+BASELINE,P3,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+BASELINE,P3,R_CEDAR_RIDGE,1.00,Expanded relay scenario multiplier
+BASELINE,P3,R_FERRY_POINT,1.00,Expanded relay scenario multiplier
+RIDGE_ICING,P1,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+RIDGE_ICING,P1,R_CEDAR_RIDGE,0.88,Expanded relay scenario multiplier
+RIDGE_ICING,P1,R_FERRY_POINT,1.00,Expanded relay scenario multiplier
+RIDGE_ICING,P2,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+RIDGE_ICING,P2,R_CEDAR_RIDGE,0.88,Expanded relay scenario multiplier
+RIDGE_ICING,P2,R_FERRY_POINT,1.00,Expanded relay scenario multiplier
+RIDGE_ICING,P3,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+RIDGE_ICING,P3,R_CEDAR_RIDGE,0.88,Expanded relay scenario multiplier
+RIDGE_ICING,P3,R_FERRY_POINT,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P1,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P1,R_CEDAR_RIDGE,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P1,R_FERRY_POINT,0.94,Expanded relay scenario multiplier
+COASTAL_GUST,P2,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P2,R_CEDAR_RIDGE,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P2,R_FERRY_POINT,0.94,Expanded relay scenario multiplier
+COASTAL_GUST,P3,R_RIVER_PUMP,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P3,R_CEDAR_RIDGE,1.00,Expanded relay scenario multiplier
+COASTAL_GUST,P3,R_FERRY_POINT,0.94,Expanded relay scenario multiplier
+BASELINE,P1,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+BASELINE,P1,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+BASELINE,P1,R_WATER_TOWER,1.00,Expanded scenario multiplier
+BASELINE,P1,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+BASELINE,P2,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+BASELINE,P2,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+BASELINE,P2,R_WATER_TOWER,1.00,Expanded scenario multiplier
+BASELINE,P2,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+BASELINE,P3,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+BASELINE,P3,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+BASELINE,P3,R_WATER_TOWER,1.00,Expanded scenario multiplier
+BASELINE,P3,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+BASELINE,P4,R_NORTH_PASS,1.00,Expanded scenario multiplier
+BASELINE,P4,R_PINE_CREEK,1.00,Expanded scenario multiplier
+BASELINE,P4,R_COAST_LINK,1.00,Expanded scenario multiplier
+BASELINE,P4,R_HARBOR_EDGE,1.00,Expanded scenario multiplier
+BASELINE,P4,R_CIVIC_CORE,1.00,Expanded scenario multiplier
+BASELINE,P4,R_RIVER_PUMP,1.00,Expanded scenario multiplier
+BASELINE,P4,R_CEDAR_RIDGE,1.00,Expanded scenario multiplier
+BASELINE,P4,R_FERRY_POINT,1.00,Expanded scenario multiplier
+BASELINE,P4,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+BASELINE,P4,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+BASELINE,P4,R_WATER_TOWER,1.00,Expanded scenario multiplier
+BASELINE,P4,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+RIDGE_ICING,P1,R_MOUNTAIN_CACHE,0.72,Expanded scenario multiplier
+RIDGE_ICING,P1,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+RIDGE_ICING,P1,R_WATER_TOWER,1.00,Expanded scenario multiplier
+RIDGE_ICING,P1,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+RIDGE_ICING,P2,R_MOUNTAIN_CACHE,0.72,Expanded scenario multiplier
+RIDGE_ICING,P2,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+RIDGE_ICING,P2,R_WATER_TOWER,1.00,Expanded scenario multiplier
+RIDGE_ICING,P2,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+RIDGE_ICING,P3,R_MOUNTAIN_CACHE,0.72,Expanded scenario multiplier
+RIDGE_ICING,P3,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+RIDGE_ICING,P3,R_WATER_TOWER,1.00,Expanded scenario multiplier
+RIDGE_ICING,P3,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_NORTH_PASS,0.72,Expanded scenario multiplier
+RIDGE_ICING,P4,R_PINE_CREEK,0.72,Expanded scenario multiplier
+RIDGE_ICING,P4,R_COAST_LINK,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_HARBOR_EDGE,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_CIVIC_CORE,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_RIVER_PUMP,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_CEDAR_RIDGE,0.72,Expanded scenario multiplier
+RIDGE_ICING,P4,R_FERRY_POINT,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_MOUNTAIN_CACHE,0.72,Expanded scenario multiplier
+RIDGE_ICING,P4,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_WATER_TOWER,1.00,Expanded scenario multiplier
+RIDGE_ICING,P4,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P1,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P1,R_DELTA_MARKET,0.70,Expanded scenario multiplier
+COASTAL_GUST,P1,R_WATER_TOWER,1.00,Expanded scenario multiplier
+COASTAL_GUST,P1,R_ISLAND_NODE,0.70,Expanded scenario multiplier
+COASTAL_GUST,P2,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P2,R_DELTA_MARKET,0.70,Expanded scenario multiplier
+COASTAL_GUST,P2,R_WATER_TOWER,1.00,Expanded scenario multiplier
+COASTAL_GUST,P2,R_ISLAND_NODE,0.70,Expanded scenario multiplier
+COASTAL_GUST,P3,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P3,R_DELTA_MARKET,0.70,Expanded scenario multiplier
+COASTAL_GUST,P3,R_WATER_TOWER,1.00,Expanded scenario multiplier
+COASTAL_GUST,P3,R_ISLAND_NODE,0.70,Expanded scenario multiplier
+COASTAL_GUST,P4,R_NORTH_PASS,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_PINE_CREEK,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_COAST_LINK,0.70,Expanded scenario multiplier
+COASTAL_GUST,P4,R_HARBOR_EDGE,0.70,Expanded scenario multiplier
+COASTAL_GUST,P4,R_CIVIC_CORE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_RIVER_PUMP,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_CEDAR_RIDGE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_FERRY_POINT,0.70,Expanded scenario multiplier
+COASTAL_GUST,P4,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_DELTA_MARKET,0.70,Expanded scenario multiplier
+COASTAL_GUST,P4,R_WATER_TOWER,1.00,Expanded scenario multiplier
+COASTAL_GUST,P4,R_ISLAND_NODE,0.70,Expanded scenario multiplier
+LOW_CEILING,P1,R_NORTH_PASS,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_PINE_CREEK,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_COAST_LINK,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_HARBOR_EDGE,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_CIVIC_CORE,0.78,Expanded scenario multiplier
+LOW_CEILING,P1,R_RIVER_PUMP,0.78,Expanded scenario multiplier
+LOW_CEILING,P1,R_CEDAR_RIDGE,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_FERRY_POINT,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+LOW_CEILING,P1,R_WATER_TOWER,0.78,Expanded scenario multiplier
+LOW_CEILING,P1,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_NORTH_PASS,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_PINE_CREEK,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_COAST_LINK,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_HARBOR_EDGE,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_CIVIC_CORE,0.78,Expanded scenario multiplier
+LOW_CEILING,P2,R_RIVER_PUMP,0.78,Expanded scenario multiplier
+LOW_CEILING,P2,R_CEDAR_RIDGE,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_FERRY_POINT,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+LOW_CEILING,P2,R_WATER_TOWER,0.78,Expanded scenario multiplier
+LOW_CEILING,P2,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_NORTH_PASS,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_PINE_CREEK,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_COAST_LINK,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_HARBOR_EDGE,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_CIVIC_CORE,0.78,Expanded scenario multiplier
+LOW_CEILING,P3,R_RIVER_PUMP,0.78,Expanded scenario multiplier
+LOW_CEILING,P3,R_CEDAR_RIDGE,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_FERRY_POINT,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_MOUNTAIN_CACHE,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_DELTA_MARKET,1.00,Expanded scenario multiplier
+LOW_CEILING,P3,R_WATER_TOWER,0.78,Expanded scenario multiplier
+LOW_CEILING,P3,R_ISLAND_NODE,1.00,Expanded scenario multiplier
+LOW_CEILING,P4,R_NORTH_PASS,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_PINE_CREEK,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_COAST_LINK,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_HARBOR_EDGE,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_CIVIC_CORE,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_RIVER_PUMP,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_CEDAR_RIDGE,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_FERRY_POINT,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_MOUNTAIN_CACHE,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_DELTA_MARKET,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_WATER_TOWER,0.78,Expanded scenario multiplier
+LOW_CEILING,P4,R_ISLAND_NODE,0.78,Expanded scenario multiplier

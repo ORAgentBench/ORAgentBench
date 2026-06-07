@@ -1,0 +1,14 @@
+machine_id,station_type,machine_class,available_from,available_to,clean_threshold_load,clean_minutes,notes
+IMP_A1,implant,high_current,0,3600,310,46.5,strong for boron and phosphorus
+IMP_A2,implant,high_current,37.5,3600,325,49.0,shared engineering qualification
+IMP_B1,implant,medium_current,0,3570,285,44.5,arsenic preferred
+IMP_C1,implant,tilt_implant,94.5,3600,275,53.5,BF2 and trim implants
+IMP_D1,implant,sic_implant,155.2,3600,255,58.0,SiC and engineering lots
+FURN_1,furnace,rapid_thermal,0,3600,0,0,batch furnace
+FURN_2,furnace,rapid_thermal,0,3600,0,0,batch furnace
+FURN_3,furnace,spike_anneal,126.8,3600,0,0,"batch furnace, later shift release"
+FURN_4,furnace,sic_capable,210.4,3600,0,0,SiC-capable furnace
+MET_1,metrology,sheet_resistance,0,3600,0,0,metrology
+MET_2,metrology,cd_overlay,0,3600,0,0,metrology
+MET_3,metrology,shared_lab,178.6,3600,0,0,metrology
+MET_4,metrology,sic_metrology,250.3,3600,0,0,SiC metrology and backup lab

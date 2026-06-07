@@ -1,0 +1,33 @@
+{
+  "best_bound": 511086.7005597012,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 510832.030486329,
+    "profit": 510832.030486329,
+    "total_cost": 76198.37999999999
+  },
+  "generated_at": "2026-05-22T02:43:19.283169+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 510832.030486329,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/wastewater_sentinel_site_selection_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 511086.7005597012,
+    "evaluation_objective": 510832.030486329,
+    "expected_coverage_points": 443.5833163052336,
+    "mip_gap": 0.000498539751177472,
+    "objective": 510832.03048632905,
+    "robust_floor_points": 409.01922800000006,
+    "selected_sites": 34,
+    "solution": "reference_solutions/wastewater_sentinel_site_selection_reference_solution.csv",
+    "status": "gaplimit",
+    "total_weekly_samples": 46
+  },
+  "task_name": "wastewater_sentinel_site_selection",
+  "time_limit_seconds": 300.0
+}

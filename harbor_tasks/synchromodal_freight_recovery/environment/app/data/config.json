@@ -1,0 +1,13 @@
+{
+  "planning_days": 4,
+  "max_path_legs": 3,
+  "max_lateness_minutes": 720,
+  "min_nonroad_teu_share": 0.58,
+  "spot_surcharge_per_teu": 170.0,
+  "unreserved_lane_penalty_per_teu": 55.0,
+  "emission_cap_kg_per_scenario": 10400.0,
+  "emission_penalty_per_kg": 0.18,
+  "tail_risk_alpha": 0.72,
+  "tail_risk_weight": 0.38,
+  "default_time_limit_seconds": 300
+}

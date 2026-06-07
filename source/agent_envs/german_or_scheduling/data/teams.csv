@@ -1,0 +1,9 @@
+team_id,service_groups,team_name
+T_UPPER_A,upper_gi_hpb,Upper GI / HPB A
+T_UPPER_B,upper_gi_hpb,Upper GI / HPB B
+T_COLO_A,colorectal,Colorectal A
+T_COLO_B,colorectal,Colorectal B
+T_HERNIA_A,hernia_wall,Abdominal wall A
+T_HERNIA_B,hernia_wall,Abdominal wall B
+T_ENDO,diagnostic;proctology,Endoscopy and proctology
+T_MINOR,vascular_access;wound_skin;endocrine;general,Minor and endocrine

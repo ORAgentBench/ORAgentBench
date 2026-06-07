@@ -1,0 +1,16 @@
+day,storage_zone,max_units,max_supplier_deliveries,capacity_note
+MON,chilled,10,2,Limited cooler receiving labor
+MON,dry,5,1,Dry pantry can unload one truck
+MON,produce,6,2,Produce dock has two short slots
+TUE,chilled,9,2,Shared cooler dock
+TUE,dry,0,0,Dry pantry inventory count
+TUE,produce,6,2,Produce dock has two short slots
+WED,chilled,5,1,School outreach limits cooler unloading
+WED,dry,5,1,Dry pantry can unload one truck
+WED,produce,6,2,Produce dock has two short slots
+THU,chilled,10,3,Extra cooler staff for high-attendance dinner
+THU,dry,0,0,Dry pantry closed
+THU,produce,6,2,Produce dock has two short slots
+FRI,chilled,9,2,Pickup-night cooler receiving
+FRI,dry,5,1,Dry pantry can unload one truck
+FRI,produce,6,2,Produce dock has two short slots

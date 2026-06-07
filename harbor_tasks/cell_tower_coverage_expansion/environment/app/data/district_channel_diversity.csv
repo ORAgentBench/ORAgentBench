@@ -1,0 +1,8 @@
+district,min_active_channels,min_resilient_channels,critical_requires_alt_channel
+north_hills,1,1,0
+east_market,1,1,0
+civic_core,1,1,0
+south_industrial,1,1,0
+west_residential,1,1,0
+harbor_edge,1,1,0
+university,1,1,0

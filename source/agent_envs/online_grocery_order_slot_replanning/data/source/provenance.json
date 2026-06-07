@@ -1,0 +1,32 @@
+{
+  "task": "online_grocery_order_slot_replanning",
+  "source_basis": [
+    {
+      "title": "Dynamic demand management and online tour planning for same-day delivery",
+      "authors": "Vienna Klein and Claudius Steinhardt",
+      "venue": "European Journal of Operational Research 307(2), 2023",
+      "doi": "10.1016/j.ejor.2022.09.011",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377221722007238",
+      "retained_structure": "same-day delivery demand management, online tour-planning pressure, delivery-span capacity, dynamic customer arrivals"
+    },
+    {
+      "title": "Request acceptance in same-day delivery",
+      "authors": "Mathias A. Klapp, Alan L. Erera, Alejandro Toriello",
+      "venue": "Transportation Research Part E 143, 2020",
+      "doi": "10.1016/j.tre.2020.102083",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1366554520307341",
+      "retained_structure": "immediate request acceptance, dispatch waves, picking/packing before delivery, dynamic reoptimization"
+    },
+    {
+      "title": "Anticipative Dynamic Slotting for Attended Home Deliveries",
+      "authors": "Magdalena A.K. Lang, Catherine Cleophas, Jan Fabian Ehmke",
+      "venue": "SSRN working paper, revised 2020",
+      "doi": "10.2139/ssrn.3354537",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3354537",
+      "retained_structure": "delivery slot opportunity cost, attended home delivery, dynamic slotting with narrow delivery windows"
+    }
+  ],
+  "data_generation": "Synthetic medium-size city grocery instance with 72 orders revealed over three waves, three fulfillment centers, four two-hour delivery slots, four zones, non-round margins/capacities/travel times, and staged public order reveals.",
+  "snapshot_date": "2026-05-20",
+  "anonymization": "All customer/order identifiers and values are synthetic; no live or proprietary data is used."
+}

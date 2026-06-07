@@ -1,0 +1,5 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "integer_tolerance": 1e-05,
+  "warranty_risk_cost_scale": 35.0
+}

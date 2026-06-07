@@ -1,0 +1,5 @@
+product_id,min_distinct_plants,reason
+PLANE_STUNT,2,Mechanism product launch needs at least two qualified plants over the horizon for tooling resilience
+TRAIN_CARGO,2,Cargo train expansion pack needs a backup qualified plant for holiday surge risk
+PLANE_TRAINER,2,Starter set launch needs two qualified plants for tooling resilience
+BOAT_PATROL,2,Harbor patrol launch needs backup plant capacity

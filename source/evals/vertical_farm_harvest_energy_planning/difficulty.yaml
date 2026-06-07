@@ -1,0 +1,12 @@
+task: vertical_farm_harvest_energy_planning
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 1
+  data_scale: 1
+  problem_understanding: 1
+  total: 5
+  level: L2
+  band: easy
+rationale: "Continuous vertical-farm harvest LP with 72 crop lots, 306 lot-day options, maturity windows, crop-day service floors, and coupled daily LED energy, labor, cooler, and room harvest limits."

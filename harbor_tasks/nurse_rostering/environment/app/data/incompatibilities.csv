@@ -1,0 +1,4 @@
+rule_id,nurse_id_a,nurse_id_b,scope,shift_id,hard,penalty,rule_note
+INC_HARD_SHIFT_01,Nurse_3,Nurse_4,same_shift,,1,0,Nurse_3 and Nurse_4 should not work the same detailed shift on the same day because the pair is treated as operationally incompatible.
+INC_SOFT_DAY_01,Nurse_7,Nurse_13,same_day,,0,18,Avoid assigning Nurse_7 and Nurse_13 on the same day unless staffing pressure makes it worthwhile.
+INC_SOFT_LATE_01,Nurse_5,Nurse_8,same_shift,Shift_13,0,12,Avoid pairing Nurse_5 and Nurse_8 on detailed late shift Shift_13 unless needed.

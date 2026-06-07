@@ -1,0 +1,28 @@
+{
+  "best_bound": 472158.6247600005,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 472158.62476,
+    "total_cost": 472158.62476
+  },
+  "generated_at": "2026-05-19T05:00:36.764470+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 472158.62476,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/platelet_inventory_rotation_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 472158.6247600005,
+    "evaluation_objective": 472158.62476,
+    "mip_gap": 0.0,
+    "objective": 472158.6247600005,
+    "solution": "reference_solutions/platelet_inventory_rotation_reference_solution.csv",
+    "status": "optimal"
+  },
+  "task_name": "platelet_inventory_rotation",
+  "time_limit_seconds": 300.0
+}

@@ -1,0 +1,9 @@
+month,period_index,quarter,season_label
+2026-01,1,Q1,post_holiday_reset
+2026-02,2,Q1,spring_catalog_build
+2026-03,3,Q1,spring_catalog_build
+2026-04,4,Q2,summer_promo_build
+2026-05,5,Q2,summer_promo_build
+2026-06,6,Q2,summer_launch
+2026-07,7,Q3,back_to_school_build
+2026-08,8,Q3,back_to_school

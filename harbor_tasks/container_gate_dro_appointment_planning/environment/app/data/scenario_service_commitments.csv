@@ -1,0 +1,7 @@
+scenario_id,class_id,by_slot_id,min_served_trucks
+SC_RAIL_CUTOFF,export_laden_20,S08,34
+SC_RAIL_CUTOFF,export_laden_40,S08,30
+SC_REEFER_WAVE,reefer_export,S07,20
+SC_HAZMAT_HOLD,hazmat_import,S06,22
+SC_CUSTOMS_BACKLOG,customs_exam_import,S09,8
+SC_STACK_IMBALANCE,oog_export,S06,12

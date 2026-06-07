@@ -1,0 +1,5 @@
+link_id_a,link_id_b,min_rank_separation,reason
+L01,L17,2,North hub and hospital protection recovery cannot be tested in adjacent outage windows
+L05,L14,2,CloudDC and water-plant bundle share rollback engineers and must be separated
+L07,L16,2,Airport route and north-pop stadium branch share emergency field crew
+L03,L11,2,Hospital east and south university protection paths need separated restoration drills

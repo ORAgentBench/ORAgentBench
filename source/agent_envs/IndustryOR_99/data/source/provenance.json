@@ -1,0 +1,9 @@
+{
+  "source_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 99,
+  "seed_difficulty": "Hard",
+  "seed_core": "Choose an integer number of spares for each component type. Each chosen spare level maps to a component reliability, the serial system reliability is the product of component reliabilities, and budget and weight limits constrain the plan.",
+  "expanded_task": "Industrial control unit reliability planning with seven component classes, reliability lookup tables, cost/weight/power/area budgets, supplier concentration limits, critical-component reliability floors, qualification surcharges for high redundancy, interface balance rules, and environmental mission-profile derating.",
+  "scale_choice": "Expanded from 3 component types to 7 component classes and five possible spare levels per class. The hard variant stays moderate in size but adds min-max mission-profile reliability, so agents must reason about both nominal serial reliability and derated reliability under multiple operating profiles.",
+  "public_data_policy": "The Harbor task exports public engineering tables only; this provenance file remains in the source layer and is excluded from Harbor packages."
+}

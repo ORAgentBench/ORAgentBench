@@ -1,0 +1,4 @@
+month,product_id,conflict_product_id,max_simultaneous_setups,conflict_note
+2026-03,STERILE_III,LIGHT_IV,1,Sterile validation month cannot share polymer cleaning train with light product
+2026-04,CORE_I,LIGHT_IV,1,A1 maintenance month allows only one core-family campaign
+2026-06,STERILE_III,PREMIUM_V,1,Quarter-end clean-pack line validation conflict

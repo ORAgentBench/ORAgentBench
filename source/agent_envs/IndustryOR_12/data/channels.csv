@@ -1,0 +1,5 @@
+channel_id,channel_name,priority_rank,business_note
+C_RETAIL,retail distributor cartons,1,price-sensitive regional distributors
+C_FOOD_SERVICE,food-service contract customers,2,restaurants and commissary buyers
+C_MEDICAL,medical and lab packaging,3,strict exact-size labeling requirements
+C_INDUSTRIAL,industrial bulk accounts,4,bulk logistics customers accepting some oversizing

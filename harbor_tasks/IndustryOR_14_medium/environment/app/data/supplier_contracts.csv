@@ -1,0 +1,7 @@
+supplier_id,min_weekly_order_units_if_used,max_weekly_order_units,max_delivery_days,contract_note
+NORTHSIDE_MEATS,3,18,4,Consolidate animal-protein deliveries
+HARBOR_SEAFOOD,1,4,2,Seafood is tightly scheduled
+RIVER_BEAN,3,12,4,Plant-protein anchor supplier
+DRY_GOODS_CO,3,14,4,Dry goods can be consolidated
+GREEN_VALLEY,10,30,5,Produce supplier for vegetables
+URBAN_FUNGI,1,5,3,Specialty mushroom supplier

@@ -1,0 +1,19 @@
+duration_hours,stage,stage_order,phase_hours,move_share,reefer_multiplier,crane_interference_factor,note
+4,discharge,1,1,0.38,0.50,0.85,import discharge surge
+4,reefer_and_restow,2,1,0.17,1.35,0.70,reefer plugs and hatch restow
+4,export_load,3,2,0.45,1.00,0.95,export loading
+5,discharge,1,2,0.40,0.55,0.85,import discharge surge
+5,reefer_and_restow,2,1,0.15,1.35,0.70,reefer plugs and hatch restow
+5,export_load,3,2,0.45,1.00,0.95,export loading
+6,discharge,1,2,0.40,0.55,0.85,import discharge surge
+6,reefer_and_restow,2,1,0.15,1.35,0.70,reefer plugs and hatch restow
+6,export_load,3,3,0.45,1.00,0.95,export loading
+7,discharge,1,3,0.42,0.60,0.85,import discharge surge
+7,reefer_and_restow,2,1,0.13,1.35,0.70,reefer plugs and hatch restow
+7,export_load,3,3,0.45,1.00,0.95,export loading
+8,discharge,1,3,0.42,0.60,0.85,import discharge surge
+8,reefer_and_restow,2,2,0.13,1.35,0.70,reefer plugs and hatch restow
+8,export_load,3,3,0.45,1.00,0.95,export loading
+9,discharge,1,4,0.42,0.60,0.85,import discharge surge
+9,reefer_and_restow,2,2,0.13,1.35,0.70,reefer plugs and hatch restow
+9,export_load,3,3,0.45,1.00,0.95,export loading

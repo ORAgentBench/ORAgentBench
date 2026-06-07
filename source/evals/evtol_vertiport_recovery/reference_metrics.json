@@ -1,0 +1,29 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "profit": -4664.178186956522
+  },
+  "generated_at": "2026-05-16T22:06:56.538443+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": -4664.178186956522,
+  "reference_objective_source": "profit",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/evtol_vertiport_recovery_reference_solution.csv",
+  "solver_summary": {
+    "accepted_passengers": 27.0,
+    "accepted_requests": 13,
+    "best_bound": null,
+    "expected_profit": 1761.4457260869563,
+    "method": "robust greedy insertion with scenario rollback and charging repair",
+    "profit": -4664.178186956522,
+    "status": "heuristic_feasible",
+    "tail_risk": 1985.4130434782608
+  },
+  "task_name": "evtol_vertiport_recovery",
+  "time_limit_seconds": 300.0
+}

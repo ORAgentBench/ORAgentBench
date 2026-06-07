@@ -1,0 +1,33 @@
+{
+  "task": "clinical_trial_site_portfolio_selection",
+  "snapshot_date": "2026-05-22",
+  "source_papers": [
+    {
+      "title": "Clinical site selection problems with probabilistic constraints",
+      "year": "2024",
+      "venue": "European Journal of Operational Research",
+      "doi": "10.1016/j.ejor.2024.03.013",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377221724001863",
+      "retained_structure": "clinical trial site selection under uncertain enrollment and operational cost",
+      "adaptation": "changed probabilistic target-enrollment model into scenario-based cohort coverage with activation-tier knapsack, country caps, and equity rules"
+    },
+    {
+      "title": "FRAMM: Fair ranking with missing modalities for clinical trial site selection",
+      "year": "2024",
+      "venue": "Patterns",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666389924000436",
+      "retained_structure": "diversity-aware clinical trial site selection motivation",
+      "adaptation": "represented fairness as cohort equity coverage and minimum diverse-site rules rather than a ranking model"
+    },
+    {
+      "title": "Portfolio Approach to Optimize Site Selection",
+      "year": "2019",
+      "publisher": "Applied Clinical Trials",
+      "url": "https://www.appliedclinicaltrialsonline.com/view/portfolio-approach-optimize-site-selection",
+      "retained_structure": "portfolio selection with budget, site capacity, enrollment and business rules",
+      "adaptation": "used as business-process motivation while freezing a synthetic scenario MIP instance"
+    }
+  ],
+  "data_generation": "Generated with seed 20260525: 340 candidate sites, 4 activation tiers, 140 trial cohorts, 28 enrollment scenarios, sparse site-cohort rows, country/region rules and site conflicts.",
+  "anti_memorization_changes": "The final benchmark is a scenario-based site-tier portfolio selection and cohort-covering problem; it changes the source clinical-site papers into a distinct robust knapsack/covering instance with equity, activation and monitoring rules."
+}

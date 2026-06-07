@@ -1,0 +1,9 @@
+scenario_id,probability,label
+S1,0.20,base_cloud_mix
+S2,0.13,evening_peak_heat
+S3,0.12,low_solar_high_load
+S4,0.10,wind_drop_grid_derate
+S5,0.12,midday_export_blocked
+S6,0.11,storm_island_evening
+S7,0.11,storm_island_morning
+S8,0.11,compound_low_renewable

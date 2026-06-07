@@ -1,0 +1,11 @@
+{
+  "delay_cost_per_priority_minute": 1.0,
+  "cancellation_cost_per_passenger": 9.0,
+  "short_turn_cost_per_passenger": 3.5,
+  "missed_connection_cost_per_passenger": 4.0,
+  "rolling_stock_swap_cost": 18.0,
+  "crew_swap_cost": 12.0,
+  "default_min_dwell_minutes": 2.0,
+  "planning_horizon_minutes": 360.0,
+  "objective": "delay_plus_cancellation_shortturn_connection_and_swap_penalties"
+}

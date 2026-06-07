@@ -1,0 +1,9 @@
+bridge_project_id,side,eligible_project_ids,min_selected,reason
+PE_BR01,west,PN_N02;PE_01;PE_02,1,underpass west landing needs at least one protected approach or node treatment
+PE_BR01,east,PN_N22;PE_19;PE_22,1,underpass east landing needs at least one protected approach or node treatment
+PE_BR02,west,PN_N23;PE_22;PE_25,1,east rail underpass west landing needs a feeder into central-north
+PE_BR02,east,PN_N42;PE_24;PE_27,1,east rail underpass east landing needs a feeder into east gateway
+PE_BR03,west,PN_N22;PE_19;PE_22,1,midtown bridge west landing needs local feeder continuity
+PE_BR03,east,PN_N32;PE_20;PE_23,1,midtown bridge east landing needs local feeder continuity
+PE_BR04,west,PN_N21;PE_16;PE_19,1,south gateway bridge west landing needs protected central approach
+PE_BR04,east,PN_N41;PE_18;PE_21,1,south gateway bridge east landing needs protected east approach

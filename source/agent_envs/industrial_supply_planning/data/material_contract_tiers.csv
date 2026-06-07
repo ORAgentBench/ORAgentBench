@@ -1,0 +1,4 @@
+month,plant_id,material_id,min_low_carbon_tons,max_spot_tons,notes
+2026-03,P_RIVER,SLAG,0,999999,Low-carbon slag contract must be exercised before spot buys.
+2026-04,P_SOUTH,FLY_ASH,0,999999,Fly-ash supply uses a fixed utility offtake tier.
+2026-05,P_NORTH,LIMESTONE,0,999999,North quarry contract has take-or-pay tier.

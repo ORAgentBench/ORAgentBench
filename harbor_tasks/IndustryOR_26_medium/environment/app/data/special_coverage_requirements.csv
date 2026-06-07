@@ -1,0 +1,5 @@
+rule_id,applies_when,day,period_id,skill,required_staff,note
+COLD_DELIV_06,delivery_day,,P06_08,cold_chain,9,Certified receiving coverage for refrigerated delivery unloading
+COLD_DELIV_08,delivery_day,,P08_10,cold_chain,9,Certified receiving coverage while shelves are restocked
+COLD_FRI_08,specific_day,FRI,P08_10,cold_chain,1,Friday dairy delivery needs one extra certified receiver beyond the delivery-day rule
+COLD_SAT_PROMO,promo_day,SAT,P12_14,cold_chain,6,Weekend chilled-promo reset

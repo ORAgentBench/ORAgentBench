@@ -1,0 +1,69 @@
+{
+  "best_bound": 98842.5,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 98842.5,
+    "score": 98842.5
+  },
+  "generated_at": "2026-05-25T02:36:49.102254+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 98842.5,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/offshore_wind_maintenance_reference_solution.csv",
+  "solver_summary": {
+    "assigned_tasks": 19,
+    "best_bound": 98842.5,
+    "evaluation": {
+      "assigned_task_count": 19,
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective": 98842.5,
+      "objective_terms": {
+        "deferral_penalty": 2500.0,
+        "downtime_cost": 21060.0,
+        "late_penalty": 7000.0,
+        "opportunity_credit": 6050.0,
+        "overtime_cost": 1232.5,
+        "route_cost": 73100.0,
+        "same_turbine_opportunity_credit": 5400.0,
+        "string_opportunity_credit": 650.0
+      },
+      "overtime_by_day_skill": {
+        "1:blade": 0.0,
+        "1:cable": 0.0,
+        "1:electrical": 0.0,
+        "1:mechanical": 0.0,
+        "2:blade": 0.0,
+        "2:cable": 2.0,
+        "2:electrical": 0.0,
+        "2:mechanical": 0.0,
+        "3:blade": 3.5,
+        "3:cable": 2.0,
+        "3:electrical": 0.0,
+        "3:mechanical": 0.0,
+        "4:blade": 0.0,
+        "4:cable": 3.5,
+        "4:electrical": 0.0,
+        "4:mechanical": 0.0,
+        "5:blade": 0.0,
+        "5:cable": 0.0,
+        "5:electrical": 0.0,
+        "5:mechanical": 0.0
+      },
+      "score": 98842.5,
+      "selected_route_count": 9
+    },
+    "gap": 0.0,
+    "objective": 98842.5,
+    "selected_routes": 9,
+    "status": "optimal"
+  },
+  "task_name": "offshore_wind_maintenance",
+  "time_limit_seconds": 300.0
+}

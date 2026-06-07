@@ -1,0 +1,10 @@
+size_id,description,length_mm,demand_units,max_surplus_units,surplus_penalty,min_grade_score,requires_galvanized,requires_precision,cut_minutes_per_piece
+S287,short sleeve spacer,287,64,4,7.40,1,0,0,0.72
+S314,pump guard tube,314,91,6,7.85,1,0,0,0.77
+S349,frame cross tube,349,68,4,8.35,1,0,1,0.83
+S456,galvanized rail post,456,84,4,9.20,2,1,0,0.96
+S522,precision riser,522,42,3,10.10,2,0,1,1.05
+S608,galvanized manifold,608,38,3,11.35,2,1,1,1.16
+S667,flanged support tube,667,31,3,12.40,2,0,1,1.27
+S731,heavy brace tube,731,28,2,13.20,2,0,1,1.34
+S842,certified mast section,842,22,2,15.75,3,0,1,1.51

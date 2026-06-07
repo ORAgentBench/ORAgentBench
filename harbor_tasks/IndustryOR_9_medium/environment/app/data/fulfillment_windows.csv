@@ -1,0 +1,2 @@
+month,channel_id,product_id,min_sales_fraction_of_current_demand,rule_note
+2026-08,C_BIGBOX,TRAIN_CLASSIC,0.88,holiday shelf-set preview allocation

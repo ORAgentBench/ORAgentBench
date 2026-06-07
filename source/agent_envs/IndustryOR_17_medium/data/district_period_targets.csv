@@ -1,0 +1,13 @@
+period_id,district_id,min_cumulative_drops,min_cumulative_active_relays,target_note
+P1,D_NORTH,1,1,Early mountain corridor coverage
+P1,D_COAST,1,1,Early coastal command support
+P1,D_URBAN,1,1,Urban dispatch immediate attention
+P2,D_NORTH,3,2,Main-window mountain buildout
+P2,D_COAST,2,1,Coastal midday buildout
+P2,D_URBAN,2,1,Urban midday buildout
+P3,D_NORTH,4,3,North pre-night target
+P3,D_COAST,4,2,Coast pre-night target
+P3,D_URBAN,3,2,Urban pre-night target
+P4,D_NORTH,5,3,Northern final target
+P4,D_COAST,5,3,Coastal final target
+P4,D_URBAN,3,2,Urban final target

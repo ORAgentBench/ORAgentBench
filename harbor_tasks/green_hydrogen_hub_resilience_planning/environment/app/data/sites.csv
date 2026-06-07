@@ -1,0 +1,5 @@
+site_id,region,max_modules,module_capacity_kgph,min_load_fraction,module_daily_cost,variable_cost_per_kg,tank_base_kg,tank_module_capacity_kg,max_tank_modules,tank_daily_cost,initial_inventory_kg,final_min_inventory_kg,water_limit_m3_per_day,startup_limit,polishing_cost_per_kg,polishing_daily_cost
+PORT_SOLAR,coastal,5,430,0.22,1450,0.72,1200,1800,4,360,2600,2100,245,14,0.18,520
+WIND_RIDGE,upland,5,410,0.2,1320,0.68,1000,2000,4,340,2200,1800,220,13,0.16,480
+INLAND_PV,inland,4,390,0.25,1180,0.74,900,1700,3,300,1600,1400,165,10,0.2,450
+RETROFIT_BACKUP,industrial,3,500,0.3,1600,0.92,1500,2200,3,420,2400,1900,190,8,0.23,610

@@ -1,0 +1,4 @@
+component_id,min_spare_level,bundle_id,additional_cost,additional_weight_kg,notes
+C04,3,RF_FIELD_TUNE,42,0.18,Radio level 3 or higher needs field tuning qualification.
+C05,3,FLASH_ENDURANCE,36,0.12,Memory level 3 or higher needs endurance-screened parts.
+C02,3,CPU_THERMAL_SCREEN,48,0.16,Processor level 3 or higher requires thermal screening.

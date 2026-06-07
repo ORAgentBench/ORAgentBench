@@ -1,0 +1,13 @@
+month,mode_id,max_tons,min_tons_if_used,notes
+2026-01,RAIL,999999,0,Railcar allocations under winter contract.
+2026-02,RAIL,999999,0,Railcar allocations under winter contract.
+2026-03,RAIL,999999,0,Railcar allocations before spring work zone.
+2026-04,RAIL,999999,0,Bridge maintenance reduces rail allotment.
+2026-05,RAIL,999999,0,Normal rail allotment.
+2026-06,RAIL,999999,0,Terminal crew vacation cap.
+2026-01,TRUCK,999999,0,Regional carrier contract floor.
+2026-02,TRUCK,999999,0,Regional carrier contract floor.
+2026-03,TRUCK,999999,0,Regional carrier contract floor.
+2026-04,TRUCK,999999,0,Regional carrier contract floor.
+2026-05,TRUCK,999999,0,Regional carrier contract floor.
+2026-06,TRUCK,999999,0,Regional carrier contract floor.

@@ -1,0 +1,7 @@
+station_id,skill_group,open_min,close_min,parallel_techs,robot_cell,heavy_tray_daily_limit
+A1,general,0,720,2,0,7
+A2,bone,20,735,2,0,16
+A3,robot,35,710,1,1,4
+A4,cardiac,40,720,1,0,4
+A5,neuro,45,725,1,0,4
+A6,general,120,650,1,0,5

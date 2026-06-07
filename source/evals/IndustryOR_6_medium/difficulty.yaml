@@ -1,0 +1,12 @@
+task: IndustryOR_6_medium
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 10
+  level: L3
+  band: medium
+rationale: "Reduced quarterly assembly planning MIP keeps setup, subcontracting, materials, inventory, backlog, service, and long-table output structure while lowering scale and solver pressure."

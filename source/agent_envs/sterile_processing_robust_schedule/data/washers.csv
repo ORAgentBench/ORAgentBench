@@ -1,0 +1,5 @@
+washer_id,open_min,close_min,capacity_kg,cycle_minutes,supports_heavy
+W1,0,765,58.4,39,1
+W2,15,735,47.6,36,1
+W3,55,705,36.8,34,0
+W4,110,690,41.7,37,1

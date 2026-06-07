@@ -1,0 +1,13 @@
+grade_id,source_id,reason
+TISSUE_BASE,LABEL_STOCK,food-contact/adhesive cleanliness rule
+TISSUE_BASE,WET_STRENGTH_SCRAP,food-contact/adhesive cleanliness rule
+TISSUE_BASE,POLYCOATED_CUPSTOCK,food-contact/adhesive cleanliness rule
+COPY_PAPER,LABEL_STOCK,food-contact/adhesive cleanliness rule
+COPY_PAPER,WET_STRENGTH_SCRAP,food-contact/adhesive cleanliness rule
+COPY_PAPER,POLYCOATED_CUPSTOCK,food-contact/adhesive cleanliness rule
+TOWEL_STOCK,LABEL_STOCK,food-contact/adhesive cleanliness rule
+TOWEL_STOCK,WET_STRENGTH_SCRAP,food-contact/adhesive cleanliness rule
+TOWEL_STOCK,POLYCOATED_CUPSTOCK,food-contact/adhesive cleanliness rule
+COPY_PAPER,MIXED_PAPER,optical cleanliness
+COPY_PAPER,OCC_IMPORT,optical cleanliness
+COPY_PAPER,OCC_DOMESTIC,optical cleanliness

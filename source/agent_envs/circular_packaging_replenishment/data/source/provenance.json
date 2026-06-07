@@ -1,0 +1,20 @@
+{
+  "data_policy": "Synthetic city-store and wash-hub data fixed as of 2026-05-18.",
+  "realism_adjustment": "Rounded synthetic operating figures were replaced with deterministic small perturbations that preserve feasibility while making demand, capacity, inventory, distance, and cost values look like forecast and ledger data.",
+  "scale_reduction": "Eighteen stores, four wash hubs, twelve days, and feasible store-hub lanes.",
+  "scenario": "Reusable food-delivery packaging replenishment and return balancing.",
+  "sources": [
+    {
+      "retained_structure": "Used only for business-scale capacity, demand, and inventory-balance realism; no source instance is copied.",
+      "title": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    },
+    {
+      "retained_structure": "Used only for clean tabular optimization scale cues.",
+      "title": "ORAgentBench/source/datasets/OptMATH_Bench_166.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    }
+  ]
+}

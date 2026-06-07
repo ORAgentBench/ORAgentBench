@@ -1,0 +1,4 @@
+district_id,min_total_drops,min_active_relays,coverage_note
+D_NORTH,5,3,Northern evacuation corridor needs both relays attempted
+D_COAST,5,3,Coastal district needs at least one active relay
+D_URBAN,3,2,Urban dispatch core needs direct attention

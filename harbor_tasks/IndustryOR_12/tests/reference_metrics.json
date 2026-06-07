@@ -1,0 +1,51 @@
+{
+  "best_bound": 696000.6113584484,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 696208.9742497895
+  },
+  "generated_at": "2026-05-24T05:47:48.083868+00:00",
+  "mip_gap": 0.001,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 696208.9742497895,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/IndustryOR_12_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 696000.6113584484,
+    "diagnostics": {
+      "ending_inventory_units": {
+        "CTR_12000_DRUM": 75.0,
+        "CTR_1500_ROUND": 180.0,
+        "CTR_18000_JUMBO": 55.0,
+        "CTR_24000_STACK": 40.0,
+        "CTR_2500_RECT": 170.0,
+        "CTR_32000_TOTE": 30.0,
+        "CTR_4000_DEEP": 150.0,
+        "CTR_6000_SQUARE": 130.0,
+        "CTR_9000_BULK": 95.0
+      },
+      "total_demand_units": 44575.0,
+      "total_production_units": 44425.000000000095,
+      "total_substitution_units": 173.78501317239997
+    },
+    "evaluation_objective": 696208.9742497895,
+    "mip_gap": 0.0002993717073810764,
+    "objective": 696208.974249809,
+    "objective_components": {
+      "inventory_holding_cost": 6318.4886990582745,
+      "overtime_premium": 0.0,
+      "production_cost": 578214.9848369091,
+      "setup_cost": 111120.001150578,
+      "substitution_cost": 555.4995632440521,
+      "total_cost": 696208.9742497895
+    },
+    "solution": "reference_solutions/IndustryOR_12_reference_solution.csv",
+    "status": 2
+  },
+  "task_name": "IndustryOR_12",
+  "time_limit_seconds": 600.0
+}

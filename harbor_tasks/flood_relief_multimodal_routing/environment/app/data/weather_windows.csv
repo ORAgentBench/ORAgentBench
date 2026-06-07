@@ -1,0 +1,4 @@
+period_id,start_minute,end_minute,drone_multiplier,boat_multiplier,notes
+P1,0,90,1.00,1.00,stable early response window
+P2,90,180,1.10,1.05,crosswind and stronger current
+P3,180,360,1.22,1.12,late afternoon storm cells expected

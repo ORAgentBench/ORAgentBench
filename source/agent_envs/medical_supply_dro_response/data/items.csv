@@ -1,0 +1,5 @@
+item_id,unit_volume,load_factor,preposition_cost,production_cost,capacity_reserve_cost,expedite_cost,shortage_penalty,holding_cost,cold_chain_required,returnable_container,quality_release_lag_periods,max_stock_per_warehouse
+oxygen,1.2,1.0,42,36,19,145,920,0.75,0,1,0,2500
+antiviral,0.24,0.12,18,14,8,98,620,0.16,1,0,1,5600
+ppe,0.08,0.05,4.8,3.9,1.9,22,160,0.04,0,0,0,16000
+dialysis,1.45,1.18,34,29,15,118,780,0.62,0,0,0,1900

@@ -1,0 +1,23 @@
+{
+  "data_policy": "Synthetic but realistic regional capacity, carbon, price, latency, and workload rows fixed as of 2026-05-18.",
+  "scale_reduction": "Seven regions, twenty-four hourly slots, and fifty-six workloads; no live grid or cloud API data is required.",
+  "scenario": "Carbon-aware flexible compute scheduling for AI and analytics workloads.",
+  "sources": [
+    {
+      "title": "2025 INFORMS Analytics+ Conference tracks, Google carbon-aware compute finalist description",
+      "url": "https://meetings.informs.org/wordpress/analytics2025/tracks/",
+      "year": 2025
+    },
+    {
+      "title": "Google data centers now work harder when the sun shines and wind blows",
+      "url": "https://blog.google/inside-google/infrastructure/data-centers-work-harder-sun-shines-wind-blows/",
+      "year": 2020
+    },
+    {
+      "retained_structure": "Used only for scale and numeric realism cues such as assignment/scheduling windows, penalties, and business-scale capacities; no source instance is copied.",
+      "title": "ORAgentBench/source/datasets/OptMATH_Bench_166.jsonl and IndustryOR_fixedV2.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    }
+  ]
+}

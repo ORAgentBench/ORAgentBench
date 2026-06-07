@@ -1,0 +1,6 @@
+variable,month,plant,product,channel,demand_product,supply_product,quantity
+regular_production,2026-01,P_REDSTAR_MAIN,CTR_1500_ROUND,,,,0
+overtime_production,2026-01,P_REDSTAR_MAIN,CTR_1500_ROUND,,,,0
+setup,2026-01,,CTR_1500_ROUND,,,,0
+fulfillment,2026-01,,,C_RETAIL,CTR_1500_ROUND,CTR_1500_ROUND,0
+inventory,2026-01,,CTR_1500_ROUND,,,,0

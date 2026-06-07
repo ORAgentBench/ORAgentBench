@@ -1,0 +1,5 @@
+plant_id,city,regular_capacity_tons,overtime_capacity_tons,min_run_tons,fixed_operating_cost,startup_cost,initial_open,min_uptime_months
+P_NORTH,Gary IN,17000,2200,5000,85000,120000,1,2
+P_RIVER,St Louis MO,16000,2500,4500,80000,110000,1,2
+P_LAKE,Detroit MI,13000,1800,4000,65000,95000,1,2
+P_SOUTH,Louisville KY,14000,2200,4500,70000,130000,0,2

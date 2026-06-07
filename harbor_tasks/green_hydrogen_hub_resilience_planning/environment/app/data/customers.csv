@@ -1,0 +1,7 @@
+customer_id,segment,region,purity_required_pct,service_floor_fraction,max_hourly_shortfall_fraction,shortfall_cost_per_kg,priority_weight
+BUS_DEPOT,mobility,metro,99.9,0.92,0.22,24,1.1
+HOSPITAL_BACKUP,critical,metro,99.99,0.985,0.05,95,3.2
+PORT_DRAYAGE,freight,port,99.9,0.9,0.28,22,1.0
+STEEL_PILOT,industrial,industrial,99.7,0.86,0.35,18,0.9
+DATA_CENTER_FC,critical,metro,99.99,0.975,0.06,88,2.8
+AIRPORT_GSE,mobility,airport,99.9,0.9,0.25,26,1.2

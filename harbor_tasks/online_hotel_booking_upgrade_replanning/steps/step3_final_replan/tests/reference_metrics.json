@@ -1,0 +1,13 @@
+{
+  "accepted_count": 38,
+  "best_bound": 15024.369999999999,
+  "bound_sense": "upper",
+  "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+  "mip_gap": 0.001,
+  "objective_sense": "maximize",
+  "poor_objective": 11268.2775,
+  "reference_objective": 15024.37,
+  "stage": "wave3",
+  "time_limit_seconds": 300,
+  "visible_request_count": 65
+}

@@ -1,0 +1,2 @@
+bus_id,start_min,end_min,max_charge_kw,energy_multiplier,reason
+NONE,0,0,999,1.000,no active bus derating in the initial packet

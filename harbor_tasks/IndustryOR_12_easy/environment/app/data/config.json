@@ -1,0 +1,14 @@
+{
+  "environment_name": "IndustryOR_12_easy",
+  "production_capacity_units": 4000,
+  "feasibility_tolerance": 1e-05,
+  "solver_mip_gap": 0.0005,
+  "objective_sense": "minimize_total_cost",
+  "solution_columns": [
+    "variable",
+    "channel",
+    "demand_product",
+    "supply_product",
+    "quantity"
+  ]
+}

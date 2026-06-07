@@ -1,0 +1,4 @@
+tower_type,min_active,max_active,note
+macro,2,10,macro anchors provide control-plane stability
+rooftop,4,16,rooftop leases are preferred for district infill
+small_cell,2,13,street-level cells handle dense blocks but are capped by maintenance capacity

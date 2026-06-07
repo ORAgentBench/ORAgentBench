@@ -1,0 +1,42 @@
+{
+  "best_bound": 37655758.77412443,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "profit": 37636941.40252155
+  },
+  "generated_at": "2026-05-24T05:46:50.639835+00:00",
+  "mip_gap": 0.001,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 37636941.40252155,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/IndustryOR_3_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 37655758.77412443,
+    "evaluation_profit": 37636941.40252155,
+    "mip_gap": 0.000499970797183217,
+    "objective": 37636941.40252787,
+    "objective_components": {
+      "backorder": 0.0,
+      "firing": 2040000.0,
+      "hiring": 0.0,
+      "holding": 1302837.574347566,
+      "outsourcing": 42684115.53172867,
+      "overtime_wages": 0.0,
+      "plant_overhead": 13800000.0,
+      "raw_material": 41178377.49140224,
+      "regular_wages": 61281600.0,
+      "revenue": 202517872.0,
+      "setup": 1847000.0,
+      "supplier_fixed": 747000.0,
+      "total_cost": 164880930.59747845
+    },
+    "solution": "reference_solutions/IndustryOR_3_reference_solution.csv",
+    "status": 2
+  },
+  "task_name": "IndustryOR_3",
+  "time_limit_seconds": 600.0
+}

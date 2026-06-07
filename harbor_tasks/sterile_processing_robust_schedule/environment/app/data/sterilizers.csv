@@ -1,0 +1,5 @@
+sterilizer_id,cycle_type,open_min,close_min,capacity_kg,cycle_minutes,implant_quarantine_min,wet_pack_sensitive
+S1,steam,5,760,61.5,47,34,1
+S2,steam,30,720,50.2,44,31,1
+S3,low_temp,40,735,31.4,58,22,0
+S4,low_temp,95,700,28.7,61,20,0

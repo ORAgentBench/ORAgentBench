@@ -1,0 +1,7 @@
+autoclave_id,side,max_vacuum_ports
+AC1,left,5
+AC1,right,5
+AC2,left,5
+AC2,right,6
+AC3,left,4
+AC3,right,4

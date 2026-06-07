@@ -1,0 +1,13 @@
+station_id,product_a,product_b,rule
+S01,G87,DSL,same_trip_required
+S03,G91,G87,same_trip_required
+S05,G87,KRO,same_trip_required
+S06,G91,DSL,same_trip_required
+S09,G87,DSL,same_trip_required
+S14,G87,G91,same_trip_required
+S18,G87,G91,same_trip_required
+S21,DSL,BIO,same_trip_required
+S24,G87,DSL,same_trip_required
+S28,G87,BIO,same_trip_required
+S29,DSL,BIO,same_trip_required
+S31,DSL,G91,same_trip_required

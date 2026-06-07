@@ -1,0 +1,4 @@
+action,fixed_cost_multiplier,maintenance_multiplier,staff_multiplier,habitat_multiplier,upland_multiplier,nursery_units,public_access_required
+protect,1.00,1.00,1.00,1.00,0.82,0,0
+restore,0.46,1.42,1.65,1.37,0.70,2,0
+migration_easement,0.58,0.76,0.82,0.74,1.46,0,0

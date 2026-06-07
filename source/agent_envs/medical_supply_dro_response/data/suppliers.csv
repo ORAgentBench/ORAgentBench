@@ -1,0 +1,5 @@
+supplier_id,region,activation_cost,base_period_capacity,line_hours,cold_chain_certified,max_daily_item_setups
+S_OXYGEN,north,26000,1900,2350,0,2
+S_PHARMA,east,31000,6100,2100,1,2
+S_TEXTILE,south,21000,16500,2500,0,1
+S_FLUIDS,central,28000,1700,1900,0,2

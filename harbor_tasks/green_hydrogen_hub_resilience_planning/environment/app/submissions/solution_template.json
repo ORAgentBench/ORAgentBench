@@ -1,0 +1,44 @@
+{
+  "infrastructure": [
+    {
+      "site_id": "PORT_SOLAR",
+      "active": true,
+      "electrolyzer_modules": 0,
+      "tank_modules": 0,
+      "polishing_active": false
+    }
+  ],
+  "operations": [
+    {
+      "scenario_id": "BASE",
+      "hour": 0,
+      "site_id": "PORT_SOLAR",
+      "online_modules": 0,
+      "startup_modules": 0,
+      "production_kg": 0.0,
+      "renewable_mwh": 0.0,
+      "grid_mwh": 0.0,
+      "storage_end_kg": 0.0,
+      "vent_kg": 0.0,
+      "water_m3": 0.0,
+      "polishing_kg": 0.0
+    }
+  ],
+  "deliveries": [
+    {
+      "scenario_id": "BASE",
+      "hour": 0,
+      "lane_id": "PORT_SOLAR__PORT_DRAYAGE",
+      "kg": 0.0,
+      "trips": 0
+    }
+  ],
+  "shortfalls": [
+    {
+      "scenario_id": "BASE",
+      "hour": 0,
+      "customer_id": "BUS_DEPOT",
+      "kg": 0.0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+kit_id,trigger_infection_status,restock_location,restock_minutes,policy_note
+lift_assist,contact_precaution,d0,10,Lift-assist device must be wiped and checked at the depot after contact-precaution use.
+wound_kit,contact_precaution,d0,15,Wound kit must be restocked at the depot after contact-precaution use.

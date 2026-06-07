@@ -1,0 +1,8 @@
+{
+  "task": "carbon_removal_credit_portfolio",
+  "source_type": "synthetic benchmark from realistic operational planning practice",
+  "inspiration": "Carbon-removal procurement portfolio design with durable CDR, local-region floors, supplier capacities, and contract activation.",
+  "snapshot_date": "2026-05-19",
+  "public_raw_data_in_harbor": false,
+  "scale": "6 buyers, 12 projects, 63 eligible allocation arcs"
+}

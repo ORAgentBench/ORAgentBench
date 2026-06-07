@@ -1,0 +1,26 @@
+{
+  "source_title": "Matheuristic for synchronized vehicle routing problem with multiple constraints and variable service time: Managing a fleet of sprayers and a tender tanker",
+  "source_year": 2024,
+  "venue": "Computers & Operations Research, Volume 162, Article 106454",
+  "doi": "10.1016/j.cor.2023.106454",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0305054823003180",
+  "retained_structure": [
+    "synchronized sprayer and tender-tanker routing",
+    "variable service time driven by application quantity and field characteristics",
+    "refill meetings whose locations are decision-dependent in the real problem",
+    "matheuristic/heuristic motivation for practical-size instances"
+  ],
+  "benchmark_adaptation": [
+    "fixed refill pads are provided so the solution is deterministically auditable",
+    "field, fleet, time-window, and coordinate values are synthesized from a Willamette Valley-style precision agriculture service day",
+    "crop mix, rinse, access, sensitive-spacing, cluster completion, weather-window, and pad-congestion rules are added as realistic business constraints"
+  ],
+  "data_snapshot": "Synthetic fixed instance generated for ORAgentBench on 2026-05-19; no proprietary or live operational data is included.",
+  "scale": {
+    "fields": 36,
+    "sprayers": 4,
+    "tenders": 3,
+    "refill_pads": 10,
+    "mixes": 3
+  }
+}

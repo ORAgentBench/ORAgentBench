@@ -1,0 +1,4 @@
+plant_id,region,regular_hours,overtime_hours,overtime_premium_per_hour,weekly_setup_team_hours
+PL_EAST,east,214.5,42.0,58,34.0
+PL_CENTRAL,central,238.0,39.5,54,37.0
+PL_WEST,west,203.5,35.0,61,30.5

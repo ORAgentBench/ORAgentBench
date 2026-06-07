@@ -1,0 +1,14 @@
+sku_id,seed_label,sku_family,required_units,unit_weight_tons,pallet_positions,handling_cost_per_unit,temperature_class,hazmat,requires_liner,min_security_tier,business_note
+A_EXPORT_KIT,A,kit,100,0.50,0.25,2.10,AMBIENT,0,0,1,Flat-pack appliance kits from seed family A
+B_MOTOR_CORE,B,heavy_core,80,1.00,0.40,3.20,AMBIENT,0,0,1,Heavy motor cores from seed family B
+C_CUSHION_INSERT,C,cushion,160,0.40,0.30,1.35,AMBIENT,0,0,1,Cushion inserts that protect A kits
+D_DUNNAGE_CARTON,D,dunnage,100,0.60,0.20,1.10,AMBIENT,0,0,1,Stabilizer cartons required in every used container
+E_LITHIUM_PACK,E,dangerous_goods,40,0.65,0.35,4.80,AMBIENT,1,1,2,Regulated lithium spare packs
+F_CHILLED_GEL,F,chilled,70,0.30,0.20,5.50,CHILLED,0,1,2,Temperature-sensitive gel kits
+G_PREMIUM_BOARD,G,premium,50,0.75,0.32,4.10,AMBIENT,0,1,2,High-value control boards needing liner and better seals
+H_DOC_SAMPLE,H,paperwork,30,0.20,0.10,0.70,AMBIENT,0,0,1,Customs sample and documentation cartons
+I_WARRANTY_KIT,I,documents,36,0.35,0.25,4,ambient,0,0,1,Warranty insert cartons required by distributors
+J_RETURN_LABEL,J,documents,28,0.28,0.20,3,ambient,0,0,1,Reverse-logistics label cartons for audited markets
+K_SOLAR_INVERTER,K,heavy_core,34,0.92,0.42,4.6,AMBIENT,0,1,2,High-value inverter module requiring liner and earlier QA release
+L_COLD_SENSOR,L,chilled,48,0.24,0.18,5.8,CHILLED,0,1,2,Cold-chain sensor cartons requiring early reefer handling
+M_DG_LABEL_KIT,M,paperwork,24,0.18,0.08,1.2,AMBIENT,0,0,1,Dangerous-goods label audit kits

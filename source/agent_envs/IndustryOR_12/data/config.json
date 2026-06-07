@@ -1,0 +1,21 @@
+{
+  "environment_name": "IndustryOR_12",
+  "source_dataset": "datasets/IndustryOR_fixedV2.jsonl",
+  "source_id": 12,
+  "source_hard_ordinal": 4,
+  "solver_mip_gap": 0.0005,
+  "feasibility_tolerance": 1e-05,
+  "binary_tolerance": 1e-05,
+  "overtime_premium_per_labor_hour": 18.0,
+  "objective_sense": "minimize_total_cost",
+  "solution_columns": [
+    "variable",
+    "month",
+    "plant",
+    "product",
+    "channel",
+    "demand_product",
+    "supply_product",
+    "quantity"
+  ]
+}

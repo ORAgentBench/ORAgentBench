@@ -1,0 +1,28 @@
+{
+  "reward_strategy": "mean",
+  "steps": [
+    {
+      "agent_timeout_sec": 2400,
+      "min_reward": 0.3,
+      "name": "initial_plan",
+      "verifier_timeout_sec": 300
+    },
+    {
+      "agent_timeout_sec": 1200,
+      "min_reward": 0.3,
+      "name": "step2_lane_replan",
+      "verifier_timeout_sec": 300
+    },
+    {
+      "agent_timeout_sec": 1200,
+      "min_reward": 0.3,
+      "name": "step3_freezer_priority_replan",
+      "verifier_timeout_sec": 300
+    },
+    {
+      "agent_timeout_sec": 1200,
+      "name": "step4_outbreak_shipper_replan",
+      "verifier_timeout_sec": 300
+    }
+  ]
+}

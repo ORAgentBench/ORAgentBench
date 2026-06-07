@@ -1,0 +1,8 @@
+{
+  "budget_kusd": 2137.6,
+  "critical_coverage_floor": 0.86,
+  "feasibility_tolerance": 1e-05,
+  "min_fiber_ready_sites": 4,
+  "opex_penalty_weight": 18.5,
+  "signal_value_multiplier": 0.004
+}

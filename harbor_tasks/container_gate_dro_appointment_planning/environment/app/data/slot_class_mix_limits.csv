@@ -1,0 +1,7 @@
+slot_id,rule_id,classes,max_admissions
+S01,inspection_fire_marshal,reefer_export|hazmat_import|oog_export|customs_exam_import,24
+S02,inspection_fire_marshal,reefer_export|hazmat_import|oog_export|customs_exam_import,24
+S03,inspection_fire_marshal,reefer_export|hazmat_import|oog_export|customs_exam_import,29
+S04,inspection_fire_marshal,reefer_export|hazmat_import|oog_export|customs_exam_import,29
+S05,inspection_fire_marshal,reefer_export|hazmat_import|oog_export|customs_exam_import,29
+S06,inspection_fire_marshal,reefer_export|hazmat_import|oog_export|customs_exam_import,24

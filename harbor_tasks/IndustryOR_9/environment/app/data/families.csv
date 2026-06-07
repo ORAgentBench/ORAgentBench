@@ -1,0 +1,5 @@
+family_id,description,seed_profit_per_unit
+TRUCK,wood-and-steel toy trucks derived from the seed truck option,5
+AIRPLANE,toy airplanes derived from the seed airplane option,10
+BOAT,toy boats derived from the seed boat option,8
+TRAIN,toy trains derived from the seed train option,7

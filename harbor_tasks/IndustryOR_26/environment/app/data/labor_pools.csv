@@ -1,0 +1,5 @@
+labor_pool_id,description,cost_multiplier,skill_multiplier,contract_type,min_weekly_assignments,max_weekly_assignments,notes
+REGULAR_CORE,Cross-trained regular staff,1.00,1.00,REGULAR,180,430,Primary contracted staff pool.
+PART_TIME_FLEX,Part-time flexible staff,0.88,0.92,RELIEF,0,70,Lower-cost staff who can support cashier and stocking shifts but are less efficient.
+NIGHT_CREW,Specialized overnight crew,1.10,1.00,REGULAR,0,60,Overnight crew used for late receiving and safety coverage.
+TRAINEE_SHADOW,Trainees paired with experienced staff,0.62,0.55,RELIEF,0,28,Trainees contribute partial coverage and cannot cover lead templates.

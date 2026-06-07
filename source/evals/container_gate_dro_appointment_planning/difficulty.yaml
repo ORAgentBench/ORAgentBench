@@ -1,0 +1,12 @@
+task: container_gate_dro_appointment_planning
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 3
+  total: 16
+  level: L5
+  band: hard
+rationale: "Two-stage DRO appointment planning has nonanticipative slot quotas and yard-team placement, scenario admission and block-service recourse, cumulative queue-flow constraints, inspection/mix/team-pool layers, service commitments, CVaR tail-risk scoring, and long scenario-policy output."

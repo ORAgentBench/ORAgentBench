@@ -1,0 +1,4 @@
+equipment_id,display_name,quantity,use_note
+lap_tower,mobile laparoscopic tower,2,shared across rooms
+flex_scope,flexible endoscopy stack,1,single shared stack
+ultrasound,ultrasound machine,1,single shared machine

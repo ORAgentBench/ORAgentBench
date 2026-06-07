@@ -1,0 +1,19 @@
+{
+  "source_dataset": "datasets/IndustryOR_fixedV2.jsonl",
+  "source_id": 12,
+  "source_difficulty": "Hard",
+  "seed_summary": "Red Star Plastics Factory fixed-charge production of six container sizes with larger-or-equal volume substitution.",
+  "preserved_core": [
+    "fixed setup cost is incurred when a product-equipment campaign is active",
+    "demand for a container can be satisfied by the same or a larger-volume container",
+    "objective minimizes variable production plus fixed activation costs while meeting demand"
+  ],
+  "synthetic_expansion": [
+    "nine-month planning horizon",
+    "nine container SKUs including the original six seed volumes and three larger logistics containers",
+    "three plants with plant-product qualification, labor availability, resin capacity, setup minimums, and campaign caps",
+    "four demand channels with direct-fill and substitution-share service rules",
+    "inventory, warehouse, terminal-stock, and contract exact-fulfillment commitments"
+  ],
+  "data_generation": "Deterministic synthetic data generated inside ORClaw on 2026-05-13; no private external data used."
+}

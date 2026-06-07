@@ -1,0 +1,1 @@
+Evening update: the utility has activated demand-response sequencing, the south feeder is under relay testing, one south-feeder fast charger is unavailable, two additional buses have derating notices, and late protected trips have been released. Preserve step 2 frozen commitments and repair the remaining day with feasible SOC, charger crew limits, and reserve coverage.

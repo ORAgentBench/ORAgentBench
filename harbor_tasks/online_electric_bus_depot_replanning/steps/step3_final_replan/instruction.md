@@ -1,0 +1,1 @@
+You are at depot control minute 900. Read the final event notice and all current data, then produce the final replan while preserving frozen commitments from step 2. Required outputs: `/app/submissions/model_step3.md`, `/app/submissions/solve_step3.py`, `/app/submissions/step3_replan.csv`, `/app/submissions/solve_log_step3.md`.

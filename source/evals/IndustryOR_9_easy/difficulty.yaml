@@ -1,0 +1,12 @@
+task: IndustryOR_9_easy
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 0
+  data_scale: 0
+  problem_understanding: 0
+  total: 1
+  level: L1
+  band: easy
+rationale: "Single-month continuous toy production, outsourcing, sales, and ending inventory LP with three SKUs and compact demand/product/channel tables."

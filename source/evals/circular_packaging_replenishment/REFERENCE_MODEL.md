@@ -1,0 +1,1 @@
+Use continuous shipment, return, wash, inventory, and unmet variables. Enforce store and hub inventory balances, return-rate linkage, service floors, lane capacities, storage, and wash capacity. Minimize transport, wash, holding, and lost-order costs.

@@ -1,0 +1,17 @@
+scenario_id,probability,description
+SC01,0.07090,normal weekday mix
+SC02,0.06572,wet commute surge
+SC03,0.06312,coastal storm warning
+SC04,0.05967,river lock slowdown
+SC05,0.05707,airport diversion
+SC06,0.06831,highland snow event
+SC07,0.06139,diesel fleet surge
+SC08,0.05534,terminal additive outage
+SC09,0.07090,holiday retail wave
+SC10,0.06399,industrial overtime
+SC11,0.05794,marine evacuation drill
+SC12,0.06139,supplier truck strike
+SC13,0.06226,heatwave generator demand
+SC14,0.06399,late-week replenishment shock
+SC15,0.06100,terminal control-system outage with delayed rack releases
+SC16,0.05700,refinery maintenance plus late-week highway enforcement checks

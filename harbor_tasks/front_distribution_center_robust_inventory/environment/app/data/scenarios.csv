@@ -1,0 +1,11 @@
+scenario_id,probability,stress_label
+SC01,0.105,normal_weekday
+SC02,0.095,normal_weekday_late
+SC03,0.090,produce_spike
+SC04,0.105,family_dinner_spike
+SC05,0.085,subscription_heavy
+SC06,0.095,health_baby_spike
+SC07,0.110,weekend_mixed
+SC08,0.100,beverage_event
+SC09,0.095,frozen_ready_meal
+SC10,0.120,broad_high_demand

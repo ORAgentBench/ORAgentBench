@@ -1,0 +1,1 @@
+Use continuous variables for import, charge, discharge, SOC, unserved critical load, and system peak. Enforce hourly balance, SOC recursion, reserve/capacity, operating limits, grid import limits, final SOC readiness, and peak envelope. Minimize energy, peak, cycling, and unserved-load cost.

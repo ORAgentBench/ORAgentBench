@@ -1,0 +1,6 @@
+bay_id,compatible_hose_families,max_vehicle_class,bay_cost
+BAY_A,gasoline|diesel|kerosene,H,18
+BAY_B,gasoline|diesel,H,12
+BAY_C,gasoline|diesel|kerosene,M,8
+BAY_D,gasoline|diesel,S,6
+

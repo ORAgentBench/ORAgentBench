@@ -1,0 +1,16 @@
+aircraft_id,payload_type,compatible,compatibility_note
+CARGO_HAWK,HEAVY_REPAIR,1,payload-aircraft hard rigging rule
+CARGO_HAWK,LIGHT_REPAIR,1,payload-aircraft hard rigging rule
+CARGO_HAWK,MICRO_RELAY,0,payload-aircraft hard rigging rule
+SWIFT_MEDIC,HEAVY_REPAIR,0,payload-aircraft hard rigging rule
+SWIFT_MEDIC,LIGHT_REPAIR,1,payload-aircraft hard rigging rule
+SWIFT_MEDIC,MICRO_RELAY,1,payload-aircraft hard rigging rule
+GUARDIAN,HEAVY_REPAIR,1,payload-aircraft hard rigging rule
+GUARDIAN,LIGHT_REPAIR,1,payload-aircraft hard rigging rule
+GUARDIAN,MICRO_RELAY,1,payload-aircraft hard rigging rule
+RIDGE_MULE,HEAVY_REPAIR,1,payload-aircraft hard rigging rule
+RIDGE_MULE,LIGHT_REPAIR,1,payload-aircraft hard rigging rule
+RIDGE_MULE,MICRO_RELAY,1,payload-aircraft hard rigging rule
+COASTAL_SKIMMER,HEAVY_REPAIR,0,payload-aircraft hard rigging rule
+COASTAL_SKIMMER,LIGHT_REPAIR,1,payload-aircraft hard rigging rule
+COASTAL_SKIMMER,MICRO_RELAY,1,payload-aircraft hard rigging rule

@@ -1,0 +1,9 @@
+{
+  "seed_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 27,
+  "hard_ordinal": 8,
+  "seed_core": "Products require two processes A and B, machines have product eligibility restrictions and processing times, machine hours are limited, and the objective is profit maximization from price minus material and machine costs.",
+  "synthetic_expansion": "Expanded into a six-month customer-order factory plan with sparse routes, service rules, materials, setup campaigns, setup-hour capacity loads, finished-goods inventory carryover, route yields, quality-release lags, unreleased pipeline caps, material reserves, channel-mix windows, campaign restart/continuation rules, setup-crew capacity, overtime capacity, family campaign caps, contracts, and cleaning conflicts.",
+  "scale_choice": "L5 target: keep the moderate aggregate route-allocation variable set, but add cross-month released-inventory state, quality release pipeline semantics, binary campaign-transition coupling, setup-crew resource coupling, material reserve semantics, and cumulative channel-mix share rules.",
+  "public_data_policy": "All evaluator rules are visible in AGENT_BRIEF.md, PROBLEM_STATEMENT.md, and public data files. Reference objectives and solved plans are hidden."
+}

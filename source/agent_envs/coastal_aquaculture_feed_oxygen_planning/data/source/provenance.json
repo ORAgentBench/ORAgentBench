@@ -1,0 +1,8 @@
+{
+  "task": "coastal_aquaculture_feed_oxygen_planning",
+  "source_type": "synthetic benchmark from realistic operational planning practice",
+  "inspiration": "Coastal aquaculture ration planning with protein blending, dissolved oxygen safeguards, daily feed barge limits, fishmeal caps, and aeration capacity.",
+  "snapshot_date": "2026-05-19",
+  "public_raw_data_in_harbor": false,
+  "scale": "8 cages, 7 days, 4 feed formulas, 56 cage-day condition rows"
+}

@@ -1,0 +1,13 @@
+{
+  "feasibility_tolerance": 1e-06,
+  "shift_minutes": 240,
+  "total_trucks": 17,
+  "total_type_i_gallons": 40500,
+  "total_type_iv_gallons": 14200,
+  "truck_staging_cost": 185.0,
+  "type_i_staging_cost_per_gallon": 0.18,
+  "type_iv_staging_cost_per_gallon": 0.52,
+  "runoff_penalty_per_gallon": 0.31,
+  "critical_tail_penalty": 420.0,
+  "objective_sense": "minimize"
+}

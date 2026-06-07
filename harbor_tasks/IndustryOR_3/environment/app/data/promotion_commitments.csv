@@ -1,0 +1,4 @@
+month,channel_id,product_id,min_sales_fraction_of_current_demand,notes
+2026-03,C_RETAIL,TBL_OUTDOOR,0.82,Spring patio campaign must be served in-window.
+2026-05,C_ECOMM,TBL_COMPACT,0.80,Apartment campaign requires direct e-commerce availability.
+2026-08,C_EDU,TBL_TRAINING,0.86,Back-to-school training table commitment.

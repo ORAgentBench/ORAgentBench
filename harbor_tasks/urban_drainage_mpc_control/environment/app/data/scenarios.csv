@@ -1,0 +1,6 @@
+scenario_id,probability,rainfall_scale,tide_scale,description
+S_base,0.287,1.0,0.82,central forecast
+S_north_cell,0.191,1.184,0.96,north convective cell
+S_south_burst,0.176,1.247,1.07,south short-duration burst
+S_tide_lock,0.169,1.083,1.53,high tide blocks outfalls
+S_extreme_tail,0.177,1.418,1.27,tail rainfall and tide

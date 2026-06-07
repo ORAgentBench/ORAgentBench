@@ -1,0 +1,49 @@
+{
+  "best_bound": 21666.59999999999,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 21666.6,
+    "total_cost": 21666.6
+  },
+  "generated_at": "2026-05-25T05:05:53.456486+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 21666.6,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/IndustryOR_34_medium_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 21666.59999999999,
+    "evaluation": {
+      "containers_used": 8.0,
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "fixed_cost": 17710.0,
+      "handling_cost": 2286.6000000000004,
+      "objective": 21666.6,
+      "schedule_cost": 1670.0,
+      "total_cost": 21666.6,
+      "total_weight_tons": 412.06
+    },
+    "mip_gap": 0.0005,
+    "objective": 21666.6,
+    "objective_components": {
+      "containers_used": 8.0,
+      "fixed_cost": 17710.0,
+      "handling_cost": 2286.6000000000004,
+      "schedule_cost": 1670.0,
+      "total_cost": 21666.6,
+      "total_weight_tons": 412.06
+    },
+    "solution_path": "reference_solutions/IndustryOR_34_medium_reference_solution.csv",
+    "status": "optimal",
+    "time_limit_seconds": 300.0,
+    "total_cost": 21666.6
+  },
+  "task_name": "IndustryOR_34_medium",
+  "time_limit_seconds": 300.0
+}

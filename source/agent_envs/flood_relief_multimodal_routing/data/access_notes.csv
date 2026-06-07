@@ -1,0 +1,8 @@
+record_id,asset_id,note
+N01,S04,Canal pump station has a ramp but poor drone launch clearance.
+N02,S13,East levee ramp is useful for boats but risky for drone launch.
+N03,H22,Medical kits are urgent and light enough for drone service if launched from a clear point.
+N04,H13,High demand usually requires boat service or direct staging support.
+N05,H16,Riverside towers are close to two ramps but carry a critical deadline.
+N06,S02,Old ferry ramp is reliable for western flooded shelters.
+N07,S10,Temple landing helps southern marsh shelters but sits far from the depot.

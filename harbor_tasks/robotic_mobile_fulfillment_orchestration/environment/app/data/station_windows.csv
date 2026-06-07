@@ -1,0 +1,5 @@
+station_id,start_slot,end_slot,max_active_orders
+ST_A,0,72,7
+ST_B,0,72,6
+ST_C,0,72,5
+ST_C,22,44,4

@@ -1,0 +1,4 @@
+month,plant_id,mold_family,product_ids,max_active_products,max_total_units,notes
+2026-03,P_REDSTAR_MAIN,PET_CUPS,CTR_1500_ROUND|CTR_2500_RECT|CTR_4000_DEEP,2,4200,PET cup mold carriers are limited during March maintenance.
+2026-05,P_WEST_MOLDING,PP_LARGE,CTR_6000_SQUARE|CTR_9000_BULK|CTR_12000_DRUM,2,2400,Large PP molds share a crane and cooling rack.
+2026-07,P_PORT_HUB,JUMBO,CTR_18000_JUMBO|CTR_24000_STACK|CTR_32000_TOTE,2,1300,Port hub can mount only two jumbo mold families in July.

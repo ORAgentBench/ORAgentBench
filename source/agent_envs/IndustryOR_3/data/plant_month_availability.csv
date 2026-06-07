@@ -1,0 +1,37 @@
+month,plant_id,regular_capacity_factor,overtime_capacity_factor,availability_note
+2026-01,P_NORTH,1.00,1.00,
+2026-01,P_EAST,1.00,1.00,
+2026-01,P_SOUTH,1.00,1.00,
+2026-02,P_NORTH,0.90,0.90,Lunar New Year absenteeism
+2026-02,P_EAST,0.88,0.90,Lunar New Year absenteeism
+2026-02,P_SOUTH,0.92,0.92,Lunar New Year absenteeism
+2026-03,P_NORTH,1.00,1.00,
+2026-03,P_EAST,1.00,1.00,
+2026-03,P_SOUTH,1.00,1.00,
+2026-04,P_NORTH,1.00,1.00,
+2026-04,P_EAST,1.00,1.00,
+2026-04,P_SOUTH,1.00,1.00,
+2026-05,P_NORTH,1.00,1.00,
+2026-05,P_EAST,1.00,1.00,
+2026-05,P_SOUTH,1.00,1.00,
+2026-06,P_NORTH,1.00,1.00,
+2026-06,P_EAST,0.86,0.80,paint-line maintenance
+2026-06,P_SOUTH,1.00,1.00,
+2026-07,P_NORTH,1.00,1.08,approved peak-season overtime window
+2026-07,P_EAST,1.00,1.08,approved peak-season overtime window
+2026-07,P_SOUTH,1.00,1.08,approved peak-season overtime window
+2026-08,P_NORTH,1.00,1.08,approved peak-season overtime window
+2026-08,P_EAST,1.00,1.08,approved peak-season overtime window
+2026-08,P_SOUTH,1.00,1.08,approved peak-season overtime window
+2026-09,P_NORTH,0.92,0.85,press retrofit
+2026-09,P_EAST,1.00,1.00,
+2026-09,P_SOUTH,1.00,1.00,
+2026-10,P_NORTH,1.00,1.00,
+2026-10,P_EAST,1.00,1.00,
+2026-10,P_SOUTH,0.90,0.86,coating booth overhaul
+2026-11,P_NORTH,1.00,1.00,
+2026-11,P_EAST,1.00,1.00,
+2026-11,P_SOUTH,1.00,1.00,
+2026-12,P_NORTH,1.00,1.00,
+2026-12,P_EAST,1.00,1.00,
+2026-12,P_SOUTH,1.00,1.00,

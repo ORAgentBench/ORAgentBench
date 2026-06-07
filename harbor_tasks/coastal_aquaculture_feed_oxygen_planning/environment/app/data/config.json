@@ -1,0 +1,5 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "aeration_oxygen_gain_per_hour": 0.028,
+  "aeration_fixed_cost_per_hour": 11.7
+}

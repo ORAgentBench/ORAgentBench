@@ -1,0 +1,5 @@
+period_id,period_name,sequence,planning_note
+P1,First-light bridge window,1,Urgent early access
+P2,Midday stabilization window,2,Main operating window
+P3,Evening contingency window,3,Reduced evening operations
+P4,Next-morning surge window,4,Second-day surge after staging reset

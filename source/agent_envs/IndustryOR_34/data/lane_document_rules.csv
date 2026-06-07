@@ -1,0 +1,4 @@
+lane,controlled_sku,document_sku,min_document_units_per_control_unit,business_note
+EAST,G_PREMIUM_BOARD,H_DOC_SAMPLE,0.18,Premium-board customs file needs samples
+NORTH,A_EXPORT_KIT,H_DOC_SAMPLE,0.06,North kits need sample cartons
+WEST,I_SOLAR_INVERTER,H_DOC_SAMPLE,0.12,West inverter lots require sample controls

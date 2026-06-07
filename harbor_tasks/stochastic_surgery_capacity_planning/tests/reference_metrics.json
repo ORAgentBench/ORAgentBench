@@ -1,0 +1,56 @@
+{
+  "best_bound": 109859.57539999997,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 111966.26389999999,
+    "total_cost": 111966.26389999999
+  },
+  "generated_at": "2026-05-17T16:24:12.608113+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 111966.26389999999,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/stochastic_surgery_capacity_planning_reference_solution.csv",
+  "solver_summary": {
+    "evaluation": {
+      "deferred_cases": 2,
+      "error_count": 0,
+      "errors": [],
+      "expected_scenario_cost": 13330.231500000002,
+      "feasible": true,
+      "first_stage_cost": 91220.0,
+      "objective": 111966.26389999999,
+      "opened_blocks": 12,
+      "scenario_costs": {
+        "SC01": 7526.699999999999,
+        "SC02": 12224.700000000003,
+        "SC03": 14564.850000000006,
+        "SC04": 10200.300000000003,
+        "SC05": 18653.699999999997,
+        "SC06": 10017.3,
+        "SC07": 14664.600000000002,
+        "SC08": 8069.4,
+        "SC09": 20913.899999999998,
+        "SC10": 11619.150000000003,
+        "SC11": 23686.199999999993,
+        "SC12": 7422.0
+      },
+      "scheduled_cases": 34,
+      "tail_risk_cost": 7416.032399999994,
+      "total_cost": 111966.26389999999
+    },
+    "solver": {
+      "best_bound": 109859.57539999997,
+      "gap": 0.0,
+      "objective": 109859.57539999997,
+      "solving_time": 2.468665,
+      "status": "optimal"
+    }
+  },
+  "task_name": "stochastic_surgery_capacity_planning",
+  "time_limit_seconds": 300.0
+}

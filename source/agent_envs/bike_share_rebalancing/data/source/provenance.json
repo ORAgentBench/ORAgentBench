@@ -1,0 +1,26 @@
+{
+  "environment_name": "bike_share_rebalancing",
+  "source_inspiration": {
+    "article_title": "A Data-Driven Optimization Framework for Static Rebalancing Operations in Bike Sharing Systems",
+    "journal": "INFORMS Journal on Computing",
+    "publication_year": 2024,
+    "repository": "https://github.com/INFORMSJoC/2022.0182",
+    "real_system": "New York City Citi Bike"
+  },
+  "retained_source_features": [
+    "static overnight rebalancing",
+    "truck routing with pickups and deliveries",
+    "station starting inventories and morning target bands",
+    "classic-bike and e-bike inventory classes",
+    "vehicle capacity and route-duration limits",
+    "operating cost versus final station imbalance"
+  ],
+  "instance_construction_assumptions": [
+    "The benchmark uses an anonymized 16-station operating slice instead of the full public Citi Bike network.",
+    "Station and depot coordinates are stylized planning coordinates used only for reproducible travel-time calculations.",
+    "Inventory targets by bike type, access windows, truck shifts, e-bike rack limits, shared curb conflicts, and neighborhood guardrails are synthetic operating policies designed to be realistic and fully checkable.",
+    "No customer trip records, real station IDs, employee names, or proprietary dispatch routes are included.",
+    "The scale is intentionally moderate so the benchmark tests model formulation rather than large-scale routing performance."
+  ],
+  "benchmarking_intent": "Evaluate whether agents can translate natural-language bike-share operations notes into a correct pickup-and-delivery rebalancing optimization model."
+}

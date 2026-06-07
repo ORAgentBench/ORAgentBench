@@ -1,0 +1,6 @@
+corridor_id,name,activation_cost,travel_time_factor_if_active,closure_extension_min,capacity_bonus_trips
+C1,West Canyon Parkway,12000,0.86,115,8
+C2,North Ridge Arterial,11000,0.88,110,8
+C3,River Bridge Route,9000,0.91,95,7
+C4,Lake Connector,10000,0.87,105,7
+C5,Quarry Grade,8000,0.90,90,6

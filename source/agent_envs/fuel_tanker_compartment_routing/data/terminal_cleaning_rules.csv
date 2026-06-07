@@ -1,0 +1,11 @@
+from_hose_family,to_hose_family,cleanout_min,cleanout_cost
+gasoline,gasoline,0,0
+diesel,diesel,0,0
+kerosene,kerosene,0,0
+gasoline,diesel,12,36
+diesel,gasoline,10,31
+gasoline,kerosene,18,54
+kerosene,gasoline,22,68
+diesel,kerosene,16,48
+kerosene,diesel,20,62
+

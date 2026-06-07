@@ -1,0 +1,12 @@
+task: IndustryOR_12_medium
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 10
+  level: L3
+  band: medium
+rationale: "Reduced fixed-charge container substitution MIP keeps setup, resin, inventory, substitution, and contract interactions while lowering the data and solve burden."

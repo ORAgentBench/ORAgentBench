@@ -1,0 +1,11 @@
+bus_id,home_depot,capacity,wheelchair_slots,shift_limit_min,operating_cost_per_min,high_clearance,medical_attendant
+B01,D1,52,10,430,19,0,0
+B02,D1,48,10,430,18,0,0
+B03,D1,44,12,420,20,1,0
+B04,D2,50,10,430,18,0,0
+B05,D2,40,14,420,21,0,1
+B06,D2,55,10,430,19,1,0
+B07,D3,46,10,420,18,0,0
+B08,D3,42,12,420,20,1,0
+B09,D3,36,14,410,22,0,1
+B10,D3,50,8,420,19,1,0

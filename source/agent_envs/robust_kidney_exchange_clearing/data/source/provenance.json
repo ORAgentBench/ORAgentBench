@@ -1,0 +1,46 @@
+{
+  "data_kind": "synthetic but operationally calibrated kidney-exchange clearing pool",
+  "generation_notes": "ABO-compatible arcs were sampled from non-round hospital coordinates, patient cPRA, travel-time, virtual-crossmatch, and failure-risk distributions. The instance is intentionally larger than hand-solvable but modest enough for a 5-minute heuristic or set-packing matheuristic. A later hardening pass expanded the pool to 88 patient-donor pairs and added hospital-day surgical team calendars plus cross-region courier lane capacities.",
+  "scale": {
+    "altruistic_donors": 11,
+    "compatibility_edges": 1908,
+    "courier_lane_rows": 60,
+    "hospitals": 18,
+    "patient_donor_pairs": 88,
+    "planning_days": 5,
+    "stress_scenarios": 4,
+    "surgical_team_rows": 90
+  },
+  "snapshot_date": "2026-05-22",
+  "sources": [
+    {
+      "retained_structure": "planned cycles/chains are exposed to donor-recipient failures and robust recourse-style risk penalties",
+      "title": "Cutting Plane Approaches for the Robust Kidney Exchange Problem",
+      "url": "https://doi.org/10.1016/j.cor.2023.106470",
+      "venue": "Computers & Operations Research",
+      "year": 2024
+    },
+    {
+      "retained_structure": "quarterly matching-round style pool, virtual compatibility graph, 2-3 cycles, altruistic chains, and failure probabilities",
+      "title": "Performance evaluation of national and international kidney exchange programmes with the ENCKEP simulator",
+      "url": "https://doi.org/10.1007/s10100-024-00914-3",
+      "venue": "Central European Journal of Operations Research",
+      "year": 2024
+    },
+    {
+      "retained_structure": "regional fairness and credit-balance inspired limits on cross-region transplant allocation",
+      "title": "Computing balanced solutions for large international kidney exchange schemes",
+      "url": "https://doi.org/10.1007/s10458-024-09645-w",
+      "venue": "Autonomous Agents and Multi-Agent Systems",
+      "year": 2024
+    },
+    {
+      "retained_structure": "larger cycle/chain clearing is represented as a compact candidate-selection problem after compatibility preprocessing",
+      "title": "Kidney exchange program: An efficient compact formulation",
+      "url": "https://doi.org/10.1016/j.cie.2024.110533",
+      "venue": "Computers & Industrial Engineering",
+      "year": 2024
+    }
+  ],
+  "task": "robust_kidney_exchange_clearing"
+}

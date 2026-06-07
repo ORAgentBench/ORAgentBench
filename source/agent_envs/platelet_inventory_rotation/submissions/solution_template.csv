@@ -1,0 +1,6 @@
+row_type,day,hospital_id,age,value
+order,d01,hp01,,10
+transfuse,d01,hp01,4,5
+ending,d01,hp01,2,8
+waste,d01,hp01,5,0
+shortage,d01,hp01,,0

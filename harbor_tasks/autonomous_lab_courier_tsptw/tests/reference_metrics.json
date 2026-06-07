@@ -1,0 +1,28 @@
+{
+  "best_bound": 191.314,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "total_cost": 191.31400000000002
+  },
+  "generated_at": "2026-05-19T14:59:16.056892+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 191.31400000000002,
+  "reference_objective_source": "total_cost",
+  "solution_path": "reference_solutions/autonomous_lab_courier_tsptw_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 191.314,
+    "evaluation_total_cost": 191.31400000000002,
+    "mip_gap": 0.0,
+    "objective": 191.314,
+    "solution": "reference_solutions/autonomous_lab_courier_tsptw_reference_solution.csv",
+    "status": "optimal",
+    "visited_stops": 15
+  },
+  "task_name": "autonomous_lab_courier_tsptw",
+  "time_limit_seconds": 120.0
+}

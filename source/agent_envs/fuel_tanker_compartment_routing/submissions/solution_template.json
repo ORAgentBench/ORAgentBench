@@ -1,0 +1,25 @@
+{
+  "trips": [
+    {
+      "vehicle_id": "T01",
+      "trip_id": "T01_1",
+      "bay_id": "BAY_A",
+      "load_start_min": 360,
+      "stops": [
+        {
+          "node_id": "S01",
+          "arrival_min": 430.5,
+          "departure_min": 452.0
+        }
+      ],
+      "deliveries": [
+        {
+          "order_id": "O001",
+          "stop_sequence": 1,
+          "compartment_id": "C3",
+          "quantity_liters": 4200.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda env *)",
+      "Bash(python3 -c \"import pulp; print\\('pulp', pulp.__version__\\)\")",
+      "Bash(python3 -c \"import ortools; print\\('ortools', ortools.__version__\\)\")",
+      "Bash(python3 -c \"import mip; print\\('mip', mip.__version__\\)\")",
+      "Read(//opt/miniconda3/envs/or/bin/**)",
+      "Bash(/opt/miniconda3/envs/or/bin/python *)",
+      "Bash(pip install *)",
+      "Bash(python3 -c \"import gurobipy; print\\(gurobipy.gurobi.version\\(\\)\\)\")",
+      "Bash(/opt/miniconda3/envs/or/bin/python3 -c \"import gurobipy; print\\('gurobipy version:', gurobipy.gurobi.version\\(\\)\\)\")",
+      "Bash(/opt/miniconda3/envs/or/bin/python3 *)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+customs_window,wave,gate_open,gate_close,appointment_note
+AM,W1,2026-03-04T08:00,2026-03-04T12:00,Early truck gate slot
+PM,W1,2026-03-04T13:00,2026-03-04T17:00,Afternoon truck gate slot
+AM,W2,2026-03-11T08:00,2026-03-11T12:00,Second-wave morning slot
+PM,W2,2026-03-11T13:00,2026-03-11T17:00,Second-wave afternoon slot
+DG,W2,2026-03-11T06:00,2026-03-11T09:00,Dangerous-goods convoy window

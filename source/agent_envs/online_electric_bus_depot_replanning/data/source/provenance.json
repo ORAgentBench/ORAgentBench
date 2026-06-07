@@ -1,0 +1,28 @@
+{
+  "adaptation": "Synthetic mid-sized depot data was generated from combined public research structures, with renamed routes, non-round telemetry-like energy values, staged charger faults, feeder caps, and demand-response events. No live or proprietary data is required.",
+  "snapshot_date": "2026-05-22",
+  "source_basis": [
+    {
+      "doi": "10.1016/j.trd.2022.103437",
+      "retained_structure": "rolling-horizon depot charging with charger deployment/operation interaction",
+      "title": "Integrated Charging Infrastructure Planning and Charging Scheduling for Battery Electric Bus Systems",
+      "venue": "Transportation Research Part D: Transport and Environment",
+      "year": 2022
+    },
+    {
+      "doi": "10.1038/s44333-024-00008-2",
+      "retained_structure": "route energy estimates coupled to grid-aware charging",
+      "title": "An integrated model of electric bus energy consumption and optimised depot charging",
+      "venue": "npj Sustainable Mobility and Transport",
+      "year": 2024
+    },
+    {
+      "doi": "10.1080/00207543.2024.2424973",
+      "retained_structure": "charger setup-time and limited plug scheduling",
+      "title": "Charging scheduling optimisation of battery electric buses with charging setup time",
+      "venue": "International Journal of Production Research",
+      "year": 2024
+    }
+  ],
+  "task": "online_electric_bus_depot_replanning"
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "green_port_berth_planning",
+  "created_on": "2026-05-15",
+  "primary_source": {
+    "title": "Berth and quay cranes allocation problem with on-shore power supply assignment in container terminals",
+    "authors": "Zhu Wang, Hongtao Hu, Lu Zhen",
+    "year": 2024,
+    "venue": "Computers & Industrial Engineering",
+    "doi": "10.1016/j.cie.2024.109910",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0360835224000317"
+  },
+  "retained_structure": [
+    "integrated berth allocation",
+    "quay-crane assignment",
+    "on-shore power supply assignment",
+    "carbon and energy operating costs"
+  ],
+  "benchmark_adaptation": [
+    "continuous quay decisions were reduced to five named berths for a Harbor-scale exact MIP",
+    "practical rules were added for tide windows, tug/channel limits, yard-block reefer capacity, hazardous separation, and service decarbonization commitments",
+    "a second hardening pass added phased handling loads, adjacent crane interference, crane repositioning buffers, and shore-power switch buffers",
+    "all data is synthetic but dimensioned to resemble a compact daily terminal plan"
+  ],
+  "scale": {
+    "vessels": 12,
+    "berths": 5,
+    "shore_power_connectors": 3,
+    "planning_horizon_hours": 36
+  },
+  "snapshot_date": "2026-05-15"
+}

@@ -1,0 +1,11 @@
+{
+  "source": "IndustryOR_fixedV2.jsonl id=3 hard foldable-table production and workforce planning problem",
+  "transformation": [
+    "Expanded 6 months to 12 months.",
+    "Expanded one finished table product to five foldable table SKUs.",
+    "Expanded a single aggregate workforce to three plants with hiring, firing, regular labor, and overtime.",
+    "Added sales channels, supplier outsourcing capacity, setup campaigns, warehouse limits, service rules, and terminal inventory rules.",
+    "All data are synthetic and anonymized but preserve the original production, outsourcing, inventory, backorder, and workforce-planning structure."
+  ],
+  "created_for_environment": "IndustryOR_3"
+}

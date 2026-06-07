@@ -1,0 +1,4 @@
+service_id,description,origin_node,service_node,destination_node,committed_mbps,backup_reservation_fraction,objective_weight,max_primary_latency_ms,max_backup_latency_ms,min_primary_bottleneck_mbps,min_backup_bottleneck_mbps,primary_forbidden_provider,notes
+TRADE_FEED,Low-latency market-data feed,A,C,E,58,0.70,1.00,34,44,74,68,MetroWave,Premium feed primary service cannot ride MetroWave-owned links because that carrier already hosts the customer access circuit.
+OPS_MONITOR,Network operations monitoring stream,A,C,E,43,0.55,0.75,38,48,62,56,,Operations stream has lower reservation weight but still requires protected bandwidth through the inspection service.
+DIAG_SYNC,Plant diagnostic telemetry sync,A,C,E,24,0.50,0.45,42,54,38,34,,Lower-priority telemetry service still needs protected routing through packet inspection.

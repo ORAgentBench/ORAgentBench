@@ -1,0 +1,9 @@
+site_id,region,cache_capacity_gb,storage_cost_per_gb,max_origin_fetch_gb,max_freshness_tier_supported
+edge01,uptown,628.9,0.0714,390.4,3
+edge02,midtown,685.1,0.0785,396.1,2
+edge03,medical,742.3,0.0859,422.7,3
+edge04,campus,800.5,0.0859,449.6,3
+edge05,harbor,859.6,0.0696,384.4,3
+edge06,airport,659.1,0.0766,411.3,2
+edge07,uptown,680.8,0.0838,438.7,3
+edge08,midtown,737.7,0.0912,442.5,3

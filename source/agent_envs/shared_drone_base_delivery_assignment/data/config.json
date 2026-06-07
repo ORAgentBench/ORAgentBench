@@ -1,0 +1,6 @@
+{
+  "battery_lease_cost": 42.0,
+  "feasibility_tolerance": 1e-05,
+  "solver_mip_gap": 0.0005,
+  "unserved_penalty_per_package": 38.0
+}

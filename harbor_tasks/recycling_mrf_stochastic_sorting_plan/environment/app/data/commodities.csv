@@ -1,0 +1,6 @@
+commodity_id,commodity_name,price_per_ton,contract_floor_tons,contract_max_tons,shortfall_penalty_per_ton,priority_contract
+OCC,old corrugated containers,161.8,58.4,118.0,194.0,1
+MIXPAPER,mixed paper export grade,92.7,42.5,104.0,115.0,0
+PET,clear PET bottles,356.4,19.6,55.0,472.0,1
+HDPE,natural and color HDPE,418.5,15.8,44.0,520.0,1
+ALUM,aluminum cans,1260.0,4.9,15.5,1680.0,0

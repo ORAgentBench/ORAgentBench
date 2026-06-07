@@ -1,0 +1,5 @@
+shift_id,description,available_minutes,max_pattern_setups,labor_cost_per_minute,setup_base_minutes,blade_change_minutes
+DAY,day crew,700,4,1.23,13.5,3.4
+SWING,swing crew,538,4,1.45,12.8,3.9
+SAT,Saturday overflow,394,3,1.88,11.6,4.2
+NIGHT,night recovery crew,395,3,1.67,12.2,4.0

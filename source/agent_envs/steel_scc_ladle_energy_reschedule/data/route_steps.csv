@@ -1,0 +1,12 @@
+route_id,step_no,stage,base_duration_min,oxygen_tonnes_per_min,mw_load
+LF_ONLY,1,BOF,38,2.62,9.2
+LF_ONLY,2,LF,34,0.08,7.1
+LF_ONLY,3,CC,31,0.0,5.2
+RH_DEGAS,1,BOF,41,2.74,9.7
+RH_DEGAS,2,LF,31,0.08,7.3
+RH_DEGAS,3,RH,27,0.42,6.4
+RH_DEGAS,4,CC,33,0.0,5.4
+CAS_TRIM,1,BOF,37,2.49,9.0
+CAS_TRIM,2,CAS,22,0.14,4.8
+CAS_TRIM,3,LF,28,0.07,6.8
+CAS_TRIM,4,CC,30,0.0,5.0

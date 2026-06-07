@@ -1,0 +1,9 @@
+quarter,cell_id,regular_capacity_factor,overtime_capacity_factor,availability_note
+2026Q1,CELL_A,1.00,1.00,
+2026Q1,CELL_B,1.00,1.00,
+2026Q2,CELL_A,0.82,0.75,equipment changeover and operator retraining
+2026Q2,CELL_B,0.88,0.82,equipment changeover and operator retraining
+2026Q3,CELL_A,1.03,1.18,approved peak-season overtime window
+2026Q3,CELL_B,1.03,1.18,approved peak-season overtime window
+2026Q4,CELL_A,1.00,1.00,
+2026Q4,CELL_B,1.00,1.00,

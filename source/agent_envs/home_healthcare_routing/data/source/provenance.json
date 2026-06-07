@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/iolab-uniud/uhhc",
+  "source_instance_path": "instances/validation/i-116.json",
+  "source_toolbox": "https://github.com/iolab-uniud/uhhc-toolbox",
+  "local_instance_file": "data/instance.json",
+  "license": "CC-BY-4.0 for the UHHC data repository",
+  "transformation_notes": [
+    "The UHHC JSON instance is copied unchanged into data/instance.json.",
+    "Local provider policy tables were added for modeling-difficulty purposes, including kit restock and caregiver recovery eligibility rules.",
+    "No upstream solution file is included in the public agent environment."
+  ]
+}

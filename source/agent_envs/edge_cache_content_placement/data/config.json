@@ -1,0 +1,4 @@
+{
+  "backhaul_latency_penalty_per_gb": 0.184,
+  "feasibility_tolerance": 1e-05
+}

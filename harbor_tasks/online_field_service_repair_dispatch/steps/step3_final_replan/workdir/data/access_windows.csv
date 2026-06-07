@@ -1,0 +1,5 @@
+ticket_id,window_id,earliest_start_minute,latest_start_minute,reason
+FS038,W3-CENTRAL-SUBSTATION,520,590,substation operator clearance for central cabinet
+FS040,W3-WEST-TRAFFIC,620,690,municipal traffic-control slot for west feeder repair
+FS044,W3-SOUTH-ESCORT,560,642,police escort window for secure customer site
+FS051,W3-NORTH-BUCKET,620,690,bucket-truck access after debris removal

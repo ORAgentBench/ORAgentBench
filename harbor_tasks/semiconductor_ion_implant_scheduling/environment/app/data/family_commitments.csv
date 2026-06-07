@@ -1,0 +1,5 @@
+product_family,commit_min,minimum_completed_lots,penalty_per_missing_lot
+logic_alpha,2687.5,7,1095
+logic_beta,2634.0,7,960
+power_mos,2580.5,7,1500
+memory_ctrl,2687.5,7,1095

@@ -1,0 +1,4 @@
+rule_id,leg_id,priority,min_teu,description
+PS_SIN_SHA_CONTRACT,L09,contract,6,Carrier must preserve contract customer space on the congested Shanghai-bound sailing after the Singapore berth-labor slowdown.
+PS_NGB_SIN_PREMIUM,L11,premium,5,Premium electronics bookings retain a protected slot block on the NGB-SIN leg after the service bulletin.
+PS_SGN_KHH_CONTRACT,L16,contract,7,Existing contract allocation on the Vietnam-Taiwan feeder must be preserved despite the capacity cut.

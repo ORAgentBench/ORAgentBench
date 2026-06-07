@@ -1,0 +1,6 @@
+project_id,requires_project_id,rule_note
+PE_BR01,PN_N22,Underpass tie-in requires protected intersection N22.
+PE_BR02,PN_N23,East rail underpass requires the west gateway node treatment.
+PE_BR03,PN_N22,Midtown bridge west landing requires N22 treatment.
+PE_BR03,PN_N32,Midtown bridge east landing requires N32 treatment.
+PE_BR04,PN_N21,South gateway bridge requires the central-south gateway node treatment.

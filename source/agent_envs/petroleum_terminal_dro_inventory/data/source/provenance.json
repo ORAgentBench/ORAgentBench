@@ -1,0 +1,26 @@
+{
+  "hardening": "Added two realistic fueling points, two stress scenarios, depot-product shift loading capacity, and terminal-depot take-or-pay commitments.",
+  "retained_structure": [
+    "integrated petroleum product inventory and transportation planning",
+    "multi-period depot replenishment",
+    "uncertain station outbound demand",
+    "distributionally robust ambiguity over demand/disruption scenarios"
+  ],
+  "scale": {
+    "depots": 4,
+    "periods": 6,
+    "products": 3,
+    "scenarios": 16,
+    "stations": 13,
+    "terminals": 4
+  },
+  "snapshot_date": "2026-05-20",
+  "source_paper": {
+    "doi": "10.1016/j.cor.2024.106767",
+    "title": "A distributionally robust optimization model for inventory-transportation integrated optimization problem of petroleum products under uncertainty",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0305054824002399",
+    "venue": "Computers & Operations Research, Volume 170, October 2024, Article 106767"
+  },
+  "synthetic_data_policy": "Medium-size anonymized regional fuel network with non-round capacities, costs, inventories, and scenario multipliers; no proprietary PetroChina data copied.",
+  "task_id": "petroleum_terminal_dro_inventory"
+}

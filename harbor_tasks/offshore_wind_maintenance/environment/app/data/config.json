@@ -1,0 +1,6 @@
+{
+  "planning_days": 5,
+  "co_visit_setup_saving_hours": 0.5,
+  "objective_sense": "minimize",
+  "task_name": "offshore_wind_maintenance"
+}

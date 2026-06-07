@@ -1,0 +1,5 @@
+{
+  "task_name": "fiber_ring_maintenance_coloring",
+  "planning_horizon": "Friday 22:00 through Sunday 04:00",
+  "feasibility_tolerance": 1e-6
+}

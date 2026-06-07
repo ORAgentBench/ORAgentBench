@@ -1,0 +1,8 @@
+{
+  "planning_horizon_hours": 24,
+  "charging_efficiency": 0.93,
+  "minimum_session_hours": 2,
+  "session_start_cost": 18.0,
+  "site_demand_charge_per_kw": 1.75,
+  "scoring_units": "USD-like cost"
+}

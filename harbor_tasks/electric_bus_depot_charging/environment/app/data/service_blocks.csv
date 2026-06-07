@@ -1,0 +1,16 @@
+block_id,route_group,depart_hour,return_hour,energy_kwh
+BK_N1,North,5,9,70
+BK_N2,North,6,10,78
+BK_N3,North,7,10,68
+BK_N4,North,14,18,86
+BK_N5,North,15,19,80
+BK_E1,East,7,11,82
+BK_E2,East,8,12,58
+BK_E3,East,16,20,68
+BK_A1,Airport,6,11,96
+BK_A2,Airport,8,12,76
+BK_A3,Airport,15,20,88
+BK_A4,Airport,17,21,78
+BK_C1,Campus,6,9,62
+BK_C2,Campus,13,16,58
+BK_C3,Campus,16,19,65

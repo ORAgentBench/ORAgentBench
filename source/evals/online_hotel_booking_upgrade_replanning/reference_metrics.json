@@ -1,0 +1,44 @@
+{
+  "objective_sense": "maximize",
+  "steps": {
+    "initial_plan": {
+      "accepted_count": 17,
+      "best_bound": 6366.31,
+      "bound_sense": "upper",
+      "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+      "mip_gap": 0.0005,
+      "objective_sense": "maximize",
+      "poor_objective": 4774.7325,
+      "reference_objective": 6366.31,
+      "stage": "initial",
+      "time_limit_seconds": 300,
+      "visible_request_count": 24
+    },
+    "step2_replan": {
+      "accepted_count": 26,
+      "best_bound": 10279.220000000005,
+      "bound_sense": "upper",
+      "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+      "mip_gap": 0.0005,
+      "objective_sense": "maximize",
+      "poor_objective": 7709.414999999999,
+      "reference_objective": 10279.22,
+      "stage": "wave2",
+      "time_limit_seconds": 300,
+      "visible_request_count": 45
+    },
+    "step3_final_replan": {
+      "accepted_count": 39,
+      "best_bound": 15407.759999999998,
+      "bound_sense": "upper",
+      "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+      "mip_gap": 0.0005,
+      "objective_sense": "maximize",
+      "poor_objective": 11555.820000000002,
+      "reference_objective": 15407.760000000002,
+      "stage": "wave3",
+      "time_limit_seconds": 300,
+      "visible_request_count": 65
+    }
+  }
+}

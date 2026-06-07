@@ -1,0 +1,7 @@
+rotation_id,inbound_flight_id,follow_on_flight_id,same_gate_required,min_turn_minutes,note
+R001,F001,F007,1,45,long-haul aircraft continues after ground service; no tow planned
+R002,F004,F010,1,45,wide-body rotation stays with the same terminal heavy handler
+R003,F005,F011,1,40,Schengen aircraft is planned as a same-gate continuation
+R004,F006,F013,1,35,domestic aircraft continuation prefers no tow between turns
+R005,F021,F025,1,55,Late long-haul tail must remain on a sterile heavy gate
+R006,F024,F028,1,60,Late T2 wide-body rotation with no tow window

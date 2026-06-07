@@ -1,0 +1,13 @@
+period_id,aircraft_id,available,max_trips,max_fuel_liters,max_prep_hours,capacity_note
+P1,CARGO_HAWK,1,2,1600.0,4.2,Heavy-lift aircraft is released for the morning bridge window
+P1,SWIFT_MEDIC,1,2,1600.0,4.2,Light aircraft can fly two early sorties
+P1,GUARDIAN,0,0,0,0,Utility backup is still being inspected
+P2,CARGO_HAWK,1,3,1600.0,4.2,Heavy-lift aircraft has full midday access
+P2,SWIFT_MEDIC,1,3,1600.0,4.2,Light aircraft remains available
+P2,GUARDIAN,1,1,1600.0,4.2,Utility aircraft can support one main-window sortie
+P3,CARGO_HAWK,0,0,0,0,Heavy-lift aircraft stands down before evening wind cutoff
+P3,SWIFT_MEDIC,1,3,1600.0,4.2,Light aircraft supports evening coastal and valley work
+P3,GUARDIAN,1,1,1600.0,4.2,Utility backup has one evening slot
+P4,CARGO_HAWK,1,3,1600.0,4.2,Heavy aircraft returns after evening maintenance
+P4,SWIFT_MEDIC,1,3,1600.0,4.2,Light aircraft can fly two night sorties
+P4,GUARDIAN,1,1,1600.0,4.2,Utility backup can support one night sortie

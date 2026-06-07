@@ -1,0 +1,5 @@
+customer_id,product_id,dc_ids,min_horizon_share,rule_note
+C_COLUMBUS,BINDER_LOWCO2,D_DETROIT;D_INDIANAPOLIS,0.70,Columbus low-carbon contract requires audited DC chain of custody
+C_GRAND_RAPIDS,BINDER_FASTSET,D_DETROIT,1.00,Grand Rapids precast fast-set demand must be served from Detroit terminal
+C_NASHVILLE,BINDER_FASTSET,D_INDIANAPOLIS,0.55,Nashville infrastructure fast-set contract requires Indianapolis certified blending terminal
+C_DES_MOINES,BINDER_LOWCO2,D_STLOUIS;D_MINNEAPOLIS,0.65,Iowa low-carbon projects require non-Chicago certification path

@@ -1,0 +1,31 @@
+{
+  "task_name": "fuel_tanker_compartment_routing",
+  "source_type": "paper_adapted_synthetic_instance",
+  "primary_source": {
+    "title": "Modeling and solving the fuel distribution problem with unloading precedence and loading sequence considerations",
+    "authors": "Konstantinos N. Androutsopoulos and Konstantinos G. Zografos",
+    "venue": "Annals of Operations Research",
+    "published": "2023-12-26 online; 2024 volume 332",
+    "url": "https://link.springer.com/article/10.1007/s10479-023-05752-1",
+    "doi": "10.1007/s10479-023-05752-1"
+  },
+  "retained_structure": [
+    "heterogeneous fleet of multi-compartment tankers",
+    "orders with multiple liquid fuel products",
+    "unsplit station service except explicitly allowed stations",
+    "middle-rear-front unloading precedence for tank balance",
+    "terminal loading bay assignment and hose-family cleanout buffers that interact with route feasibility",
+    "multiple trips per vehicle within a daily shift",
+    "heuristic or hybrid search appropriate for a hard rich VRP"
+  ],
+  "synthetic_data_notes": "Coordinates, time windows, demands, costs, and access exceptions were synthesized around a New Jersey regional terminal to form a medium-sized public instance. Values are intentionally non-round and not copied from the paper's confidential/benchmark instances.",
+  "snapshot_date": "2026-04-16",
+  "scale": {
+    "stations": 32,
+    "orders": 51,
+    "vehicles": 11,
+    "compartments": 59,
+    "loading_slots": 18,
+    "loading_bays": 4
+  }
+}

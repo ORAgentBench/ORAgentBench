@@ -1,0 +1,69 @@
+# ORAgentBench local Harbor oracle experiment config.
+#
+# Runs the bundled Harbor oracle agent across every generated task under
+# harbor_tasks/. The companion script pre-builds oragentbench-base:py311-scip
+# before launching Harbor so task Dockerfiles reuse the shared base image.
+
+job_name: oragentbench-run-all-oracle
+jobs_dir: ORAgentBench/ORAgentBench-trajectories/oracle-jobs
+n_attempts: 1
+timeout_multiplier: 1.0
+debug: false
+n_concurrent_trials: 4
+quiet: false
+
+metrics:
+  - type: uv-script
+    kwargs:
+      script_path: ORAgentBench/metrics/per_dimension_reward.py
+
+retry:
+  max_retries: 0
+  include_exceptions: null
+  exclude_exceptions:
+    - VerifierTimeoutError
+    - AgentTimeoutError
+    - RewardFileNotFoundError
+    - RewardFileEmptyError
+    - VerifierOutputParseError
+  wait_multiplier: 1.0
+  min_wait_sec: 1
+  max_wait_sec: 60
+
+environment:
+  type: docker
+  import_path: null
+  # Generated task Dockerfiles start FROM oragentbench-base:py311-scip. Keep this
+  # false so Harbor uses Docker cache on top of the pre-built shared base image.
+  force_build: false
+  delete: true
+  override_cpus: null
+  override_memory_mb: null
+  override_storage_mb: null
+  override_gpus: null
+  kwargs: {}
+
+verifier:
+  override_timeout_sec: null
+  max_timeout_sec: null
+  disable: false
+
+agents:
+  - name: oracle
+    import_path: null
+    model_name: null
+    override_timeout_sec: null
+    override_setup_timeout_sec: null
+    max_timeout_sec: null
+    env: {}
+    # The oracle is a deterministic local reference runner; it has no
+    # WebSearch/WebFetch tool surface.
+    kwargs: {}
+
+datasets:
+  - path: ORAgentBench/harbor_tasks
+    task_names: null
+    exclude_task_names: null
+
+tasks: []
+artifacts: []

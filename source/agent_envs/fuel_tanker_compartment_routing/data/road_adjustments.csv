@@ -1,0 +1,11 @@
+from_node,to_node,extra_minutes,extra_km,reason
+DEPOT,S23,7.5,2.1,bridge queue
+DEPOT,S24,6.8,1.7,port gate queue
+S21,S22,9.2,3.4,shore traffic
+S11,S12,8.5,2.8,work zone
+S12,S13,6.1,2.0,river crossing
+S25,S26,5.7,1.6,dense curb access
+S14,S15,4.8,1.1,drawbridge timing
+S18,S19,10.4,4.2,county road detour
+S29,S30,5.4,1.8,local tank-truck detour
+S31,S32,6.6,2.2,meadowlands interchange queue

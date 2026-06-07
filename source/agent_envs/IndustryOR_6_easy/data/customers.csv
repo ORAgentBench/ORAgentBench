@@ -1,0 +1,3 @@
+customer_id,delay_penalty_multiplier
+C_DOMESTIC,1.0
+C_EXPORT,1.15

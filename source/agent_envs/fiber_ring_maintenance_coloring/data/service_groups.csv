@@ -1,0 +1,6 @@
+group_id,description,max_links_per_window
+SG_HOSPITAL,Hospital and emergency-services diverse routes,2
+SG_AIRPORT,Airport and stadium transport diverse routes,2
+SG_CLOUD,Cloud data-center redundant access,2
+SG_UNIVERSITY,University and water-plant service path,2
+SG_CORE_RING,Core metro ring continuity,2

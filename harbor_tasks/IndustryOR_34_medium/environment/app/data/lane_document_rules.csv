@@ -1,0 +1,3 @@
+lane,controlled_sku,document_sku,min_document_units_per_control_unit,business_note
+EAST,G_PREMIUM_BOARD,H_DOC_SAMPLE,0,East premium-board customs file needs physical sample cartons on the East lane
+NORTH,A_EXPORT_KIT,H_DOC_SAMPLE,0,North retail launch kits need sample cartons for receiving inspection

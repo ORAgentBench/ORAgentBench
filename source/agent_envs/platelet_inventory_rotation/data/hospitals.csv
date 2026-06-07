@@ -1,0 +1,7 @@
+hospital_id,service_line,storage_capacity_units,order_cost_per_unit,shortage_penalty_per_unit,holding_cost_per_unit_day,minimum_reserve_units
+hp01,trauma,87,600.98,2792.44,8.852,4.6
+hp02,oncology,98,625.88,2951.19,9.616,5.51
+hp03,cardiac,111,651.06,3112.42,9.655,6.06
+hp04,trauma,113,613.38,3276.13,10.405,6.97
+hp05,oncology,97,638.7,2748.53,11.171,4.6
+hp06,cardiac,108,664.3,2905.22,8.776,5.51

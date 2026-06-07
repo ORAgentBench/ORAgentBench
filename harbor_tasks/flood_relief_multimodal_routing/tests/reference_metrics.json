@@ -1,0 +1,40 @@
+{
+  "best_bound": 52.849999999999994,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 11348.077200000002,
+    "total_cost": 11348.077200000002
+  },
+  "generated_at": "2026-05-16T18:06:44.857348+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 11348.077200000002,
+  "reference_objective_source": "objective",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/flood_relief_multimodal_routing_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 52.849999999999994,
+    "evaluation": {
+      "completion_time": 642.4800000000001,
+      "delivered_shelters": 26,
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective": 11348.077200000002,
+      "risk_penalty_minutes": 33.0,
+      "route_travel_time": 151.0,
+      "total_cost": 11348.077200000002,
+      "weighted_late_penalty": 10705.597200000002,
+      "weighted_lateness": 7930.072000000001
+    },
+    "improvement_passes": 2,
+    "objective": 11348.077200000002,
+    "route_stops": 13,
+    "status": "heuristic_feasible"
+  },
+  "task_name": "flood_relief_multimodal_routing",
+  "time_limit_seconds": 300.0
+}

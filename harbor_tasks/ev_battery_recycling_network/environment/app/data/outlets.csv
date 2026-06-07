@@ -1,0 +1,9 @@
+outlet_id,outlet_type,technology,region,capacity_packs,processing_cost_lfp,processing_cost_nmc,recovered_value_lfp,recovered_value_nmc,processing_emission_lfp,processing_emission_nmc,lfp_allowed,nmc_allowed
+R01,remanufacturing,remanufacture,north,342.5,41.8,52.4,86.5,119.6,8.6,10.8,1,1
+S01,second_life,stationary_storage,central,512.7,29.2,33.7,61.4,72.2,6.4,7.1,1,1
+S02,second_life,low_voltage_storage,west,338.4,24.8,31.1,54.8,63.5,5.7,6.6,1,1
+H01,recycler,hydromet,south,618.9,37.5,48.9,32.1,68.4,12.5,15.8,1,1
+P01,recycler,pyromet,central,463.2,31.9,39.4,24.7,53.6,18.9,22.6,1,1
+D01,disposal,secure_disposal,west,176.5,44.6,51.3,0.0,0.0,9.2,10.4,1,1
+S03,second_life,behind_meter_storage,south,371.6,26.7,32.9,57.6,67.8,6.1,6.9,1,1
+H02,recycler,low_temp_hydromet,west,398.4,39.8,47.2,35.4,71.9,11.4,14.7,1,1

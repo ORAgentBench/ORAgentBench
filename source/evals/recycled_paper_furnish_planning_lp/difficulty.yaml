@@ -1,0 +1,12 @@
+task: recycled_paper_furnish_planning_lp
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 1
+  total: 7
+  level: L2
+  band: easy
+rationale: "Continuous two-stage stochastic LP for recycled-paper furnish planning with weekly first-stage fiber contracts, scenario spot purchases, machine-grade production, quality blending, inventory and shortfall recourse, environmental limits, 14 scenarios, and CVaR risk."

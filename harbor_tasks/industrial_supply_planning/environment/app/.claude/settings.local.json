@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/miniconda3/envs/or/bin/python *)",
+      "Bash(conda env *)",
+      "Bash(conda run *)"
+    ]
+  }
+}

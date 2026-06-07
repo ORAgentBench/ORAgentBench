@@ -1,0 +1,30 @@
+{
+  "created_from": [
+    {
+      "doi": "10.1016/j.cor.2024.106631",
+      "title": "Multistage adaptive distributionally robust optimization for the medical supplies distribution problem with uncertain demand in humanitarian aid",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305054824001035",
+      "venue": "Computers & Operations Research",
+      "year": 2024
+    },
+    {
+      "doi": "10.1016/j.tre.2023.103379",
+      "title": "Multi-period distributionally robust emergency medical service location model with customized ambiguity sets",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554523003678",
+      "venue": "Transportation Research Part E",
+      "year": 2024
+    }
+  ],
+  "data_policy": "synthetic fixed regional-health emergency instance calibrated to medium benchmark scale; no live or proprietary data",
+  "retained_structure": "first-stage safety stock and surge capacity decisions with scenario-period adaptive production, allocation, emergency procurement, shortage, service, equity, and distributionally robust stress scoring",
+  "scale": {
+    "clinics": 10,
+    "items": 4,
+    "periods": 5,
+    "scenarios": 8,
+    "suppliers": 4,
+    "warehouses": 6
+  },
+  "snapshot_date": "2026-05-17",
+  "task_name": "medical_supply_dro_response"
+}

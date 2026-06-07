@@ -1,0 +1,11 @@
+before_link_id,after_link_id,min_rank_gap,reason
+L12,L13,1,lab park preparation before water-plant cutover
+L15,L16,1,stadium branch test before north-pop splice
+L10,L11,1,port access test before university south cutover
+L09,L18,1,finance core isolation before stadium lateral
+L21,L28,2,Hospital water-plant telemetry must be restored before port-airport cutover
+L25,L19,1,North finance bypass inspection precedes cloud data-center cutover
+L29,L35,2,
+L31,L38,2,
+L33,L44,3,
+L36,L42,2,

@@ -1,0 +1,3 @@
+rule_id,booking_id,require_accept,max_legs,description
+MR_B126_DIRECT,B126,1,1,Medical reefer consignment B126 must travel direct because the validated battery logger is not approved for transshipment.
+MR_B127_DIRECT,B127,1,1,Medical reefer consignment B127 must travel direct under the late health-authority chain-of-custody bulletin.

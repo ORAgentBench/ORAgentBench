@@ -1,0 +1,9 @@
+region,min_sites,max_sites,min_diverse_sites,monitoring_hours_cap
+north_america,10,58,5,355.0
+western_europe,10,58,5,383.0
+eastern_europe,10,58,5,411.0
+latin_america,10,58,5,439.0
+east_asia,10,58,5,467.0
+south_asia,10,58,5,495.0
+middle_east,10,58,5,523.0
+africa,10,58,5,551.0

@@ -1,0 +1,12 @@
+patient_id,territory,acuity,infection_status,attribute_note
+p0,north,high,standard,Two-service post-discharge patient needing careful handoff.
+p1,north,high,contact_precaution,Early mobility case with contact precautions.
+p2,north,routine,standard,Short routine medication visit.
+p3,east,routine,standard,Late-start caregiver may cover this east-side visit.
+p4,east,routine,contact_precaution,Optional wound check with cleanup needs.
+p5,east,routine,standard,Optional two-service follow-up across care teams.
+p6,west,high,standard,Optional sequential service case that is difficult to fit.
+p7,west,routine,standard,Optional mobility visit near the end of the day.
+p8,west,routine,standard,Optional infusion visit with a named preferred caregiver.
+p9,north,routine,standard,Optional late general-care check.
+

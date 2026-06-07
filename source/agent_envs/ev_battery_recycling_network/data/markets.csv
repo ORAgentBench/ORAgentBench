@@ -1,0 +1,12 @@
+market_id,metro_area,region,lfp_packs,nmc_packs,damaged_lfp_share,damaged_nmc_share,traceability_score,min_audited_test_share
+M01,North Loop,north,118.7,94.4,0.18,0.14,0.81,0.00
+M02,Harbor East,north,86.3,132.5,0.16,0.20,0.77,0.00
+M03,Inland Cross,central,143.2,77.6,0.22,0.17,0.69,0.25
+M04,South Works,south,64.9,156.1,0.14,0.23,0.74,0.00
+M05,Airport Fringe,central,125.6,101.8,0.19,0.16,0.72,0.15
+M06,River Bend,west,98.1,69.3,0.24,0.21,0.66,0.35
+M07,High Desert,west,72.8,58.6,0.29,0.25,0.61,0.50
+M08,Lake County,north,111.4,83.7,0.17,0.19,0.79,0.00
+M09,Capital Fringe,central,134.6,117.9,0.15,0.18,0.76,0.10
+M10,Coastal South,south,91.7,148.2,0.20,0.24,0.70,0.30
+M11,Mountain Pass,west,82.5,74.8,0.31,0.27,0.58,0.60

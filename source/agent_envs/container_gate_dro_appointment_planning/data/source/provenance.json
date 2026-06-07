@@ -1,0 +1,49 @@
+{
+  "task": "container_gate_dro_appointment_planning",
+  "snapshot_date": "2026-04-14",
+  "source_type": "paper-adapted synthetic benchmark",
+  "primary_sources": [
+    {
+      "title": "Gate appointment design in a container terminal: A robust optimization approach",
+      "year": 2024,
+      "venue": "Transportation Research Part E: Logistics and Transportation Review",
+      "doi": "10.1016/j.tre.2024.103495",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554524000863",
+      "retained_structure": "Two-stage gate appointment planning with first-stage slot capacities and second-stage yard service plans under uncertain yard capacity."
+    },
+    {
+      "title": "Truck Appointment Scheduling: A Review of Models and Algorithms",
+      "year": 2025,
+      "venue": "Mathematics",
+      "doi": "10.3390/math13030503",
+      "url": "https://www.mdpi.com/2227-7390/13/3/503",
+      "retained_structure": "Truck appointment systems as time-slot allocation tools for balancing terminal arrivals, gate queues, and yard resources."
+    },
+    {
+      "title": "Distributionally robust chance-constrained optimization for the integrated berth allocation and quay crane assignment problem",
+      "year": 2024,
+      "venue": "Transportation Research Part B: Methodological",
+      "doi": "10.1016/j.trb.2024.102923",
+      "url": "https://ideas.repec.org/a/eee/transb/v182y2024ics019126152400047x.html",
+      "retained_structure": "Distributionally robust service-reliability perspective for port operations with uncertain arrivals and service resources."
+    }
+  ],
+  "anonymization_and_rescoping": [
+    "No proprietary terminal data is included.",
+    "Truck classes, blocks, capacities, and demand scenarios are synthetic but scaled to a moderate single-shift container terminal planning problem.",
+    "The original robust appointment idea was transformed into a distributionally robust empirical-scenario scoring task with CVaR-style tail risk.",
+    "The problem adds reefer inspection caps, hazardous-material windows, rail cutoff clearing, customs exam backlog handling, inspection-lane mix limits, shared swing-team pools, drayage exposure caps, quota ramping, and cross-trained team allocation."
+  ],
+  "public_data_generation": "data/source/generate_public_data.py",
+  "scale": {
+    "time_slots": 12,
+    "truck_classes": 9,
+    "yard_blocks": 6,
+    "scenarios": 9,
+    "scenario_demand_rows": 972,
+    "scenario_block_capacity_rows": 648,
+    "slot_class_mix_limit_rows": 6,
+    "team_pool_limit_rows": 24,
+    "scenario_service_commitment_rows": 6
+  }
+}

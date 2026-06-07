@@ -1,0 +1,8 @@
+district,min_population_coverage_share,min_enterprise_devices,min_critical_areas
+north_hills,0.38,375,1
+east_market,0.38,255,1
+civic_core,0.38,353,1
+south_industrial,0.38,336,1
+west_residential,0.38,284,1
+harbor_edge,0.38,260,1
+university,0.38,229,1

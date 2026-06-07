@@ -1,0 +1,7 @@
+stage,variable,start_week,end_week,minimum_fraction,maximum_fraction,customer_filter
+week2,ship_dc_customer,2,2,1.0,1.0,non_strategic
+week2,ship_dc_customer,3,3,0.72,1.18,non_strategic
+week2,ship_plant_dc,2,2,0.82,1.12,all
+week2,produce_regular,2,2,0.70,1.18,all
+week2,produce_overtime,2,2,0.50,1.35,all
+week2,transfer_dc,2,2,0.60,1.30,all

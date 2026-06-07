@@ -1,0 +1,16 @@
+sku_id,container_id,allowed,reason
+E_LITHIUM_PACK,C07,1,Dangerous-goods declaration is booked only on C07
+E_LITHIUM_PACK,C01,0,Dry box lacks dangerous-goods approval
+E_LITHIUM_PACK,C02,0,Dry box lacks dangerous-goods approval
+E_LITHIUM_PACK,C03,0,Dry box lacks dangerous-goods approval
+E_LITHIUM_PACK,C04,0,Dry box lacks dangerous-goods approval
+E_LITHIUM_PACK,C05,0,Reefer not certified for this dangerous-goods class
+E_LITHIUM_PACK,C06,0,Reefer not certified for this dangerous-goods class
+E_LITHIUM_PACK,C08,0,Dry box lacks dangerous-goods approval
+E_LITHIUM_PACK,C09,0,Dry box lacks dangerous-goods approval
+E_LITHIUM_PACK,C10,0,Dry box lacks dangerous-goods approval
+F_CHILLED_GEL,C05,1,Early reefer can carry chilled gel kits
+F_CHILLED_GEL,C06,1,Late reefer can carry chilled gel kits
+G_PREMIUM_BOARD,C07,0,Dangerous-goods container cannot carry premium boards in this booking
+B_MOTOR_CORE,C05,0,Heavy motor cores are excluded from reefer C05 to protect floor drains
+B_MOTOR_CORE,C06,0,Heavy motor cores are excluded from reefer C06 to protect floor drains

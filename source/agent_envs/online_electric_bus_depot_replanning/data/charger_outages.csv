@@ -1,0 +1,2 @@
+charger_id,start_min,end_min,reason
+NONE,0,0,no active outage in the initial packet

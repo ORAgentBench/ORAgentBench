@@ -1,0 +1,6 @@
+vessel_class,pilot_fuel_ratio,notes
+legacy_panamax,0.0,older drop-in engines
+scrubber_mainline,0.0,drop-in mainline ships
+lng_dual_fuel,0.035,LNG dual-fuel ships
+methanol_ready,0.03,methanol-ready ships
+ammonia_pilot,0.045,ammonia pilot-voyage ships

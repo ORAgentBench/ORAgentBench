@@ -1,0 +1,6 @@
+day,weekday,day_index,is_weekend,outpatient_desk_close_minute
+D1,Monday,1,0,1050
+D2,Tuesday,2,0,1050
+D3,Wednesday,3,0,1050
+D4,Thursday,4,0,1050
+D5,Friday,5,0,990

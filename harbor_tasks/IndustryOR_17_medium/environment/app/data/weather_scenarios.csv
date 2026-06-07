@@ -1,0 +1,5 @@
+scenario_id,scenario_probability,min_mission_probability,scenario_note
+BASELINE,0.50,0.070,Forecast holds near the planning baseline
+RIDGE_ICING,0.25,0.045,Icing suppresses ridge and valley recovery effectiveness
+COASTAL_GUST,0.15,0.038,Coastal gusts suppress coastal and harbor recovery effectiveness
+LOW_CEILING,0.10,0.040,Low ceiling suppresses urban rooftop and late night visual approaches

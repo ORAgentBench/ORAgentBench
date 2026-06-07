@@ -1,0 +1,4 @@
+mix_id,residue_family,rinse_min,description
+MIX_A,copper,24.5,orchard copper fungicide blend
+MIX_B,azole,27.0,vegetable disease control blend
+MIX_C,oil,31.5,mite and scale oil blend

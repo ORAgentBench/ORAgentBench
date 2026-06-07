@@ -1,0 +1,4 @@
+customer_id,product_id,allowed_cells,allowed_suppliers,min_certified_fraction,notes
+C_EXPORT,PROD_VI,CELL_A|CELL_C,SUB_EXPORT,0.72,Export-certified kits must mostly come from certified cells or the export-qualified subcontractor.
+C_STRATEGIC,PROD_III,CELL_B|CELL_C,SUB_PRECISION,0.78,Strategic servo orders require precision-qualified sources.
+C_DOMESTIC,PROD_II,CELL_A|CELL_D,SUB_HEAVY,0.55,Heavy domestic framework orders need certified heavy-assembly sources.

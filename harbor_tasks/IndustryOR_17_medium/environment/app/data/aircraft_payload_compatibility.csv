@@ -1,0 +1,7 @@
+aircraft_id,payload_type,compatible,compatibility_note
+CARGO_HAWK,HEAVY_REPAIR,1,Heavy-lift bay can rig heavy kits
+CARGO_HAWK,LIGHT_REPAIR,0,Reserve the heavy-lift bay for heavy kits in this response plan
+SWIFT_MEDIC,HEAVY_REPAIR,0,Light aircraft cannot safely carry heavy repair kits
+SWIFT_MEDIC,LIGHT_REPAIR,1,Primary light-kit aircraft
+GUARDIAN,HEAVY_REPAIR,1,Utility aircraft can carry heavy kits with limited sortie count
+GUARDIAN,LIGHT_REPAIR,1,Utility aircraft can carry light kits

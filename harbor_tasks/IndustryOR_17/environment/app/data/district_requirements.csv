@@ -1,0 +1,5 @@
+district_id,min_total_drops,min_active_relays,coverage_note
+D_NORTH,6,2,Northern evacuation corridor needs multiple relays
+D_COAST,5,2,Coastal district needs two active paths
+D_URBAN,4,2,Urban dispatch core needs redundant attention
+D_EAST,4,2,Eastern mutual-aid path needs coverage

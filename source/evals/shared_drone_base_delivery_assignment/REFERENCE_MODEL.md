@@ -1,0 +1,1 @@
+Use binary base-open variables, integer battery variables, and continuous assignment/unmet variables. Enforce arc eligibility, service floors, base open links, sortie, pilot-hour, and battery-slot capacity. Minimize opening, battery, flight, and unmet costs.

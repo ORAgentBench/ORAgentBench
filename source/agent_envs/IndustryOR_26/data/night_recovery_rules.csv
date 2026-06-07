@@ -1,0 +1,4 @@
+from_day,to_day,late_period_id,morning_start_periods,max_regular_staff_combined,note
+FRI,SAT,P22_24,P06_08|P08_10,35,Shared core team cannot absorb a heavy Friday close and full Saturday morning regular start
+SAT,SUN,P22_24,P06_08|P08_10,35,Weekend overnight recovery limits regular early starts after Saturday close
+SUN,MON,P22_24,P06_08|P08_10,32,Sunday close constrains Monday morning regular deployment

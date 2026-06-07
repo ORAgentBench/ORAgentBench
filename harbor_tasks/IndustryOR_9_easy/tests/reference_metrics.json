@@ -1,0 +1,34 @@
+{
+  "best_bound": 190342.0,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "profit": 190342.0
+  },
+  "generated_at": "2026-05-16T21:51:36.812679+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 190342.0,
+  "reference_objective_source": "profit",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/IndustryOR_9_easy_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 190342.0,
+    "evaluation_profit": 190342.0,
+    "mip_gap": 0.0,
+    "objective": 190342.0,
+    "objective_components": {
+      "holding": 0.0,
+      "outsourcing_cost": 0.0,
+      "production_cost": 117280.0,
+      "revenue": 307622.0,
+      "total_cost": 117280.0
+    },
+    "solution": "/private/tmp/oragentbench_reference_solutions/IndustryOR_9_easy_reference_solution.csv",
+    "status": "optimal"
+  },
+  "task_name": "IndustryOR_9_easy",
+  "time_limit_seconds": 120.0
+}

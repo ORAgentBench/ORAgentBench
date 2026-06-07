@@ -1,0 +1,40 @@
+{
+  "instance_id": "3dBPP_11",
+  "source_article": {
+    "title": "Benchmark dataset and instance generator for real-world three-dimensional bin packing problems",
+    "doi": "10.1016/j.dib.2023.109309",
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340923004286",
+    "public_data_doi": "10.17632/y258s6d939.2",
+    "public_data_url": "https://data.mendeley.com/datasets/y258s6d939/2"
+  },
+  "source_instance_note": "3dBPP_11 is one of the two smallest benchmark instances, with 38 physical cases. The instance data are transcribed from Fig. 1 of the open-access article and cross-checked against Description.txt from the Mendeley dataset.",
+  "feasibility_tolerance": 1e-6,
+  "num_bins": 2,
+  "bin_dimensions": {
+    "length": 900,
+    "width": 900,
+    "height": 900
+  },
+  "max_bin_weight": 800,
+  "center_of_mass_target": {
+    "x": 750,
+    "y": 750
+  },
+  "orientation_policy": "six_axis_aligned_rotations",
+  "support_policy": {
+    "default_min_footprint_coverage": 0.6,
+    "description": "When a case is not on the floor, most of its bottom face must have cargo underneath it when viewed from above."
+  },
+  "unloading_policy": {
+    "door_side": "positive_y",
+    "description": "The unloading door is on the high-y side of each bin. A case needed earlier must not be trapped behind a case needed later."
+  },
+  "objective": {
+    "sense": "minimize",
+    "used_bin_weight": 1000000.0,
+    "total_bin_height_weight": 1.0,
+    "average_case_top_height_weight": 1.0,
+    "center_of_mass_l1_weight": 0.01,
+    "description": "Feasible packings are ranked by used bins first, then compactness and load balance. Center-of-mass is scored as an objective term because the benchmark publishes a target point but no hard tolerance."
+  }
+}

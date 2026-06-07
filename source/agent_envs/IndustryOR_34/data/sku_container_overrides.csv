@@ -1,0 +1,51 @@
+sku_id,container_id,allowed,reason
+E_LITHIUM_PACK,C01,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C02,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C03,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C04,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C05,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C06,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C07,1,DG booking restricted to approved convoy containers
+E_LITHIUM_PACK,C08,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C09,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C10,1,DG booking restricted to approved convoy containers
+E_LITHIUM_PACK,C11,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C12,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C13,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C14,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C15,1,DG booking restricted to approved convoy containers
+E_LITHIUM_PACK,C16,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C17,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C18,0,Container lacks this DG booking approval
+E_LITHIUM_PACK,C19,1,DG booking restricted to approved convoy containers
+E_LITHIUM_PACK,C20,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C01,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C02,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C03,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C04,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C05,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C06,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C07,1,DG booking restricted to approved convoy containers
+M_BATTERY_MODULE,C08,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C09,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C10,1,DG booking restricted to approved convoy containers
+M_BATTERY_MODULE,C11,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C12,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C13,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C14,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C15,1,DG booking restricted to approved convoy containers
+M_BATTERY_MODULE,C16,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C17,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C18,0,Container lacks this DG booking approval
+M_BATTERY_MODULE,C19,1,DG booking restricted to approved convoy containers
+M_BATTERY_MODULE,C20,0,Container lacks this DG booking approval
+F_CHILLED_GEL,C05,1,Reefer telemetry and pre-cool approved
+F_CHILLED_GEL,C06,1,Reefer telemetry and pre-cool approved
+F_CHILLED_GEL,C11,1,Reefer telemetry and pre-cool approved
+F_CHILLED_GEL,C14,1,Reefer telemetry and pre-cool approved
+F_CHILLED_GEL,C18,1,Reefer telemetry and pre-cool approved
+L_MED_DEVICE,C05,1,Reefer telemetry and pre-cool approved
+L_MED_DEVICE,C06,1,Reefer telemetry and pre-cool approved
+L_MED_DEVICE,C11,1,Reefer telemetry and pre-cool approved
+L_MED_DEVICE,C14,1,Reefer telemetry and pre-cool approved
+L_MED_DEVICE,C18,1,Reefer telemetry and pre-cool approved

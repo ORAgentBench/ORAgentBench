@@ -1,0 +1,15 @@
+ingredient_id,ingredient_name,food_group,protein_source,color_group,seed_ingredient,menu_note
+CHICKEN,Roasted chicken,protein,poultry,protein,1,Original seed protein and reliable grill item
+SALMON,Baked salmon,protein,seafood,protein,1,Original seed protein with limited weekly use
+TOFU,Pressed tofu,protein,plant,protein,1,Original seed protein and vegetarian tray anchor
+LENTILS,Seasoned lentils,protein,plant,protein,0,Low-cost plant protein from expanded pantry
+EGG,Hard cooked egg,protein,egg,protein,0,Cold-prep protein useful when grill capacity is tight
+TURKEY,Lean turkey slices,protein,poultry,protein,0,High-protein cold tray option
+BROCCOLI,Steamed broccoli,vegetable,none,green,1,Original seed vegetable and green variety item
+CARROTS,Roasted carrots,vegetable,none,warm,1,Original seed vegetable and warm-color item
+SPINACH,Spinach salad,vegetable,none,green,1,Original seed vegetable handled by cold prep
+BELL_PEPPER,Bell pepper strips,vegetable,none,warm,1,Original seed vegetable for color variety
+MUSHROOMS,Sauteed mushrooms,vegetable,none,neutral,1,Original seed vegetable competing for saute capacity
+ZUCCHINI,Steamed zucchini,vegetable,none,green,0,Expanded pantry vegetable
+PEAS,Green peas,vegetable,none,green,0,Expanded pantry vegetable with higher protein
+SWEET_POTATO,Roasted sweet potato,vegetable,none,warm,0,Expanded pantry vegetable for warm-color coverage

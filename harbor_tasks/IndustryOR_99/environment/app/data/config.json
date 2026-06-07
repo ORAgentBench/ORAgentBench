@@ -1,0 +1,11 @@
+{
+  "task_name": "IndustryOR_99",
+  "objective": "maximize_worst_mission_profile_reliability",
+  "max_total_cost": 1685.0,
+  "max_total_weight_kg": 12.8,
+  "max_standby_power_w": 14.5,
+  "standby_power_fraction_per_spare": 0.35,
+  "max_total_spares": 18,
+  "max_single_supplier_spare_units": 7,
+  "feasibility_tolerance": 0.000001
+}

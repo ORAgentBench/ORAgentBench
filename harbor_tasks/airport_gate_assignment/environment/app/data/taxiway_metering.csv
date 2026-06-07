@@ -1,0 +1,11 @@
+meter_id,bank_id,gate_id,max_departures,reason
+TWY_T1_B_MIDDAY,D_MIDDAY,G_A2,1,Concourse B shoulder stands share one outbound taxiway release slot during the midday departure bank
+TWY_T1_B_MIDDAY,D_MIDDAY,G_A3,1,Concourse B shoulder stands share one outbound taxiway release slot during the midday departure bank
+TWY_T1_B_MIDDAY,D_MIDDAY,G_A4,1,Concourse B shoulder stands share one outbound taxiway release slot during the midday departure bank
+TWY_T2_D_AFTERNOON,D_AFTERNOON,G_B2,1,Terminal 2 east pier has one departure metering team during the afternoon bank
+TWY_T2_D_AFTERNOON,D_AFTERNOON,G_B3,1,Terminal 2 east pier has one departure metering team during the afternoon bank
+TWY_T2_D_AFTERNOON,D_AFTERNOON,G_B4,1,Terminal 2 east pier has one departure metering team during the afternoon bank
+TWY_T1_E_LATE,D_LATE,G_C1,2,Late E-concourse pushback queue
+TWY_T1_E_LATE,D_LATE,G_C2,2,Late E-concourse pushback queue
+TWY_T2_F_LATE,D_LATE,G_D1,2,Late F-concourse pushback queue
+TWY_T2_F_LATE,D_LATE,G_D2,2,Late F-concourse pushback queue

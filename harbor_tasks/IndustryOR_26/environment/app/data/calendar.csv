@@ -1,0 +1,8 @@
+day,day_index,day_type,is_delivery_day,is_promo_day,business_note
+MON,1,WEEKDAY,1,0,High morning delivery with normal evening traffic
+TUE,2,WEEKDAY,0,0,Ordinary weekday
+WED,3,WEEKDAY,1,0,Midweek delivery
+THU,4,WEEKDAY,0,0,Ordinary weekday
+FRI,5,FRIDAY,1,1,Delivery plus evening commuter promotion
+SAT,6,WEEKEND,0,1,Weekend promotion traffic
+SUN,7,WEEKEND,0,0,Weekend baseline

@@ -1,0 +1,12 @@
+task: autonomous_lab_courier_tsptw
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 3
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 1
+  total: 10
+  level: L3
+  band: medium
+rationale: "Single-courier TSPTW over 16 stops and directed travel times requires route sequencing with service-arrival recursion, time windows, service durations, and return-deadline feasibility, but has a compact and clear packet."

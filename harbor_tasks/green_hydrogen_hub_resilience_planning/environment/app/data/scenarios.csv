@@ -1,0 +1,7 @@
+scenario_id,probability,description,grid_price_multiplier,emission_cap_kg,driver_hours_cap
+BASE,0.28,normal renewable and demand pattern,1.0,62000,42
+EVENING_SURGE,0.16,mobility stations draw hard in the evening,1.18,98000,40
+WIND_LULL,0.15,upland wind production falls for most of the day,1.1,112000,42
+HEAT_DERATE,0.14,hot weather derates modules and lifts critical backup demand,1.3,76000,39
+PORT_ROAD_OUTAGE,0.13,hazmat corridor limits around the port constrain trailer movements,1.08,104000,32
+WATER_STRESS,0.14,water permits tighten while airport and industrial demand remain firm,1.05,85000,41

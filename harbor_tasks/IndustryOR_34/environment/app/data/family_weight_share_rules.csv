@@ -1,0 +1,4 @@
+sku_family,max_weight_share,applies_to_container_type,business_note
+heavy_core,0.62,ALL,Heavy cores and inverters may not dominate a box
+dangerous_goods,0.74,DG_DRY,DG boxes need enough inert goods or dunnage
+cold_chain,0.68,REEFER,Cold-chain goods need airflow headroom

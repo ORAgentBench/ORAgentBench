@@ -1,0 +1,6 @@
+dc_id,city,storage_capacity_tons,holding_cost_per_ton_month,inbound_throughput_tons,outbound_throughput_tons
+D_CHICAGO,Chicago IL,18000,1.10,20000,21000
+D_INDIANAPOLIS,Indianapolis IN,15000,1.00,19000,20000
+D_STLOUIS,St Louis MO,14000,0.90,18000,18000
+D_DETROIT,Detroit MI,12000,1.20,16000,17000
+D_MINNEAPOLIS,Minneapolis MN,10000,1.40,12000,13000

@@ -1,0 +1,12 @@
+task: circular_packaging_replenishment
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 1
+  total: 6
+  level: L2
+  band: easy
+rationale: "Multi-period reusable-packaging LP tracks store and wash-hub clean and dirty inventory carryover, clean shipments, dirty returns, washing, unmet demand, service floors, lane capacities, storage, and wash capacity."

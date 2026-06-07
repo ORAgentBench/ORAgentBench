@@ -1,0 +1,5 @@
+soc_min_fraction,soc_max_fraction,max_power_fraction
+0.00,0.55,1.00
+0.55,0.78,0.72
+0.78,0.90,0.48
+0.90,1.00,0.28

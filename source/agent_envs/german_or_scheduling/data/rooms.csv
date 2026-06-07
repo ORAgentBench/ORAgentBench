@@ -1,0 +1,5 @@
+room_id,room_name,service_groups,has_lap_tower,has_flex_scope,has_ultrasound,isolation_capable,anesthesia_pod_id
+OR1,Main laparoscopic room,upper_gi_hpb;colorectal;hernia_wall;endocrine;vascular_access;wound_skin;general,1,0,1,1,AN_A
+OR2,General room with endoscopy access,upper_gi_hpb;colorectal;hernia_wall;diagnostic;proctology;general,1,1,0,0,AN_B
+OR3,Short-stay mixed room,hernia_wall;diagnostic;proctology;vascular_access;wound_skin;endocrine;general,0,1,1,1,AN_A
+OR4,Flexible staffed room,upper_gi_hpb;colorectal;hernia_wall;vascular_access;wound_skin;endocrine;general,1,0,0,0,AN_C

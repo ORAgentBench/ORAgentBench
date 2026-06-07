@@ -1,0 +1,7 @@
+customer_id,region,segment,min_service_rate
+H_NORTH,north,hospital,0.96
+H_CENTRAL,central,hospital,0.95
+H_SOUTH,south,hospital,0.95
+PHARM_RETAIL,west,retail,0.91
+CLINIC_RURAL,south,rural,0.9
+MOBILE_FIELD,west,public_health,0.98

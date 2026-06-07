@@ -1,0 +1,9 @@
+route_id,description,min_renewable_energy_share,eu_ets_coverage_factor
+AE1,Asia-Europe westbound,0.175,0.62
+AE2,Asia-Europe eastbound,0.16,0.58
+TA1,Transatlantic,0.15,0.51
+MED,Mediterranean feeder,0.185,0.77
+PAC,Pacific loop,0.12,0.18
+NAM,North America shuttle,0.135,0.35
+EUR,North Europe feeder,0.205,0.95
+AFM,Africa-Med relay,0.155,0.68

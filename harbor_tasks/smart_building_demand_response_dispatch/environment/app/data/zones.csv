@@ -1,0 +1,13 @@
+zone_id,floor_group,thermal_mass_score,comfort_budget_degree_hr,rebound_factor,shed_penalty_per_kw
+zn01,lab,70.2,7.73,0.289,1.317
+zn02,office,76.49,8.47,0.289,1.503
+zn03,retail,82.88,9.22,0.31,1.695
+zn04,atrium,89.38,9.99,0.333,1.89
+zn05,lab,95.98,10,0.355,1.387
+zn06,office,73.58,10.76,0.286,1.47
+zn07,retail,76,7.77,0.308,1.658
+zn08,atrium,82.36,8.5,0.308,1.85
+zn09,lab,88.82,9.26,0.33,1.358
+zn10,office,95.39,10.03,0.352,1.55
+zn11,retail,73.12,10.05,0.284,1.621
+zn12,atrium,79.64,10.81,0.306,1.81

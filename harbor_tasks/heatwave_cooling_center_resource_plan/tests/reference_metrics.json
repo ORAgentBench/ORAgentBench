@@ -1,0 +1,28 @@
+{
+  "best_bound": 272942.04983159096,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 273011.26,
+    "total_cost": 273011.26
+  },
+  "generated_at": "2026-05-18T10:30:24.070527+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 273011.26,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/heatwave_cooling_center_resource_plan_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 272942.04983159096,
+    "evaluation_objective": 273011.26,
+    "mip_gap": 0.000253570926325321,
+    "objective": 273011.2599999999,
+    "solution": "reference_solutions/heatwave_cooling_center_resource_plan_reference_solution.csv",
+    "status": "gaplimit"
+  },
+  "task_name": "heatwave_cooling_center_resource_plan",
+  "time_limit_seconds": 300.0
+}

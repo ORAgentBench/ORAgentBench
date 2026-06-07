@@ -1,0 +1,8 @@
+previous_pattern_id,next_pattern_id,min_rest_hours,reason
+D1_SOV_CABLE,D2_SOV_CABLE,16,SOV cable spread needs overnight deck reset before another cable-capable sailing
+D2_SOV_CABLE,D3_SOV_WIDE,18,wide-area SOV route after cable lift needs extra control-room and deck reset
+D3_SOV_WIDE,D4_SOV_CABLE,18,SOV wide-area route cannot roll directly into cable transfer without reset
+D4_SOV_CABLE,D5_SOV_FULL,16,final SOV cable-capable sailing needs pre-staged deck reset
+D1_A_CENTRAL,D2_A_SOUTH,14,CTV A central-to-south reposition crosses service base and needs crew rest
+D2_A_SOUTH,D3_A_NORTH,14,CTV A south-to-north reposition needs longer overnight recovery
+D3_B_SOUTH,D4_B_SOUTH,13,CTV B repeated southern route requires extra vessel turnaround

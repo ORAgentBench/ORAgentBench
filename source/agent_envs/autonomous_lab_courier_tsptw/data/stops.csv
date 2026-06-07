@@ -1,0 +1,17 @@
+stop_id,stop_name,stop_type,earliest_min,latest_min,service_min
+HUB,Autonomous Courier Hub,depot,0.0,0.0,0.0
+LAB_A,Lab A,sample_pickup,0.0,47.9,7.5
+BIOBANK,Biobank,sample_pickup,18.3,58.8,8.2
+CLINIC_N,Clinic N,medicine_drop,33.3,82.5,10.1
+IMAGING,Imaging,sample_pickup,47.2,93.9,6.0
+PHARMACY,Pharmacy,sample_pickup,57.6,132.8,8.2
+STERILE,Sterile,medicine_drop,87.7,133.8,8.3
+WARD_E,Ward E,sample_pickup,102.2,161.0,10.3
+DIALYSIS,Dialysis,sample_pickup,117.0,175.7,6.3
+LAB_B,Lab B,medicine_drop,140.5,197.7,8.1
+URGENT,Urgent,sample_pickup,157.8,214.8,8.9
+CLINIC_W,Clinic W,sample_pickup,184.7,222.5,8.9
+GENOMICS,Genomics,medicine_drop,195.4,252.1,6.3
+TRIALS,Trials,sample_pickup,216.5,272.3,7.2
+VACCINE,Vaccine,sample_pickup,231.3,294.7,8.2
+OUTREACH,Outreach,medicine_drop,255.3,297.0,10.5

@@ -1,0 +1,15 @@
+{
+  "depot_id": "D0",
+  "truck_service_minutes_per_kg": 0.18,
+  "drone_setup_minutes": 6.0,
+  "boat_setup_minutes": 10.0,
+  "boat_unload_minutes_per_shelter": 4.0,
+  "truck_fixed_stop_minutes": 5.0,
+  "drone_capacity_kg": 18.0,
+  "drone_endurance_minutes": 58.0,
+  "boat_capacity_kg": 96.0,
+  "boat_trip_limit_minutes": 115.0,
+  "late_penalty_per_weighted_minute": 1.35,
+  "risk_penalty_minutes_per_point": 3.0,
+  "objective": "completion_time_plus_weighted_lateness"
+}

@@ -1,0 +1,5 @@
+rule_id,berth_id_a,berth_id_b,max_combined_interference_units,note
+ACI_N1,B1,B2,5.0,north rail adjacent booms cannot both work at peak spread
+ACI_C1,B2,B3,6.0,north-central crossing envelope near the power trench
+ACI_C2,B3,B4,6.0,central-south rail handoff envelope
+ACI_S1,B4,B5,5.0,south rail adjacent booms share lashing access

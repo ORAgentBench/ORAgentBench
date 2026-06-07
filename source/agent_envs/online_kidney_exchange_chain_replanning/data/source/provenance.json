@@ -1,0 +1,48 @@
+{
+  "data_synthesis": {
+    "notes": "All identifiers, clinical values, capacities, crossmatch probabilities, and event shocks are synthetic and non-round; no patient-level real data are used.",
+    "visible_edges_by_wave": {
+      "1": 68,
+      "2": 179,
+      "3": 261
+    },
+    "visible_pairs_by_wave": {
+      "1": 28,
+      "2": 43,
+      "3": 56
+    },
+    "waves": 3
+  },
+  "papers": [
+    {
+      "authors": "Dickerson, Procaccia, Sandholm",
+      "retained_structure": "online arrivals, dynamic clearing, cycles, chains, and value of non-myopic preservation",
+      "title": "Dynamic Matching via Weighted Myopia with Application to Kidney Exchange",
+      "url": "https://doi.org/10.1609/aaai.v26i1.8252",
+      "year": 2012
+    },
+    {
+      "authors": "You and Vossen",
+      "retained_structure": "dynamic stochastic matching with match failures and feasible-control policies",
+      "title": "An Approximate Dynamic Programming Approach to Dynamic Stochastic Matching",
+      "url": "https://doi.org/10.1287/ijoc.2021.0203",
+      "year": 2024
+    },
+    {
+      "authors": "Delorme et al.",
+      "retained_structure": "cycle and chain formulations, hierarchical objectives, and preprocessing emphasis",
+      "title": "New Algorithms for Hierarchical Optimization in Kidney Exchange Programs",
+      "url": "https://doi.org/10.1287/opre.2022.2374",
+      "year": 2024
+    },
+    {
+      "authors": "Riascos-Alvarez, Bodur, Aleman",
+      "retained_structure": "long-cycle/long-chain packing difficulty and decomposition motivation",
+      "title": "A Branch-and-Price Algorithm Enhanced by Decision Diagrams for the Kidney Exchange Problem",
+      "url": "https://doi.org/10.1287/msom.2022.0192",
+      "year": 2024
+    }
+  ],
+  "scenario": "Synthetic regional online kidney exchange clearing inspired by dynamic matching and kidney-exchange optimization literature.",
+  "snapshot_date": "2026-05-22"
+}

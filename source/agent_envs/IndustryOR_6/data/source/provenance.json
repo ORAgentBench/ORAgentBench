@@ -1,0 +1,13 @@
+{
+  "source": "datasets/IndustryOR_fixedV2.jsonl id=6 hard quarterly production-inventory-delay scheduling problem",
+  "seed_summary": "Three products over four quarters, no initial inventory, 150-unit ending inventory for each product, 15000 production hours per quarter, product I unavailable in quarter 2, inventory and delivery-delay cost minimization.",
+  "transformation": [
+    "Expanded four quarters to eight quarters.",
+    "Expanded three seed products to six industrial assemblies while preserving products I, II, and III as PROD_I, PROD_II, and PROD_III.",
+    "Added four contract customer segments and customer-product demand rows.",
+    "Added three production cells with eligibility, setup, batch, capacity, and maintenance rules.",
+    "Kept the seed ban that product I cannot be produced in quarter 2 via product_quarter_overrides.csv.",
+    "Added material procurement and supply, subcontracting suppliers, service rules, fulfillment windows, warehouse capacity, and product-specific terminal stock."
+  ],
+  "created_for_environment": "IndustryOR_6"
+}

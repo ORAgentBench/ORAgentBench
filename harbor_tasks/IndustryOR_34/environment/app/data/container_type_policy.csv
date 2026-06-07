@@ -1,0 +1,4 @@
+container_type,temperature_capability,dangerous_goods_policy,liner_policy,policy_note
+DRY,ambient_only,no_regulated_dg,optional,Standard dry export container
+REEFER,chilled_capable,no_regulated_dg,required_for_chilled,Active cold-chain equipment
+DG_DRY,ambient_only,approved_dg_booking,liner_required,Approved for lithium and battery bookings

@@ -1,0 +1,9 @@
+scenario_id,probability,family,oxygen_scale,antiviral_scale,ppe_scale,dialysis_scale,expedite_cap_scale
+S1,0.13,respiratory_surge,1.24,1.18,1.06,1.0,0.95
+S2,0.11,coastal_flood,1.08,1.0,1.1,1.18,0.82
+S3,0.14,winter_outage,1.16,1.05,1.02,1.12,0.88
+S4,0.12,supplier_absenteeism,1.03,1.22,1.12,1.02,0.76
+S5,0.1,bridge_failure,1.1,1.08,1.0,1.2,0.8
+S6,0.15,moderate_wave,0.98,1.03,0.96,0.98,1.0
+S7,0.13,compound_storm,1.2,1.14,1.12,1.22,0.72
+S8,0.12,heat_and_grid,1.12,0.98,1.03,1.26,0.86

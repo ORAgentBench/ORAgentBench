@@ -1,0 +1,4 @@
+fc_id,label,home_zone,fixed_dispatch_cost,pick_cost_per_min
+FC_NORTH,North dark store,Z_NORTH,38.5,0.42
+FC_CENTRAL,Central microhub,Z_CORE,34.0,0.46
+FC_SOUTH,South spoke,Z_SOUTH,31.5,0.39

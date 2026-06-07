@@ -1,0 +1,12 @@
+task: IndustryOR_26
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 3
+  total: 13
+  level: L4
+  band: medium
+rationale: "Weekly shift-template staffing task with role-skill coverage, cold-chain receiving, handoff and lead-continuity windows, cross-day night recovery, weekly role and contract bands, budget, relief-share controls, and many public rule tables."

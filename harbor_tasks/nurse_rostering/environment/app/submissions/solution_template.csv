@@ -1,0 +1,7 @@
+nurse_id,day,shift_id,skill_id
+Nurse_1,D03,Shift_7,Skill_1
+Nurse_2,D03,Shift_7,Skill_3
+Nurse_3,D03,Shift_4,Skill_2
+Nurse_1,D06,Shift_7,Skill_1
+Nurse_1,D07,A,
+Nurse_1,D08,A,

@@ -1,0 +1,3 @@
+rule_id,day_scope,period,skill_id,nurse_ids,min_members,hard,penalty,rule_note
+CHARGE_EARLY_ALL,all,Early,Skill_2,Nurse_3;Nurse_4;Nurse_5;Nurse_8;Nurse_9;Nurse_10;Nurse_11;Nurse_12;Nurse_14;Nurse_15;Nurse_16;Nurse_17;Nurse_18;Nurse_19;Nurse_20,1,0,35,Whenever the Early period is staffed at least one charge-capable nurse should be assigned to Early with Skill_2.
+CHARGE_WEEKEND_EARLY,weekend,Early,Skill_2,Nurse_3;Nurse_4;Nurse_8;Nurse_9;Nurse_14;Nurse_15;Nurse_18;Nurse_19,1,0,45,Weekend Early coverage should include at least one nurse from the weekend charge pool assigned with Skill_2 whenever the Early period is staffed.

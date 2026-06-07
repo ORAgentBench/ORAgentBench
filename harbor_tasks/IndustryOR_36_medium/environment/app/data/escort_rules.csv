@@ -1,0 +1,4 @@
+rule_id,first_customer_id,second_customer_id,same_vehicle_required,max_start_gap_minutes,description
+ER_ALPHA,C02,C01,1,120,The Alpha tower security desk releases the freight elevator to the floor-2 tenant before the floor-8 tenant.
+ER_MEDICAL,C15,C16,1,120,Medical Plaza uses one receiving nurse for the refrigerated and pharmacy handoffs.
+ER_SOUTH,C13,C17,1,130,South Mall requires the mall dock escort to clear the anchor store before the smaller retail suite.

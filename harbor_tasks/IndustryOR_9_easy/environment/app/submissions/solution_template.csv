@@ -1,0 +1,5 @@
+variable,product,channel,quantity
+production,TRUCK_CLASSIC,,0
+outsourcing,TRUCK_CLASSIC,,0
+sales,TRUCK_CLASSIC,C_BIGBOX,0
+inventory,TRUCK_CLASSIC,,0

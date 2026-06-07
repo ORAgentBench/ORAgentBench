@@ -1,0 +1,12 @@
+task: steel_scc_ladle_energy_reschedule
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 3
+  problem_understanding: 3
+  total: 18
+  level: L5
+  band: hard
+rationale: "Scenario-indexed steelmaking-continuous-casting rescheduling couples heat route sequencing, cast continuity, ladle compatibility and circulation, sequence-dependent setup, transfer and thermal windows, oxygen/energy buckets, secondary crew/lab and ladle-preheat capacities, and multi-candidate dispatch repair."

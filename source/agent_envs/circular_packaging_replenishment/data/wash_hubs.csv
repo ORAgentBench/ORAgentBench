@@ -1,0 +1,5 @@
+hub_id,hub_name,initial_clean,initial_dirty,daily_wash_capacity
+h1,Brooklyn wash hub,4431,1273,2543
+h2,Queens wash hub,4949,1473,2841
+h3,Jersey City wash hub,5467,1697,3121
+h4,Bronx wash hub,5981,1891,3423

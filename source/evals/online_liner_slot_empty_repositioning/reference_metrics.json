@@ -1,0 +1,50 @@
+{
+  "objective_sense": "maximize",
+  "steps": {
+    "initial_plan": {
+      "accepted_count": 52,
+      "best_bound": null,
+      "bound_sense": "upper",
+      "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+      "candidate_count": 10,
+      "mip_gap": 0.0005,
+      "objective_sense": "maximize",
+      "poor_objective": 6323.7959999999985,
+      "reference_objective": 9299.699999999997,
+      "rejected_count": 2,
+      "stage": "initial",
+      "time_limit_seconds": 300,
+      "visible_booking_count": 54
+    },
+    "step2_replan": {
+      "accepted_count": 84,
+      "best_bound": null,
+      "bound_sense": "upper",
+      "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+      "candidate_count": 60,
+      "mip_gap": 0.0005,
+      "objective_sense": "maximize",
+      "poor_objective": 18855.815200000005,
+      "reference_objective": 27729.140000000007,
+      "rejected_count": 4,
+      "stage": "step2",
+      "time_limit_seconds": 300,
+      "visible_booking_count": 88
+    },
+    "step3_final_replan": {
+      "accepted_count": 124,
+      "best_bound": null,
+      "bound_sense": "upper",
+      "calibration": "quality = clip(2 * (agent_objective - poor_objective) / (reference_objective - poor_objective), 0, 2) for feasible submissions",
+      "candidate_count": 90,
+      "mip_gap": 0.0005,
+      "objective_sense": "maximize",
+      "poor_objective": 37779.7052,
+      "reference_objective": 55558.38999999999,
+      "rejected_count": 4,
+      "stage": "step3",
+      "time_limit_seconds": 300,
+      "visible_booking_count": 128
+    }
+  }
+}

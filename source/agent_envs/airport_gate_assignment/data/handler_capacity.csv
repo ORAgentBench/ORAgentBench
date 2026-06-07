@@ -1,0 +1,31 @@
+handler_id,bank_id,max_turnarounds,max_widebody_turnarounds,note
+H_T1_LOCAL,D_MORNING,2,0,T1 local-handler morning crew
+H_T1_LOCAL,D_MIDDAY,2,0,T1 local-handler midday crew
+H_T1_LOCAL,D_AFTERNOON,2,0,T1 local-handler afternoon crew
+H_T1_LOCAL,D_EVENING,1,0,T1 local-handler evening crew
+H_T1_HEAVY,D_MORNING,1,1,T1 heavy-aircraft team morning limit
+H_T1_HEAVY,D_MIDDAY,1,1,T1 heavy-aircraft team midday limit
+H_T1_HEAVY,D_AFTERNOON,1,1,T1 heavy-aircraft team afternoon limit
+H_T1_HEAVY,D_EVENING,1,1,T1 heavy-aircraft team evening limit
+H_T2_LOCAL,D_MORNING,1,0,T2 local-handler morning crew
+H_T2_LOCAL,D_MIDDAY,2,0,T2 local-handler midday crew
+H_T2_LOCAL,D_AFTERNOON,1,0,T2 local-handler afternoon crew
+H_T2_LOCAL,D_EVENING,2,0,T2 local-handler evening crew
+H_T2_HEAVY,D_MORNING,1,1,T2 heavy-aircraft team morning limit
+H_T2_HEAVY,D_MIDDAY,1,1,T2 heavy-aircraft team midday limit
+H_T2_HEAVY,D_AFTERNOON,1,1,T2 heavy-aircraft team afternoon limit
+H_T2_HEAVY,D_EVENING,1,1,T2 heavy-aircraft team evening limit
+H_REMOTE_T1,D_MORNING,1,1,T1 remote stand bus-and-ramp crew
+H_REMOTE_T1,D_MIDDAY,1,1,T1 remote stand bus-and-ramp crew
+H_REMOTE_T1,D_AFTERNOON,1,1,T1 remote stand bus-and-ramp crew
+H_REMOTE_T1,D_EVENING,1,1,T1 remote stand bus-and-ramp crew
+H_REMOTE_T2,D_MORNING,1,1,T2 remote stand bus-and-ramp crew
+H_REMOTE_T2,D_MIDDAY,1,1,T2 remote stand bus-and-ramp crew
+H_REMOTE_T2,D_AFTERNOON,1,1,T2 remote stand bus-and-ramp crew
+H_REMOTE_T2,D_EVENING,1,1,T2 remote stand bus-and-ramp crew
+H_T1_LOCAL,D_LATE,2,0,T1 local-handler late bank crew
+H_T1_HEAVY,D_LATE,2,2,T1 heavy team late bank with tow coordinator
+H_T2_LOCAL,D_LATE,2,0,T2 local-handler late bank crew
+H_T2_HEAVY,D_LATE,2,2,T2 heavy team late bank with tow coordinator
+H_REMOTE_T1,D_LATE,1,0,Late T1 remote bus crew
+H_REMOTE_T2,D_LATE,1,0,Late T2 remote bus crew

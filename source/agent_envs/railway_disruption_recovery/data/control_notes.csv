@@ -1,0 +1,9 @@
+note_id,asset_id,note
+N01,G04,Bridge hold creates the main bottleneck; dispatchers often meter trains before C1.
+N02,C1,Central Cross has enough platforms for planned overtakes but can fill quickly during recovery.
+N03,RS1,The first eastbound and first westbound after recovery are usually chained.
+N04,T07,Peak passenger load; cancelling this train is politically costly.
+N05,G05,Signal reset is shorter than the bridge hold but interacts with westbound releases.
+N06,W0,West Terminal can absorb delayed trains but rolling-stock turn time still matters.
+N07,C1,The east throat at Central Cross is a known bottleneck when trains wait for the bridge hold to clear.
+N08,CR8,Reserve crew can rescue a disrupted train but starts at Central Cross after the early peak.

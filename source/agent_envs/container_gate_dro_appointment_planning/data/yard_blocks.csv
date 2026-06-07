@@ -1,0 +1,7 @@
+block_id,description,served_flow_types,base_work_units,max_extra_teams,reefer_capable,hazmat_capable,rail_adjacent
+YB_A,north_import_row,import|empty,30.8,3,1,0,0
+YB_B,south_import_row,import|empty|hazmat,28.9,3,0,1,0
+YB_C,export_stack_near_rail,export|reefer|special,27.6,4,1,0,1
+YB_D,reefer_crossdock,reefer|export,22.4,3,1,0,1
+YB_E,empty_and_oog_pad,empty|special|hazmat,21.7,2,0,1,0
+YB_F,customs_exam_pad,exam|import|hazmat|special,18.9,2,0,1,0

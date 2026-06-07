@@ -1,0 +1,7 @@
+{
+  "solver_mip_gap": 0.0005,
+  "feasibility_tolerance": 1e-6,
+  "integer_tolerance": 1e-6,
+  "relief_share_cap": 0.22,
+  "solution_columns": ["variable", "day", "template_id", "staff_count"]
+}

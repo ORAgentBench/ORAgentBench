@@ -1,0 +1,6 @@
+product_id,initial_active,cold_start_crew_units,continuation_crew_units,restart_penalty_cost,min_run_months,note
+CORE_I,1,0,0,0,2,Core tooling can continue cheaply but cold starts use technicians
+PRECISION_II,1,0,0,0,2,Precision validation favors continuous campaigns
+STERILE_III,0,0,0,0,2,Sterile campaign restarts require validation crew
+LIGHT_IV,1,0,0,0,2,Light product tooling is flexible but still consumes crew
+PREMIUM_V,0,0,0,0,2,Premium launch restarts require engineering review

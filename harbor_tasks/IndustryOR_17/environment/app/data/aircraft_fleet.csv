@@ -1,0 +1,6 @@
+aircraft_id,aircraft_name,fuel_multiplier,prep_hours_multiplier,max_total_trips,aircraft_note
+CARGO_HAWK,Cargo Hawk heavy-lift aircraft,1.0,1.1,7,Can move heavy kits but consumes crew prep
+SWIFT_MEDIC,Swift Medic light aircraft,0.86,0.9,7,Efficient light-kit aircraft
+GUARDIAN,Guardian utility aircraft,0.95,1.0,6,Flexible backup airframe
+RIDGE_MULE,Ridge Mule STOL aircraft,0.92,1.05,5,Short-runway mountain aircraft
+COASTAL_SKIMMER,Coastal Skimmer seaplane,1.05,1.0,5,Coastal and island-specialist aircraft

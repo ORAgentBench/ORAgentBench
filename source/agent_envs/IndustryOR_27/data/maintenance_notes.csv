@@ -1,0 +1,5 @@
+month,machine_id,maintenance_code,context_note
+2026-04,A1,PM_A1_Q2,Capacity impact already appears in machine_month_capacity.csv
+2026-02,A2,QUAL_A2_PRIORITY,Capacity impact already appears in machine_month_capacity.csv
+2026-03,B2,STERILE_VALIDATION,Capacity impact already appears in machine_month_capacity.csv
+2026-05,B3,AFTERMARKET_LIFT,Capacity impact already appears in machine_month_capacity.csv

@@ -1,0 +1,4 @@
+customs_window,max_used_containers,max_weight_tons,business_note
+AM,5,270,Morning gate can process five loaded containers
+PM,6,345,Afternoon gate has six truck slots
+DG,3,174,DG convoy has three supervised moves

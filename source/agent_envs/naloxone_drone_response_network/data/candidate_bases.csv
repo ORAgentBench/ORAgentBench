@@ -1,0 +1,11 @@
+base_id,name,region,x_km,y_km,fixed_cost,max_drones,kit_capacity,launch_delay_min,range_km,weather_hardened
+B01,North EMS garage,north,2.0,11.5,33500,3,118,2.4,12.5,1
+B02,Riverfront firehouse,central,5.0,8.4,29800,3,104,2.1,11.0,1
+B03,University clinic,central,8.8,9.6,36200,4,132,2.8,11.5,0
+B04,East urgent care,east,12.5,7.2,31500,3,110,2.2,10.8,1
+B05,South transfer hub,south,6.2,3.2,28100,4,126,2.6,12.0,1
+B06,West community center,west,1.4,5.4,25400,3,96,2.7,10.2,0
+B07,Airport logistics pad,south,10.6,2.1,38400,4,138,3.1,13.2,1
+B08,Harbor public safety,west,3.4,1.1,27600,2,86,2.5,9.8,1
+B09,County health annex,north,9.9,12.4,32200,3,112,2.4,11.6,1
+B10,Midtown roof pad,central,7.4,6.0,34400,4,122,1.9,10.6,0

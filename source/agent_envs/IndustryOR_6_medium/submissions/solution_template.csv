@@ -1,0 +1,10 @@
+variable,quarter,product,cell,supplier,customer,material,quantity
+regular_production,2026Q1,PROD_I,CELL_A,,,,0
+overtime_production,2026Q1,PROD_II,CELL_B,,,,0
+setup,2026Q1,PROD_I,CELL_A,,,,0
+procure_material,2026Q1,,,,,STEEL_KIT,0
+supplier_use,2026Q1,,,SUB_FAST,,,0
+subcontract,2026Q1,PROD_I,,SUB_FAST,,,0
+ship,2026Q1,PROD_I,,,C_DOMESTIC,,0
+backlog,2026Q1,PROD_I,,,C_DOMESTIC,,0
+inventory,2026Q1,PROD_I,,,,,0

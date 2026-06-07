@@ -1,0 +1,2 @@
+rule_id,max_continuous_duty_minutes,required_break_minutes,min_route_duration_minutes,break_can_be_customer_wait,description
+BRK_URBAN_01,420,30,420,1,Routes whose depot-to-depot duty exceeds seven hours need a qualifying thirty-minute waiting break before the continuous-duty threshold is reached.

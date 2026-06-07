@@ -1,0 +1,45 @@
+link_id_a,link_id_b,reason
+L01,L02,shared CoreB access
+L01,L08,ring endpoint HubA
+L01,L09,shared CoreB cross-connect
+L01,L17,north hub restoration risk
+L02,L03,shared East1 access
+L02,L09,shared CoreB conduit
+L02,L12,shared East1 cabinet
+L03,L04,hospital route adjacency
+L03,L12,shared East1 splice crew
+L03,L17,hospital protection path
+L04,L05,university route adjacency
+L04,L11,university backup path
+L04,L17,hospital service group overlap
+L05,L06,CloudDC route adjacency
+L05,L11,university south feed
+L05,L14,CloudDC and water plant bundle
+L06,L07,west hub route adjacency
+L06,L14,CloudDC access conflict
+L07,L08,airport ring adjacency
+L07,L15,west hub stadium branch
+L07,L16,west field crew conflict
+L09,L10,finance route adjacency
+L09,L18,finance cross-connect
+L10,L11,port route adjacency
+L10,L18,south access crew conflict
+L12,L13,lab park route adjacency
+L13,L14,water plant route adjacency
+L15,L16,stadium route adjacency
+L15,L18,stadium finance lateral
+L16,L17,north pop route adjacency
+L16,L18,stadium shared access
+L19,L23,Cloud data-center diverse paths cannot both be opened
+L20,L28,Airport apron telemetry must retain one path
+L21,L27,Hospital/university emergency feed shares a field splice crew
+L24,L25,North core ring must keep one finance path alive
+L22,L28,South port pair shares one marine crossing permit
+L29,L34,
+L30,L35,
+L31,L38,
+L32,L41,
+L33,L44,
+L36,L40,
+L37,L42,
+L39,L43,

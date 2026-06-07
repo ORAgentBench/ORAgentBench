@@ -1,0 +1,12 @@
+task: fiber_ring_maintenance_coloring
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 1
+  data_scale: 1
+  problem_understanding: 1
+  total: 7
+  level: L2
+  band: easy
+rationale: "Small graph-coloring-style maintenance assignment over 44 links and 12 windows with conflicts, cutsets, district resources, precedence, specialist limits, and rolling service limits; it is constraint-rich but still a direct compact MIP in the easy band."

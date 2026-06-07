@@ -1,0 +1,79 @@
+{
+  "best_bound": 129676.65057142841,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 129676.65057142857
+  },
+  "generated_at": "2026-05-17T10:25:13.428388+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 129676.65057142857,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/synchromodal_freight_recovery_reference_solution.json",
+  "solver_summary": {
+    "base_path_counts": {
+      "O01": 12,
+      "O02": 16,
+      "O03": 12,
+      "O04": 2,
+      "O05": 4,
+      "O06": 1,
+      "O07": 1,
+      "O08": 4,
+      "O09": 1,
+      "O10": 8,
+      "O11": 10,
+      "O12": 2,
+      "O13": 2,
+      "O14": 2,
+      "O15": 3,
+      "O16": 4,
+      "O17": 1,
+      "O18": 1
+    },
+    "best_bound": 129676.65057142841,
+    "evaluation": {
+      "accepted_orders": 16,
+      "cvar_cost": 56099.40238095237,
+      "error_count": 0,
+      "errors": [],
+      "expected_scenario_cost": 46108.87766666667,
+      "feasible": true,
+      "first_stage_cost": 62250.0,
+      "objective": 129676.65057142857,
+      "rejected_orders": 2,
+      "scenario_costs": {
+        "S01": 40209.9,
+        "S02": 41630.73333333333,
+        "S03": 50605.26666666666,
+        "S04": 51325.36666666666,
+        "S05": 41438.3,
+        "S06": 42292.5,
+        "S07": 68574.56666666665,
+        "S08": 43656.9
+      },
+      "scenario_emissions": {
+        "S01": 14255.0,
+        "S02": 14130.0,
+        "S03": 20220.0,
+        "S04": 17390.0,
+        "S05": 12235.0,
+        "S06": 14275.0,
+        "S07": 26805.0,
+        "S08": 14155.0
+      }
+    },
+    "gap": 0.0,
+    "objective": 129676.65057142841,
+    "output": "reference_solutions/synchromodal_freight_recovery_reference_solution.json",
+    "scenario_path_count_max": 15,
+    "scenario_path_count_min": 0,
+    "status": "optimal"
+  },
+  "task_name": "synchromodal_freight_recovery",
+  "time_limit_seconds": 300.0
+}

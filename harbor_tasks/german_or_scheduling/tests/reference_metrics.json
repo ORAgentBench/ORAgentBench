@@ -1,0 +1,54 @@
+{
+  "best_bound": 17112.71547220195,
+  "best_bound_source": "bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "score": 21051.945
+  },
+  "generated_at": "2026-05-16T15:04:51.893064+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 21051.945,
+  "reference_objective_source": "score",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/german_or_scheduling_reference_solution.csv",
+  "solver_summary": {
+    "bound": 17112.71547220195,
+    "evaluation": {
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective_terms": {
+        "avoidable_room_gap": 545.12,
+        "early_placement": 630.0,
+        "late_first_case": 585.0,
+        "overtime": 7221.6,
+        "overtime_risk": 2805.225,
+        "postponement": 5625.0,
+        "preferred_room_miss": 320.0,
+        "target_lateness": 2550.0,
+        "team_room_switching": 770.0
+      },
+      "postponed_cases": 3,
+      "scheduled_cases": 63,
+      "scheduled_required_cases": 61,
+      "score": 21051.945,
+      "total_room_minutes": 8437.7
+    },
+    "mip_gap": 0.2271474409840032,
+    "model_size": {
+      "binary_variables": 12585,
+      "constraints": 91446,
+      "variables": 12585
+    },
+    "objective": 20999.824999999983,
+    "postponed_cases": 3,
+    "selected_options": 63,
+    "solution_path": "/private/tmp/oragentbench_reference_solutions/german_or_scheduling_reference_solution.csv",
+    "status": 9
+  },
+  "task_name": "german_or_scheduling",
+  "time_limit_seconds": 900.0
+}

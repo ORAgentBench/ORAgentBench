@@ -1,0 +1,12 @@
+{
+  "boundary_epsilon_cm": 1e-06,
+  "coupon_panel_inspection_minutes": 6.0,
+  "inspection_congestion_penalty_per_min": 2.4,
+  "objective": "minimize total weighted lateness, energy cost, setup exposure, out-time risk, and post-cure inspection congestion penalty",
+  "out_time_risk_penalty_per_min": 3.8,
+  "out_time_risk_threshold_fraction": 0.74,
+  "planning_horizon_min": 5760,
+  "setup_penalty_per_min": 1.15,
+  "tardiness_penalty_scale": 9.0,
+  "time_unit": "minutes from Monday 06:00"
+}

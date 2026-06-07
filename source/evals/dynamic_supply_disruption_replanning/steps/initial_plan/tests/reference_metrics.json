@@ -1,0 +1,8 @@
+{
+  "stage": "initial",
+  "objective_sense": "minimize",
+  "reference_objective": 1617777.859551215,
+  "poor_objective": 1941333.431461458,
+  "quality_formula": "feasible: quality = clip(2 * (poor_objective - objective) / (poor_objective - reference_objective), 0, 2); infeasible: quality = 0; scalar reward = (feasibility + quality) / 3",
+  "notes": "Reference objective is the validated Harbor oracle initial-plan cost; poor_objective is 20 percent above reference."
+}

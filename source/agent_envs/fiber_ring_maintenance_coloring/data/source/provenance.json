@@ -1,0 +1,18 @@
+{
+  "source": {
+    "title": "Constructing Industrial-Scale Optimization Modeling Benchmark",
+    "url": "https://arxiv.org/pdf/2602.10450",
+    "year": 2026,
+    "miplib_basis": "MIPLIB 2017 graph coloring / chromatic index instances, especially the chromaticindex* family listed in the augmented taxonomy"
+  },
+  "adaptation": {
+    "retained_structure": [
+      "assign each graph edge-like maintenance job to one color-like outage window",
+      "forbid same-color assignments for conflicting job pairs",
+      "activate used colors/windows and penalize their use"
+    ],
+    "scenario_shift": "Converted from abstract graph coloring / chromatic-index benchmark structure into metro fiber-ring maintenance scheduling.",
+    "synthesized_data": "All node labels, windows, costs, capacities, conflicts, service groups, and precedence rows are synthetic and fixed for benchmark use.",
+    "scale_reduction": "18 maintenance links, 7 candidate windows, 31 explicit conflict pairs, 5 customer service groups, and 4 temporal dependencies."
+  }
+}

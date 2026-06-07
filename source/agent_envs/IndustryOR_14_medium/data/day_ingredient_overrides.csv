@@ -1,0 +1,6 @@
+day,ingredient_id,allowed,max_units,min_units_if_used,note
+WED,SALMON,0,0,0,School outreach avoids seafood allergens
+THU,EGG,1,1,1,Cold prep staff limits egg handling
+MON,TURKEY,1,2,1,Limited sliced turkey delivery
+FRI,SALMON,1,2,1,Premium seafood option available for family pickup
+TUE,MUSHROOMS,1,1,1,Saute station shares pans with tofu prep

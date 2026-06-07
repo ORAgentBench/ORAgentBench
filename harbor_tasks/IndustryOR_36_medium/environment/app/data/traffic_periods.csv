@@ -1,0 +1,6 @@
+period_id,start_minute,end_minute,description
+P0_EARLY,0,180,Early receiving period with light traffic
+P1_SCHOOL_AM,180,360,School and commuter traffic near retail and clinic corridors
+P2_MIDDAY_LOCKDOWN,360,540,Midday civic-event controls and curb restrictions
+P3_AFTERNOON,540,720,Afternoon commercial traffic with core access delays
+P4_LATE_CBD,720,1236,Late CBD security and tower access restrictions

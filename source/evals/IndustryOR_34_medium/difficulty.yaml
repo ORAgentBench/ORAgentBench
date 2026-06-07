@@ -1,0 +1,12 @@
+task: IndustryOR_34_medium
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 3
+  total: 15
+  level: L4
+  band: medium
+rationale: "Container loading and dock-scheduling instance with 13 SKUs, 18 containers, slot/resource assignment, lane and wave commitments, split, compatibility, lane-balance, and SKU sequence rules, calibrated at the top of medium."

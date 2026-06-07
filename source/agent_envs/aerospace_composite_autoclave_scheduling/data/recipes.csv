@@ -1,0 +1,6 @@
+recipe_id,resin_family,cure_min,load_fixed_min,load_per_part_min,unload_min,energy_multiplier,thermal_group
+R_FAST_EPOXY,EPOXY,310,34,8.7,24,0.94,fast_epoxy
+R_STD_EPOXY,EPOXY,420,38,9.4,28,1.0,std_epoxy
+R_BMI_HIGH,BMI,535,44,10.8,31,1.18,high_temp
+R_RADOME_LOW,PHENOLIC,365,36,9.1,27,0.89,radome_low
+R_TOUGHENED,TOUGH_EPOXY,475,41,10.2,30,1.08,toughened

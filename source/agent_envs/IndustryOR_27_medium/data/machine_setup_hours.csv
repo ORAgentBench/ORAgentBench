@@ -1,0 +1,13 @@
+stage,machine_id,product_id,setup_hours,note
+A,A1,CORE_I,3.0,Core setup consumes A1 technician time when active
+A,A1,LIGHT_IV,2.5,Light variant setup consumes A1 tooling time when active
+A,A2,PRECISION_II,4.0,Precision setup consumes A2 validation time when active
+A,A2,STERILE_III,5.0,Sterile setup consumes validated A2 preparation time when active
+A,A2,PREMIUM_V,4.5,Premium setup consumes A2 validation time when active
+B,B1,CORE_I,2.5,Core finishing setup on B1
+B,B1,LIGHT_IV,2.0,Light finishing setup on B1
+B,B2,PRECISION_II,3.5,Precision finishing setup on B2
+B,B2,STERILE_III,5.5,Sterile finishing setup on B2
+B,B2,PREMIUM_V,4.0,Premium finishing setup on B2
+B,B3,LIGHT_IV,2.5,Secondary light setup on B3
+B,B3,PREMIUM_V,3.0,Secondary premium setup on B3

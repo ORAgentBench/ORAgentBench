@@ -1,0 +1,12 @@
+task: IndustryOR_14
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 3
+  total: 12
+  level: L4
+  band: medium
+rationale: "Five-day integer menu planning couples prep timing, carryover inventory, station openings, allergen buffers, supplier contracts, receiving windows, and dock capacity; the burden is rich modeling rather than advanced search."

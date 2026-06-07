@@ -1,0 +1,23 @@
+{
+  "planning_budget": 112000,
+  "max_open_shelters": 4,
+  "max_active_corridors": 5,
+  "min_backup_power_shelters": 2,
+  "minutes_per_distance_unit": 1.8,
+  "base_intersection_delay_min": 3.0,
+  "load_time_per_person_min": 0.25,
+  "unload_time_per_person_min": 0.12,
+  "wheelchair_extra_board_min": 2.0,
+  "late_pickup_penalty_per_person_min": 3.0,
+  "unserved_penalty_per_person": 7200,
+  "shelter_in_place_penalty_per_person": 2600,
+  "wheelchair_unserved_multiplier": 1.8,
+  "pet_unserved_multiplier": 0.18,
+  "smoke_exposure_cost_per_person": 24.0,
+  "tail_risk_alpha": 0.8,
+  "tail_risk_weight": 0.35,
+  "fairness_gap": 0.20,
+  "medical_backup_required": true,
+  "quantity_tolerance": 0.000001,
+  "recommended_solve_time_limit_seconds": 300
+}

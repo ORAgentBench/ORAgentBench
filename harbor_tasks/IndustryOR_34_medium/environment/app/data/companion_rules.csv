@@ -1,0 +1,2 @@
+trigger_sku,companion_sku,min_companion_per_trigger,scope,business_note
+A_EXPORT_KIT,C_CUSHION_INSERT,1.0,per_container,Every A export kit loaded in a container needs at least one C cushion insert in that same container

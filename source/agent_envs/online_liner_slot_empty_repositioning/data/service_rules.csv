@@ -1,0 +1,4 @@
+rule_id,priority,min_accept_rate
+R_contract,contract,0.82
+R_premium,premium,0.68
+R_spot,spot,0.22

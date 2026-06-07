@@ -1,0 +1,5 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "shortfall_penalty_per_m3": 18.0,
+  "solver_mip_gap": 0.0005
+}

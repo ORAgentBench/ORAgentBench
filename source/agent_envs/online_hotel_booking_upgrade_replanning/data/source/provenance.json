@@ -1,0 +1,32 @@
+{
+  "task": "online_hotel_booking_upgrade_replanning",
+  "source_basis": [
+    {
+      "title": "Application of online booking data to hotel revenue management",
+      "authors": "Taiga Saito, Akihiko Takahashi, Noriaki Koide, Yu Ichifuji",
+      "venue": "International Journal of Information Management 46, 2019",
+      "doi": "10.1016/j.ijinfomgt.2018.11.002",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2018.11.002",
+      "retained_structure": "online hotel booking data, revenue-management controls, overbooking and capacity decisions for booking systems"
+    },
+    {
+      "title": "Decomposition methods for dynamic room allocation in hotel revenue management",
+      "authors": "Nilay Aydin and Ilker Birbil",
+      "venue": "European Journal of Operational Research 271(1), 2018",
+      "doi": "10.1016/j.ejor.2018.05.027",
+      "url": "https://doi.org/10.1016/j.ejor.2018.05.027",
+      "retained_structure": "dynamic room allocation, advance bookings, length-of-stay room-capacity network, decomposition motivation"
+    },
+    {
+      "title": "Hotel revenue management: Benefits of simultaneous overbooking and allocation problem formulation in price optimization",
+      "authors": "Ye, Lu and Li",
+      "venue": "Computers & Industrial Engineering 137, 2019",
+      "doi": "10.1016/j.cie.2019.106073",
+      "url": "https://doi.org/10.1016/j.cie.2019.106073",
+      "retained_structure": "hotel reservation-system functionality, capacity allocation, market segments, overbooking and repeated optimization context"
+    }
+  ],
+  "data_generation": "Synthetic midscale city hotel instance with 65 booking requests revealed over three online waves, seven stay nights, three room classes, channel policies, accessibility rooms, breakfast and housekeeping capacities, and a late maintenance capacity update.",
+  "snapshot_date": "2026-05-20",
+  "anonymization": "All bookings, prices, capacities, and hotel identifiers are synthetic and non-proprietary."
+}

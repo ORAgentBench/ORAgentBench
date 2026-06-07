@@ -1,0 +1,11 @@
+service_id,kit_id,cleanup_after_contact,require_same_location_lunch_allowed,service_note
+s0,,10,yes,General assessment.
+s1,,10,yes,Routine short nursing task.
+s2,med_pouch,10,yes,Medication service using the shared medication pouch.
+s3,wound_kit,20,no,Wound care requires a cleanup buffer after contact-precaution patients.
+s4,infusion_pump,15,no,Infusion service uses the portable pump.
+s5,telemetry_kit,10,yes,Telemetry setup uses the shared monitoring kit.
+s6,lift_assist,15,no,Mobility support uses the lift-assist kit and may trigger depot restock after contact-precaution use.
+s7,,10,yes,General therapy support.
+s8,telemetry_kit,10,yes,Advanced telemetry service.
+s9,wound_kit,20,no,Wound check uses the wound-care kit and may trigger depot restock after contact-precaution use.

@@ -1,0 +1,13 @@
+basin_id,district,asset_class,capacity_ml,initial_storage_ml,target_final_storage_ml,flood_damage_cost_per_ml,pollution_cost_per_ml,critical_asset,combined_sewer
+B01,north,hospital,91.7,44.6,41.3,1667.5,54.8,1,1
+B02,north,old_town,78.4,37.9,33.5,1438.2,49.1,1,1
+B03,north,rail_yard,85.6,31.4,29.6,964.7,35.6,0,1
+B04,central,cbd,104.3,55.7,43.8,1812.4,42.7,1,1
+B05,central,museum,73.5,34.2,30.4,1088.6,37.4,0,1
+B06,central,market,82.6,40.8,35.2,1264.9,44.6,0,1
+B07,south,substation,88.5,45.8,36.3,1718.3,52.9,1,1
+B08,south,port_access,95.4,39.7,37.5,1486.6,29.8,1,0
+B09,south,residential,70.8,30.5,28.2,991.7,36.4,0,1
+B10,east,airport_link,90.9,38.6,34.7,1337.1,28.7,1,0
+B11,east,university,75.3,33.2,30.6,1012.8,33.6,0,1
+B12,east,wetland_buffer,121.6,62.4,58.3,626.5,18.3,0,0

@@ -1,0 +1,1 @@
+The reference solver uses block-hint construction, frozen-plan carryover, SOC-triggered depot charging insertion, and charger availability repair. It is intentionally heuristic because the public task is an online mixed vehicle-energy scheduling problem under a short solve budget.

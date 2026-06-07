@@ -1,0 +1,4 @@
+row_type,site_id,content_id,demand_id,value
+cache,edge01,ct001,,1
+serve,edge01,,dm001,12.5
+origin,,,dm001,0

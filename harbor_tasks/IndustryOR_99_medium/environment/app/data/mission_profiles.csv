@@ -1,0 +1,4 @@
+profile_id,description,min_system_reliability
+HOT_START,Cold-spare activation during a high-temperature cabinet restart,0.690
+VIBRATION_RUN,Continuous operation during vibration-heavy field service,0.680
+HUMID_STANDBY,Extended humid standby before a remote restart,0.680

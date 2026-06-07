@@ -1,0 +1,33 @@
+{
+  "data_generation": "Synthetic constellation, imaging requests, contact windows, thermal limits, scenario cloud masks, ingest limits, and station outages; no live API or proprietary orbital data is required.",
+  "primary_sources": [
+    {
+      "retained_structure": "Earth-observation request scheduling, onboard memory, and downlink transfer windows.",
+      "title": "Scheduling of Earth observing satellites using distributed constraint optimization",
+      "url": "https://link.springer.com/article/10.1007/s10951-024-00816-x",
+      "year": 2024
+    },
+    {
+      "retained_structure": "coupled observation, data transmission, energy, and storage constraints for agile satellites.",
+      "title": "Reasoning-Based Scheduling Method for Agile Earth Observation Satellite with Multi-Subsystem Coupling",
+      "url": "https://doi.org/10.3390/rs15061577",
+      "year": 2023
+    },
+    {
+      "retained_structure": "cloud uncertainty, stochastic value of observations, and heuristic search motivation.",
+      "title": "Monte Carlo Tree Search Satellite Scheduling Under Cloud Cover Uncertainty",
+      "url": "https://arxiv.org/abs/2405.20951",
+      "year": 2024
+    },
+    {
+      "retained_structure": "integrated observation and download planning with memory constraints.",
+      "title": "Optimal Integrated Scheduling of Observation and Download Tasks for Multiple Satellites with Memory Constraints",
+      "url": "https://pure.kaist.ac.kr/en/publications/optimal-integrated-scheduling-of-observation-and-download-tasks-f",
+      "year": 2024
+    }
+  ],
+  "scale_reduction": "5 satellites, 4 ground stations, 48 disaster imagery requests, 144 observation windows, 65 downlink contacts, 576 region ingest rows, 24 ten-minute slots, and 4 disruption scenarios.",
+  "snapshot_date": "2026-05-17",
+  "source_type": "recent Earth-observation satellite scheduling literature plus fixed synthetic disaster-response instance",
+  "task_name": "satellite_disaster_response_downlink"
+}

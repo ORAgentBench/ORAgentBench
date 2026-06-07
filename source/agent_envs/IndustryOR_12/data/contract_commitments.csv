@@ -1,0 +1,6 @@
+contract_id,start_month,end_month,channel_id,product_id,min_exact_fulfillment_units,contract_note
+Q1_MEDICAL_SMALL,2026-01,2026-03,C_MEDICAL,CTR_1500_ROUND,260,lab kits require exact 1500 ml cups through Q1
+Q2_FOOD_6000,2026-04,2026-06,C_FOOD_SERVICE,CTR_6000_SQUARE,780,catering program prints lids for the exact 6000 ml footprint
+Q3_INDUSTRIAL_12000,2026-07,2026-09,C_INDUSTRIAL,CTR_12000_DRUM,260,industrial drum contract has shelf fixture constraints
+SUMMER_RETAIL_2500,2026-05,2026-08,C_RETAIL,CTR_2500_RECT,760,retail shelf planogram needs exact 2500 ml tubs
+Q3_EXPORT_24000,2026-07,2026-09,C_INDUSTRIAL,CTR_24000_STACK,330,export tote customer accepts only the stackable 24000 ml format

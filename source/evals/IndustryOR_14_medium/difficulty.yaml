@@ -1,0 +1,12 @@
+task: IndustryOR_14_medium
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 11
+  level: L3
+  band: medium
+rationale: "Five-day menu, prep, carryover, sourcing, sanitation, and day-profile planning task with interacting public rule tables but still a direct integer model."

@@ -1,0 +1,11 @@
+sku_id,wave,min_units,max_units,business_note
+A_EXPORT_KIT,W1,45,,Launch kits needed for the early retail sailing
+B_MOTOR_CORE,W1,30,,Repair center needs early motor cores
+F_CHILLED_GEL,W1,40,,Cold-chain gel kits are tied to the first booking
+G_PREMIUM_BOARD,W1,20,,Premium boards must accompany the first eastbound customs file
+E_LITHIUM_PACK,W1,0,0,Dangerous-goods paperwork clears only in the second wave
+I_WARRANTY_KIT,W1,18,,Half of warranty kits must sail in early wave
+J_RETURN_LABEL,W2,14,,Return labels released after late customs approval
+K_SOLAR_INVERTER,W1,14,,QA sample must sail early
+L_COLD_SENSOR,W1,30,,Cold-chain sensor cartons must leave in first wave
+M_DG_LABEL_KIT,W2,14,,DG labels travel with second-wave DG convoy

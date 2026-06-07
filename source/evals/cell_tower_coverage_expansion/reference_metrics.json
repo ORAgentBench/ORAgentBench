@@ -1,0 +1,39 @@
+{
+  "best_bound": 197691.3335364,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 197691.3335363999,
+    "profit": 197691.3335363999,
+    "score": 197691.3335363999
+  },
+  "generated_at": "2026-05-24T04:37:08.343353+00:00",
+  "mip_gap": 0.0,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 197691.3335363999,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/cell_tower_coverage_expansion_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 197691.3335364,
+    "evaluation": {
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective": 197691.3335363999,
+      "objective_sense": "maximize",
+      "profit": 197691.3335363999,
+      "score": 197691.3335363999
+    },
+    "evaluation_profit": 197691.3335363999,
+    "mip_gap": 0.0,
+    "objective": 197691.3335364,
+    "served_areas": 35,
+    "solution": "reference_solutions/cell_tower_coverage_expansion_reference_solution.csv",
+    "status": "optimal"
+  },
+  "task_name": "cell_tower_coverage_expansion",
+  "time_limit_seconds": 600.0
+}

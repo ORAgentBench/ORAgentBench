@@ -1,0 +1,53 @@
+schema_version = "1.1"
+artifacts = ["/app/submissions", "/app/state", "/app/data/current_week.json", "/app/EVENT_NOTICE.md"]
+multi_step_reward_strategy = "mean"
+
+[task]
+name = "oragentbench/dynamic_supply_disruption_replanning"
+description = "Dynamic Supply Disruption Replanning"
+keywords = ["operations-research", "optimization", "pyscipopt", "scip", "multi-step", "dynamic-replanning"]
+
+[metadata]
+benchmark = "ORAgentBench"
+source_public_env = "source/agent_envs/dynamic_supply_disruption_replanning"
+source_hidden_eval = "source/evals/dynamic_supply_disruption_replanning/scripts/evaluate_solution.py"
+base_image = "oragentbench-base:py311-scip"
+requires_gurobi = false
+solution_artifacts = ["submissions/initial_plan.csv", "submissions/step2_replan.csv", "submissions/step3_replan.csv"]
+
+[environment]
+skills_dir = "/skills"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+gpus = 0
+allow_internet = true
+workdir = "/app"
+
+[solution]
+env = { ORCLAW_SOLVE_TIME_LIMIT_SECONDS = "300", ORCLAW_SCIP_GAP = "0.0005" }
+
+[[steps]]
+name = "initial_plan"
+min_reward = 0.3
+[steps.agent]
+timeout_sec = 2700.0
+[steps.verifier]
+timeout_sec = 360.0
+
+[[steps]]
+name = "step2_disruption_replan"
+min_reward = 0.3
+[steps.agent]
+timeout_sec = 900.0
+[steps.verifier]
+timeout_sec = 360.0
+
+[[steps]]
+name = "step3_priority_replan"
+[steps.agent]
+timeout_sec = 900.0
+[steps.verifier]
+timeout_sec = 360.0

@@ -1,0 +1,11 @@
+relay_id,forecast_ceiling_m,wind_gust_kph,icing_risk,context_note
+R_NORTH_PASS,700,32,low,Weather context only
+R_PINE_CREEK,730,38,medium,Weather context only
+R_ALPINE_FIRE,760,44,high,Weather context only
+R_COAST_LINK,790,50,low,Weather context only
+R_HARBOR_EDGE,820,56,medium,Weather context only
+R_ISLAND_VIEW,850,32,high,Weather context only
+R_URBAN_CORE,880,38,low,Weather context only
+R_RIVER_GATE,910,44,medium,Weather context only
+R_EAST_PLATEAU,940,50,high,Weather context only
+R_CANYON_BEND,970,56,low,Weather context only

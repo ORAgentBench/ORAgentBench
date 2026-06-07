@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "caregiver_id": "c4",
+      "locations": [
+        {
+          "patient": "p1",
+          "service": "s6",
+          "arrival_time": 210,
+          "departure_time": 255
+        },
+        {
+          "patient": "d0",
+          "service": "kit_restock:lift_assist",
+          "arrival_time": 271,
+          "departure_time": 281
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+payload_type,staging_supplier,lead_time_hours,repack_buffer_units,context_note
+HEAVY_REPAIR,Northwest Field Depot,18,2,Context only
+LIGHT_REPAIR,Cascadia Mobile Stores,12,3,Context only
+MICRO_RELAY,Mutual Aid Cache,10,2,Context only

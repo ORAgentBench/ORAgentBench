@@ -1,0 +1,6 @@
+test_id,site_name,region,fixed_cost,fixed_emission_kg,capacity_packs,min_throughput_if_open,test_cost_per_pack,test_emission_kg_per_pack,audit_upgrade,reman_certified
+T01,North Lab,north,51200,4120.0,628.5,165.0,15.7,2.85,1,1
+T02,Port Diagnostics,north,44300,3670.0,506.9,140.0,14.6,3.10,0,1
+T03,Central Trace,central,48650,3895.0,474.8,132.0,16.2,2.62,1,1
+T04,South Scan,south,39880,3340.0,428.6,118.0,13.9,3.38,0,0
+T05,Western Audit Lab,west,46270,3585.0,584.3,126.0,15.1,2.94,1,0

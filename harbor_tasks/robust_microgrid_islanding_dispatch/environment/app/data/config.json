@@ -1,0 +1,18 @@
+{
+  "planning_hours": 24,
+  "tail_risk_alpha": 0.75,
+  "tail_risk_weight": 0.35,
+  "renewable_curtailment_cost_per_kwh": 4.0,
+  "load_shed_penalty_per_kwh": 2500.0,
+  "grid_forming_storage_reserve_fraction": 0.35,
+  "island_min_synchronous_reserve_kw": 420.0,
+  "island_min_inertia_score": 6.5,
+  "max_consecutive_dr_hours": 2,
+  "max_daily_dr_kwh": 1450.0,
+  "scenario_emissions_cap_kg": 18500.0,
+  "initial_commitment": {
+    "G1": 1,
+    "G2": 0,
+    "G3": 0
+  }
+}

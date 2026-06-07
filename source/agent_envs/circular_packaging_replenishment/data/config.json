@@ -1,0 +1,9 @@
+{
+  "clean_inventory_holding_cost": 0.045,
+  "dirty_inventory_holding_cost": 0.018,
+  "feasibility_tolerance": 1e-05,
+  "hub_inventory_holding_cost": 0.025,
+  "lost_order_penalty": 14.5,
+  "solver_mip_gap": 0.0005,
+  "wash_cost_per_pack": 0.16
+}

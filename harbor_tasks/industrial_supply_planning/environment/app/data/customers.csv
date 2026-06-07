@@ -1,0 +1,10 @@
+customer_id,city,segment,shortage_penalty_per_ton
+C_MILWAUKEE,Milwaukee WI,ready_mix,245
+C_COLUMBUS,Columbus OH,precast,235
+C_KANSAS_CITY,Kansas City MO,ready_mix,240
+C_NASHVILLE,Nashville TN,infrastructure,260
+C_CINCINNATI,Cincinnati OH,ready_mix,230
+C_GREEN_BAY,Green Bay WI,bagged_product,225
+C_GRAND_RAPIDS,Grand Rapids MI,precast,235
+C_DES_MOINES,Des Moines IA,infrastructure,250
+

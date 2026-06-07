@@ -1,0 +1,6 @@
+product_id,initial_inventory,max_ending_inventory,final_min_inventory,holding_cost_per_unit_month,note
+CORE_I,120,620,260,1.15,General component safety stock for July service
+PRECISION_II,420,760,190,1.65,Precision buffer for validated OEM orders
+STERILE_III,220,520,110,2.40,Sterile stock is costly but required for validation continuity
+LIGHT_IV,100,480,220,1.10,Aftermarket service buffer
+PREMIUM_V,80,560,120,2.05,Premium precision launch buffer

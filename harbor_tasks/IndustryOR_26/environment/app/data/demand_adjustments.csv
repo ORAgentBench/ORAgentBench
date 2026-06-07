@@ -1,0 +1,7 @@
+adjustment_id,applies_when,day,period_id,total_add,cashier_add,stock_add,lead_add,note
+DELIV_06,delivery_day,,P06_08,2,0,2,0,Receiving pallets before breakfast traffic
+DELIV_08,delivery_day,,P08_10,2,0,2,0,Receiving pallets during morning traffic
+PROMO_FRI_18,promo_day,FRI,P18_20,3,2,1,0,Commuter promotion
+PROMO_FRI_20,promo_day,FRI,P20_22,2,2,0,0,Commuter promotion
+PROMO_SAT_12,promo_day,SAT,P12_14,2,2,0,0,Weekend lunch promotion
+PROMO_SAT_14,promo_day,SAT,P14_16,2,2,0,0,Weekend afternoon promotion

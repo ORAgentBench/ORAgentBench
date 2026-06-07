@@ -1,0 +1,1 @@
+Use binary open decisions, continuous assignment variables, and integer resource placements. Enforce coverage, minimum service, base-plus-cooling-bus center capacity, resource budgets, minimum support, and support-capacity rules. Minimize opening, resource, travel, and unserved costs.

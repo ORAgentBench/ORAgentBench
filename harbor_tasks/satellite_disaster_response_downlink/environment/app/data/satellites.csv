@@ -1,0 +1,6 @@
+satellite_id,orbit_plane,memory_capacity_gb,initial_memory_gb,energy_capacity_kwh,initial_energy_kwh,solar_recharge_kwh_per_slot,downlink_energy_kwh_per_gb,downlink_thermal_per_gb,thermal_limit_rolling
+SAT_AURORA,P1,82,10,118,94,3.6,0.34,0.22,18.6
+SAT_BOREAL,P1,76,8,112,88,3.4,0.36,0.24,17.8
+SAT_CIRRUS,P2,88,12,124,97,3.7,0.33,0.21,19.4
+SAT_DAWN,P3,72,6,108,84,3.3,0.38,0.25,17.2
+SAT_ECHO,P3,80,9,116,90,3.5,0.35,0.23,18.1

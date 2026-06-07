@@ -1,0 +1,4 @@
+supplier_id,location,fixed_monthly_cost_if_used,description
+S_APPALACHIA,North Carolina,18500,domestic wood-toy subcontractor
+S_BAJA,Baja California,22000,final assembly overflow supplier
+S_IMPORT,Vietnam,30000,long-lead low-cost catalog supplier

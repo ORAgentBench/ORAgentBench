@@ -1,0 +1,9 @@
+field_a,field_b,min_start_gap_min,reason
+F05,F06,44.0,residue drift across adjacent west block
+F13,F14,52.0,azole to oil buffer near shared drainage
+F21,F22,47.0,oil to copper buffer near nursery boundary
+F03,F06,38.0,bee-sensitive headland traffic spacing
+F19,F22,41.0,windbreak overspray spacing
+F26,F31,45.0,shared pollinator corridor drift buffer
+F30,F14,48.0,south drainage swale residue buffer
+F33,F34,42.0,east nursery boundary drift buffer

@@ -1,0 +1,6 @@
+caregiver_id,territory,max_out_of_territory_patients,max_high_acuity_patients,profile_note
+c1,north,1,2,Experienced generalist based near the northern route cluster.
+c2,west,1,2,Infusion-capable caregiver normally kept on west-side cases.
+c3,east,1,2,Second-shift specialist who carries advanced therapy kits.
+c4,north,1,2,Mobility specialist used for urgent and high-acuity visits.
+

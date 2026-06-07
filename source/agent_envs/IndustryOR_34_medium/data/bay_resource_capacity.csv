@@ -1,0 +1,12 @@
+period_id,max_scheduled_containers,forklift_hours,inspection_hours,dg_escort_units,reefer_plug_slots,max_loaded_weight_tons,business_note
+AM1,2,4.5,2.5,0,0,90,Two early AM bays share one forklift crew and no reefer plug
+AM2,1,2.5,1.5,0,1,50,Late AM appointment has one crew and one reefer plug
+PM1,2,4.5,2.5,0,0,120,PM general bay pair has two crews but no powered reefer slot
+PM2,1,2.5,1.5,0,1,50,Late PM block has one active powered position
+DG1,1,3.5,2.5,1,0,54,Dangerous-goods convoy is handled as a single supervised move
+AM3,1,2.5,1.5,0,1,56,Overflow AM period
+PM3,1,2.5,1.5,0,1,56,Overflow PM period
+DG2,1,3.5,2.5,1,0,54,Second DG escort period
+AM4,1,2.6,1.6,0,1,56,QA-supervised AM overflow
+PM4,1,2.6,1.6,0,1,58,Late QA release
+DG3,1,3.5,2.5,1,0,54,DG label audit convoy

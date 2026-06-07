@@ -1,0 +1,24 @@
+pattern_id,day,vessel_id,covered_turbines,work_hour_capacity,route_cost,capability,access_score,fatigue_units,forecast_note
+D1_A_NORTH,1,CTV_A,T01;T02;T03,7.5,6200,standard,3,4,calm morning window on north string
+D1_A_CENTRAL,1,CTV_A,T03;T04;T05,7.0,5900,standard,2,4,moderate sea state near central string
+D1_B_SOUTH,1,CTV_B,T06;T07,6.5,5100,standard,2,3,short southern access before swell
+D1_SOV_CABLE,1,SOV_1,T01;T03;T05;T08,10.0,11200,cable,3,6,longer cable-capable window
+D2_A_CENTRAL,2,CTV_A,T02;T04;T05,7.0,6000,standard,2,4,central route with transfer limits
+D2_A_SOUTH,2,CTV_A,T05;T06;T07,6.5,6100,standard,2,5,southern route after front clears
+D2_B_NORTH,2,CTV_B,T01;T02;T03,6.0,5000,standard,2,3,north route with reduced work hours
+D2_SOV_CABLE,2,SOV_1,T04;T05;T08,10.5,11000,cable,3,6,cable crew and heavy deck lift available
+D3_A_NORTH,3,CTV_A,T01;T02;T04,7.5,6100,standard,3,4,north-central weather slot
+D3_B_SOUTH,3,CTV_B,T05;T06;T07,6.5,5200,standard,2,4,southern access with wave limit
+D3_SOV_WIDE,3,SOV_1,T03;T05;T07;T08,10.0,11600,cable,2,7,wide-area cable-capable route
+D4_A_CENTRAL,4,CTV_A,T02;T03;T04;T05,8.0,6400,standard,3,4,central low-wind window
+D4_B_SOUTH,4,CTV_B,T06;T07;T08,6.5,5400,standard,2,4,southern string access
+D4_SOV_CABLE,4,SOV_1,T05;T06;T08,10.0,11100,cable,3,6,cable transfer window near export string
+D5_A_NORTH,5,CTV_A,T01;T02;T03,7.0,6000,standard,2,4,north clean-up day
+D5_A_SOUTH,5,CTV_A,T06;T07,6.5,5900,standard,2,4,south clean-up day
+D5_B_CENTRAL,5,CTV_B,T03;T04;T05,6.0,5200,standard,2,3,short central route
+D5_SOV_FULL,5,SOV_1,T04;T05;T07;T08,10.0,11500,cable,3,6,last cable-capable planning day
+D2_B_EAST,2,CTV_B,T09;T10,6.5,5600,standard,2,4,Far-east CTV access after swell drops
+D3_A_EAST,3,CTV_A,T09;T10;T11,7.0,6600,standard,2,5,Far-east maintenance window
+D3_SOV_EXPORT,3,SOV_1,T09;T11;T12,10.5,11800,cable,3,7,Export-buffer cable capable window
+D4_B_EAST,4,CTV_B,T09;T10;T12,6.5,5700,standard,2,4,Far-east cleanup route
+D5_SOV_EXPORT,5,SOV_1,T10;T11;T12,10.0,11600,cable,3,6,Final export-buffer cable route

@@ -1,0 +1,9 @@
+{
+  "seed_dataset": "ORAgentBench/source/datasets/OptMATH_Bench_166.jsonl",
+  "seed_line": 55,
+  "seed_title": "Cell Tower Coverage Planning",
+  "seed_core": "Budgeted maximum coverage with binary tower-build and area-covered decisions for 26 towers and 35 areas.",
+  "expanded_task": "Larger realistic cell tower deployment with capacity, backhaul, district service floors, critical latency/resilience, tower-type mix, and interference spacing rules.",
+  "public_raw_data_in_harbor": false,
+  "scale": "37 candidate towers, 56 demand areas, sparse feasible coverage links"
+}

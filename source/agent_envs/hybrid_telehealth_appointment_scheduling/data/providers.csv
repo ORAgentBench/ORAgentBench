@@ -1,0 +1,11 @@
+provider_id,specialty,daily_slot_limit,telehealth_enabled,in_person_enabled
+p01,primary,6,1,1
+p02,primary,6,1,1
+p03,primary,5,1,1
+p04,cardiology,5,1,1
+p05,cardiology,5,0,1
+p06,dermatology,6,1,1
+p07,dermatology,5,1,1
+p08,behavioral,7,1,0
+p09,behavioral,6,1,1
+p10,behavioral,6,1,1

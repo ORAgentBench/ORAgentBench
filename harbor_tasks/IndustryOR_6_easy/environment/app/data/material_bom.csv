@@ -1,0 +1,7 @@
+product_id,material_id,units_material_per_unit_product
+PROD_I,STEEL_KIT,1.2
+PROD_I,ELECTRO_KIT,0.8
+PROD_II,STEEL_KIT,1.7
+PROD_II,ELECTRO_KIT,1.1
+PROD_III,STEEL_KIT,1.4
+PROD_III,ELECTRO_KIT,1.3

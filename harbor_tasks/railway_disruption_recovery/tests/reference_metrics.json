@@ -1,0 +1,43 @@
+{
+  "best_bound": 0.0,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 6056.4,
+    "total_cost": 6056.4
+  },
+  "generated_at": "2026-05-16T20:17:42.295244+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 6056.4,
+  "reference_objective_source": "objective",
+  "solution_path": "/private/tmp/oragentbench_reference_solutions/railway_disruption_recovery_reference_solution.json",
+  "solver_summary": {
+    "best_bound": 0.0,
+    "dispatch_strategy": "connection_protection",
+    "evaluation": {
+      "cancel_cost": 0.0,
+      "connection_cost": 140.0,
+      "crew_swap_cost": 84.0,
+      "delay_cost": 5742.4,
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "missed_connections": 1,
+      "objective": 6056.4,
+      "run_trains": 14,
+      "short_turn_cost": 0.0,
+      "swap_cost": 90.0,
+      "total_cost": 6056.4
+    },
+    "missed_connections": 1,
+    "objective": 6056.4,
+    "run_trains": 14,
+    "status": "heuristic_feasible"
+  },
+  "task_name": "railway_disruption_recovery",
+  "time_limit_seconds": 300.0
+}

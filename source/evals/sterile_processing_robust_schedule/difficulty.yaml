@@ -1,0 +1,12 @@
+task: sterile_processing_robust_schedule
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 3
+  total: 17
+  level: L5
+  band: hard
+rationale: "Robust sterile-processing schedule couples a common OR case plan with scenario-specific tray sourcing, reusable inventory, washer/assembly/sterilizer batches, cart-delivery windows, loaners, emergency cycles, implant quarantine, and evaluator-in-the-loop local and destroy-repair search."

@@ -1,0 +1,7 @@
+day_type,period_id,next_period_id,max_lead_delta,note
+WEEKDAY,P06_08,P08_10,1,Morning manager transition should not swing abruptly
+WEEKDAY,P20_22,P22_24,1,Evening close needs a stable lead handoff
+FRIDAY,P16_18,P18_20,1,Promo setup and commuter rush need continuous lead coverage
+FRIDAY,P20_22,P22_24,1,Friday close needs a stable lead handoff
+WEEKEND,P10_12,P12_14,1,Weekend lunch rush needs continuous lead coverage
+WEEKEND,P20_22,P22_24,1,Weekend close needs a stable lead handoff

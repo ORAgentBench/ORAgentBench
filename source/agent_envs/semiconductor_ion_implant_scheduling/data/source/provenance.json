@@ -1,0 +1,39 @@
+{
+  "data_policy": "All lot, route, machine, setup, maintenance, reticle, and operator rows are deterministic synthetic data generated from seeded business-like ranges; no proprietary fab data is included. Values intentionally use non-round releases, due dates, process times, maintenance durations, capacity windows, and qualification multipliers.",
+  "primary_sources": [
+    {
+      "doi": "10.1016/j.cie.2021.107915",
+      "retained_structure": "unrelated parallel ion-implant machines, sequence-dependent setups, release times, machine eligibility, expiration/latest-start windows, short-run heuristic motivation",
+      "title": "Hybrid tabu search algorithm for unrelated parallel machine scheduling in semiconductor fabs with setup times, job release, and expired times",
+      "venue": "Computers & Industrial Engineering",
+      "year": 2022
+    },
+    {
+      "retained_structure": "semiconductor-specific flexible machine processing, setup, batching, maintenance operations, multi-objective scheduling context",
+      "title": "Hybrid ASP-based multi-objective scheduling of semiconductor manufacturing processes",
+      "url": "https://arxiv.org/abs/2307.14799",
+      "year": 2023
+    }
+  ],
+  "realism_layers": [
+    "non-round release/due/process/maintenance values",
+    "recipe-machine multipliers and latest-start approvals",
+    "reticle inspection holds",
+    "operator skill calendars",
+    "implant chamber clean load resets",
+    "FOUP buffer capacity between implant and anneal",
+    "soft family completion commitments"
+  ],
+  "scale": {
+    "buffer_capacity_rows": 25,
+    "family_buffer_rows": 7,
+    "lots": 58,
+    "machines": 13,
+    "maintenance_windows": 18,
+    "operations": 192,
+    "operator_calendar_rows": 20,
+    "reticle_rows": 12
+  },
+  "snapshot_date": "2026-05-19",
+  "task_source": "Synthesized benchmark instance anchored in semiconductor wafer fab scheduling literature."
+}

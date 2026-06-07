@@ -1,0 +1,15 @@
+{
+  "best_bound": null,
+  "bound_sense": "upper",
+  "candidate_count": 5500,
+  "chosen_candidate_count": 11,
+  "exact_master_status": "optimal",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "oracle_method": "set-packing over cycles/chains with crossmatch-panel and bridge-coordination resource constraints plus evaluator-screened repair",
+  "poor_objective": 956.25131265,
+  "reference_objective": 2125.0029170000003,
+  "solver_status": "optimal",
+  "stage": "wave2",
+  "time_limit_seconds": 300
+}

@@ -1,0 +1,12 @@
+task: IndustryOR_9_medium
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 2
+  total: 10
+  level: L3
+  band: medium
+rationale: "Reduced toy launch and S&OP MIP keeps launch/family policy, setup, outsourcing, material, inventory, backorder, service, and fulfillment coupling with an eight-month, smaller-entity public packet."

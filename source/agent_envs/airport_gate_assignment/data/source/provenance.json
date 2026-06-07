@@ -1,0 +1,34 @@
+{
+  "environment_name": "airport_gate_assignment",
+  "source_inspiration": [
+    {
+      "title": "Learning-driven feasible and infeasible tabu search for airport gate assignment",
+      "journal": "European Journal of Operational Research",
+      "year": 2022,
+      "doi": "10.1016/j.ejor.2021.12.019"
+    },
+    {
+      "title": "Robust flight-to-gate assignment with landside capacity constraints",
+      "journal": "Transportation Planning and Technology",
+      "year": 2021,
+      "doi": "10.1080/03081060.2021.1919347"
+    }
+  ],
+  "retained_source_features": [
+    "contact gate assignment versus remote stands",
+    "aircraft-gate compatibility",
+    "robust gate occupancy buffers",
+    "same-aircraft rotation continuity",
+    "MARS-style flexible stand conflicts",
+    "ground-handler capacity by operating bank",
+    "passenger walking and transfer flows",
+    "landside facility capacity by terminal and passenger stream"
+  ],
+  "instance_construction_assumptions": [
+    "The benchmark uses an anonymized 20-flight day slice rather than a named airport's flight schedule.",
+    "Flight IDs, gate IDs, terminals, passenger counts, and facility capacities are synthetic but calibrated to plausible airport operations.",
+    "Remote apron stands, adjacent-gate safety conflicts, MARS pairs, aircraft rotations, handler capacities, and landside capacity rows are included to make the natural-language modeling task fully checkable.",
+    "No airline confidential schedule, passenger itinerary record, or actual airport gate plan is included."
+  ],
+  "benchmarking_intent": "Evaluate whether agents can translate integrated airside-landside airport gate assignment notes into a correct optimization model."
+}

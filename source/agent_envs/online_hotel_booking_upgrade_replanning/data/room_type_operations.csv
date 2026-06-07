@@ -1,0 +1,4 @@
+room_type,housekeeping_team,departure_inspection_minutes,arrival_setup_minutes,accessible_setup_minutes,upgrade_touch_minutes
+STD,standard,0,2,8,0
+DLX,standard,4,3,10,5
+STE,suite,10,6,14,8

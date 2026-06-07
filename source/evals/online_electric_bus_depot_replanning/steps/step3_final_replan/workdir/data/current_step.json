@@ -1,0 +1,6 @@
+{
+  "current_min": 900,
+  "current_step": "step3_final_replan",
+  "freeze_until_min": 990,
+  "visible_step": 3
+}

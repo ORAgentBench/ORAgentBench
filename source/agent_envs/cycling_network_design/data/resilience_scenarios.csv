@@ -1,0 +1,5 @@
+scenario_id,scenario_weight,blocked_corridors,blocked_facility_types,description
+BASE,0.62,,,Normal weekday access after the investment program.
+BRIDGE_DECK_WORK,0.16,midtown_bridge;south_gateway_bridge,,Bridge deck work removes key barrier-crossing corridors.
+RAIL_UNDERPASS_CLOSURE,0.12,east_rail_underpass;south_rail_underpass,,Rail maintenance closes underpass approaches used by low-stress detours.
+ARTERIAL_INCIDENT,0.10,midtown_spine;east_gateway_northsouth,,A utility incident removes a central spine and east gateway corridor.

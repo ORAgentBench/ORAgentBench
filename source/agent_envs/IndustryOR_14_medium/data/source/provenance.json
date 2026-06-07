@@ -1,0 +1,9 @@
+{
+  "seed_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 14,
+  "hard_ordinal": 5,
+  "seed_core": "Maximize meal protein from protein and vegetable choices subject to budget, total food weight, and minimum vegetable variety.",
+  "synthetic_expansion": "Expanded to five service days, 14 ingredients, day-specific budgets and weight bands, kitchen station capacities, ingredient availability overrides, batch activation, color/protein variety, weekly seafood/plant-protein sourcing rules, and a multi-table ingredient packet with contextual purchasing/allergen/feedback data.",
+  "scale_choice": "Medium L3 target: 5 days x 14 ingredients with integer service-unit and binary activation decisions; data interpretation is raised through table joins and relevant distractor context rather than routing, sequencing, or a large scenario set.",
+  "public_data_policy": "All rules checked by the evaluator are visible in AGENT_BRIEF.md, PROBLEM_STATEMENT.md, and public data files. Reference objectives and solved solutions are hidden."
+}

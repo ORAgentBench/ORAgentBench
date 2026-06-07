@@ -1,0 +1,4 @@
+vessel_id,max_sailing_days,reason
+CTV_A,4,CTV_A has one midweek class-inspection and crew-rest day reserved outside weather sailing
+CTV_B,4,CTV_B can cover four short-weather windows before its inspection reset
+SOV_1,4,SOV can support four sailing days but must reserve one alongside maintenance day

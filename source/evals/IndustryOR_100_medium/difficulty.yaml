@@ -1,0 +1,12 @@
+task: IndustryOR_100_medium
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 0
+  data_scale: 1
+  problem_understanding: 2
+  total: 7
+  level: L2
+  band: easy
+rationale: "Small protected service-chain routing task with primary/backup path continuity, service-node passage, latency, bandwidth, and disjointness rules; the instance remains compact enough for a direct monolithic model."

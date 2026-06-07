@@ -1,0 +1,39 @@
+case_id,stop_id,customer_note
+C000,S3,Deep load for final stop.
+C001,S3,Deep load for final stop.
+C002,S3,Deep load for final stop.
+C003,S2,Middle stop.
+C004,S2,Middle stop.
+C005,S2,Middle stop.
+C006,S1,First unload from rear door.
+C007,S1,First unload from rear door.
+C008,S3,Deep load for final stop.
+C009,S3,Deep load for final stop.
+C010,S2,Middle stop.
+C011,S2,Middle stop.
+C012,S2,Middle stop.
+C013,S2,Middle stop.
+C014,S2,Middle stop.
+C015,S2,Middle stop.
+C016,S2,Middle stop.
+C017,S3,Deep load for final stop.
+C018,S1,First unload from rear door.
+C019,S1,First unload from rear door.
+C020,S2,Middle stop.
+C021,S2,Middle stop.
+C022,S1,First unload from rear door.
+C023,S3,Deep load for final stop.
+C024,S2,Middle stop.
+C025,S1,First unload from rear door.
+C026,S1,First unload from rear door.
+C027,S1,First unload from rear door.
+C028,S3,Deep load for final stop.
+C029,S3,Deep load for final stop.
+C030,S3,Deep load for final stop.
+C031,S3,Deep load for final stop.
+C032,S3,Deep load for final stop.
+C033,S3,Deep load for final stop.
+C034,S2,Middle stop.
+C035,S2,Middle stop.
+C036,S1,First unload from rear door.
+C037,S1,First unload from rear door.

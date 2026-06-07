@@ -1,0 +1,5 @@
+period_id,max_trips,fuel_liters,prep_hours,capacity_note
+P1,5,2600,6.5,Limited morning aircraft release and crew preparation
+P2,7,4300,10.0,Fullest response window after staging clears
+P3,6,3800,8.5,Reduced evening operations before wind cutoff
+P4,6,3900,8.5,Night window has limited crews but restored fuel staging

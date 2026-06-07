@@ -1,0 +1,10 @@
+channel_id,channel_type,daily_impression_capacity,brand_safety_tier
+search,intent,154001,3
+retail_app,owned,126017,3
+video,upper_funnel,104003,2
+coupon,promo,82013,3
+email,crm,57007,3
+marketplace,shelf,140011,2
+social,offsite,93009,1
+display,offsite,110007,2
+creator_live,commerce_video,67001,2

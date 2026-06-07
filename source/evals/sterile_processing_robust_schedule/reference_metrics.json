@@ -1,0 +1,33 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 1864366.7207999998,
+    "total_cost": 1864366.7207999998
+  },
+  "generated_at": "2026-05-19T14:39:29.680213+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 1864366.7207999998,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/sterile_processing_robust_schedule_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": null,
+    "case_search_objective": 1864366.7207999998,
+    "case_search_runtime_seconds": 264.0017120838165,
+    "evaluation_error_count": 0,
+    "initial_scheduled_cases": 20,
+    "objective": 1864366.7207999998,
+    "rows_written": 580,
+    "runtime_seconds": 264.0129828453064,
+    "scheduled_cases": 26,
+    "solution_path": "reference_solutions/sterile_processing_robust_schedule_reference_solution.csv",
+    "status": "heuristic_complete"
+  },
+  "task_name": "sterile_processing_robust_schedule",
+  "time_limit_seconds": 300.0
+}

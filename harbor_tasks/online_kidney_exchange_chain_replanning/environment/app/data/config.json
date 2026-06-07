@@ -1,0 +1,9 @@
+{
+  "max_active_chain_starts": 5,
+  "max_chain_length": 4,
+  "max_cycle_length": 3,
+  "replan_day_change_penalty": 18.5,
+  "replan_drop_penalty": 36.0,
+  "sensitized_cpra_threshold": 85,
+  "solve_time_limit_seconds": 300
+}

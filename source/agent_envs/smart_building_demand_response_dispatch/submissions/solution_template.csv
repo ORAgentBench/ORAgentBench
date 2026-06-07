@@ -1,0 +1,4 @@
+row_type,zone_id,period,value
+shed,zn01,p01,2.5
+rebound,zn01,p03,1.2
+unmet_request,,p01,0

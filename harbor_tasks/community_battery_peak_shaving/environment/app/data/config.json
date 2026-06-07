@@ -1,0 +1,9 @@
+{
+  "charge_efficiency": 0.94,
+  "discharge_efficiency": 0.92,
+  "feasibility_tolerance": 1e-05,
+  "final_soc_min_fraction_of_initial": 0.86,
+  "peak_charge_cost_per_kw": 21.5,
+  "solver_mip_gap": 0.0005,
+  "unserved_critical_penalty": 125.0
+}

@@ -1,0 +1,13 @@
+relay_id,relay_name,district_id,distance_km,max_total_drops,criticality_tier,terrain_class
+R_NORTH_PASS,North Pass ridge relay,D_NORTH,450,2,1,mountain
+R_PINE_CREEK,Pine Creek valley repeater,D_NORTH,480,2,2,forest
+R_COAST_LINK,Coast Link microwave hop,D_COAST,540,2,1,coastal
+R_HARBOR_EDGE,Harbor Edge relay,D_COAST,600,2,2,coastal
+R_CIVIC_CORE,Civic Core rooftop relay,D_URBAN,510,2,1,urban
+R_RIVER_PUMP,River Pump repeater,D_URBAN,525,2,2,urban
+R_CEDAR_RIDGE,Cedar Ridge high site,D_NORTH,505,2,1,mountain
+R_FERRY_POINT,Ferry Point coastal repeater,D_COAST,575,2,2,coastal
+R_MOUNTAIN_CACHE,Mountain Cache repeater,D_NORTH,565,2,1,mountain
+R_DELTA_MARKET,Delta Market rooftop relay,D_COAST,615,2,2,coastal
+R_WATER_TOWER,Water Tower civic repeater,D_URBAN,495,2,1,urban
+R_ISLAND_NODE,Island Node microwave site,D_COAST,650,2,1,coastal

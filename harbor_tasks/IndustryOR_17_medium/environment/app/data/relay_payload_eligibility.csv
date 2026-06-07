@@ -1,0 +1,25 @@
+relay_id,payload_type,eligible,eligibility_note
+R_NORTH_PASS,HEAVY_REPAIR,1,Ridge drop zone can receive both kits
+R_NORTH_PASS,LIGHT_REPAIR,1,Ridge drop zone can receive both kits
+R_PINE_CREEK,HEAVY_REPAIR,1,Valley approach supports heavy kit
+R_PINE_CREEK,LIGHT_REPAIR,1,Valley approach supports light kit
+R_COAST_LINK,HEAVY_REPAIR,0,Coastal wind shear prevents heavy-kit release
+R_COAST_LINK,LIGHT_REPAIR,1,Light kit approved for coastal wind profile
+R_HARBOR_EDGE,HEAVY_REPAIR,1,Harbor edge can receive both kits
+R_HARBOR_EDGE,LIGHT_REPAIR,1,Harbor edge can receive both kits
+R_CIVIC_CORE,HEAVY_REPAIR,1,Rooftop crane crew can handle heavy kit
+R_CIVIC_CORE,LIGHT_REPAIR,1,Rooftop crane crew can handle light kit
+R_RIVER_PUMP,HEAVY_REPAIR,1,Additional storm-damage site accepts this repair kit
+R_RIVER_PUMP,LIGHT_REPAIR,1,Additional storm-damage site accepts this repair kit
+R_CEDAR_RIDGE,HEAVY_REPAIR,1,Additional storm-damage site accepts this repair kit
+R_CEDAR_RIDGE,LIGHT_REPAIR,1,Additional storm-damage site accepts this repair kit
+R_FERRY_POINT,HEAVY_REPAIR,1,Additional storm-damage site accepts this repair kit
+R_FERRY_POINT,LIGHT_REPAIR,1,Additional storm-damage site accepts this repair kit
+R_MOUNTAIN_CACHE,HEAVY_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_MOUNTAIN_CACHE,LIGHT_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_DELTA_MARKET,HEAVY_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_DELTA_MARKET,LIGHT_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_WATER_TOWER,HEAVY_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_WATER_TOWER,LIGHT_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_ISLAND_NODE,HEAVY_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints
+R_ISLAND_NODE,LIGHT_REPAIR,1,Expanded relay remains eligible subject to access and aircraft constraints

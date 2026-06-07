@@ -1,0 +1,10 @@
+equipment_pool,description,allowed_specialties,units,turnaround_minutes,max_uses_per_day
+cardiac_perfusion,shared perfusion cart and bypass-ready sterile pack,cardio,1,70,2
+cardiac_echo,cardiac echo and monitoring cart,cardio,1,45,2
+neuro_navigation,navigation console and cranial sterile set,neuro,1,65,2
+neuro_microscope,shared microscope stack,neuro,1,45,2
+ortho_loaner_sets,vendor loaner implant trays requiring sterile reprocessing,ortho,2,85,4
+robotic_scope,robotic cystoscopy tower and scope set,urology,1,70,3
+peds_airway_tower,pediatric airway tower shared by pediatric ENT and pediatric general cases,ent|general,1,55,3
+lap_advanced,advanced laparoscopic tower and energy platform,general,2,50,4
+ent_endoscope,flexible ENT endoscope stack,ent,1,45,3

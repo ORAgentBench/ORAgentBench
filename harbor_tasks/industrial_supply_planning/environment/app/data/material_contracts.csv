@@ -1,0 +1,9 @@
+month,plant_id,material_id,min_purchase_tons_if_open,rule_note
+2026-02,P_LAKE,GYPSUM,350,winter gypsum supply reservation must be used if the plant is open
+2026-03,P_RIVER,SLAG,900,quarterly slag take-or-pay contract
+2026-03,P_SOUTH,SLAG,750,quarterly slag take-or-pay contract
+2026-04,P_NORTH,GYPSUM,450,bridge-project additive allocation requires minimum gypsum draw
+2026-04,P_RIVER,SLAG,900,quarterly slag take-or-pay contract
+2026-04,P_SOUTH,SLAG,750,quarterly slag take-or-pay contract
+2026-05,P_RIVER,SLAG,900,quarterly slag take-or-pay contract
+2026-05,P_SOUTH,SLAG,750,quarterly slag take-or-pay contract

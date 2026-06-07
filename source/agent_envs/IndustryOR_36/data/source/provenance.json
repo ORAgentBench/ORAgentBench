@@ -1,0 +1,9 @@
+{
+  "source_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 36,
+  "seed_difficulty": "Hard",
+  "seed_core": "Vehicle Routing Problem with Hard Time Windows: a depot at (40, 50), 20 customer deliveries, at most 5 vehicles, capacity limits, hard service-start windows, fixed service time, and total-distance minimization.",
+  "expanded_task": "CBD delivery routing with a five-vehicle mixed fleet, optional appointment choices, dock group capacities, vehicle zone access, security escort same-vehicle precedence, route co-loading conflicts, return-pickup load evolution, vehicle route-distance duty limits, time-dependent traffic controls, forbidden zone-to-zone movements, and driver break requirements.",
+  "scale_choice": "Keep the original 20-customer scale but add harder operational rule tables so the named IndustryOR_36 task is harder than IndustryOR_36_medium without becoming a pure large-instance stress test. The latest enhancement adds time-dependent travel and labor-rest coupling rather than simply increasing customer count.",
+  "public_data_policy": "The Harbor task exports only public operational tables; this provenance file remains in the source layer and is excluded from Harbor packages."
+}

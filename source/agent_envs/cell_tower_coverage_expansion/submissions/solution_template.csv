@@ -1,0 +1,3 @@
+row_type,tower_id,area_id,value
+build,T01,,1
+serve,T01,A01,1

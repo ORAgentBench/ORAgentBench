@@ -1,0 +1,4 @@
+rule_id,component_a,component_b,max_abs_spare_difference,min_a_minus_b,max_a_minus_b,description
+R_PROC_MEM,C02,C05,1,,,Processor and memory redundancy levels must stay within one spare of each other.
+R_POWER_DRIVER,C03,C06,, -1,2,Power regulator spares may be at most one below and at most two above actuator-driver spares.
+R_SENSOR_THERMAL,C01,C07,2,,,Sensor and thermal-monitor redundancy may not diverge by more than two spares.

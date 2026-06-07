@@ -1,0 +1,31 @@
+{
+  "best_bound": 23234298.090883,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "feasible": true,
+    "total_cost": 23263107.110406
+  },
+  "generated_at": "2026-05-24T05:52:48.384830+00:00",
+  "mip_gap": 0.001,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 23263107.110406,
+  "reference_objective_source": "total_cost",
+  "solution_path": "reference_solutions/industrial_supply_planning_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 23234298.090883,
+    "binary_variables": 330,
+    "constraints": 1744,
+    "mip_gap": 0.001239935,
+    "mip_gap_target": 0.001,
+    "objective": 23263107.110403,
+    "positive_rows": 603,
+    "solver": "pyscipopt",
+    "status": "STATUS_9",
+    "total_shortage_tons": 0.0,
+    "variables": 1410
+  },
+  "task_name": "industrial_supply_planning",
+  "time_limit_seconds": 600.0
+}

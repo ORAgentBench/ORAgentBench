@@ -1,0 +1,4 @@
+policy_id,policy_type,lhs_family,rhs_family,ratio,description
+SEED_TRUCK_TRAIN_EXCLUSION,mutual_exclusion,TRUCK,TRAIN,,"Preserves the seed rule: if Haus manufactures trucks, it will not manufacture trains."
+SEED_BOAT_REQUIRES_AIRPLANE,implication,BOAT,AIRPLANE,,"Preserves the seed rule: if boats are manufactured, airplanes must also be manufactured."
+SEED_BOAT_LE_TRAIN_QTY,horizon_quantity_cap,BOAT,TRAIN,1.0,Preserves the seed rule: total boat supply over the horizon cannot exceed total train supply.

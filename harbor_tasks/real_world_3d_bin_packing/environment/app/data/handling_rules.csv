@@ -1,0 +1,11 @@
+item_id,item_description,fragile,max_stack_load,min_support_coverage,handling_note
+0,heavy base cartons,0,1000,0.60,These cartons are heavy and may sit on the floor or carry other cartons.
+1,small service kits,1,0,0.60,These kits are fragile; do not put anything above them.
+2,tall wrapped cartons,0,180,0.60,These cartons can carry only light incidental load.
+3,flat accessory packs,0,160,0.60,These packs can be used in a stack but should not carry much weight.
+4,single bulky carton,0,220,0.60,This carton can carry moderate load if needed.
+5,medium accessory cartons,0,120,0.60,These cartons are not meant to carry heavy cargo.
+6,medium regular cartons,0,160,0.60,These cartons can carry light cargo only.
+7,heavy machinery cartons,0,1000,0.60,These cartons are heavy and may sit on the floor or carry other cartons.
+8,wide shallow cartons,0,140,0.60,These cartons can be stacked, but only with light cargo above.
+9,fragile customer cartons,1,0,0.60,These cartons are fragile; do not put anything above them.

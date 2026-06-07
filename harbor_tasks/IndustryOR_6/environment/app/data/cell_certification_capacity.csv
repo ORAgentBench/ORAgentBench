@@ -1,0 +1,4 @@
+quarter,cell_id,certification_id,product_ids,max_certified_units,notes
+2026Q2,CELL_C,EXPORT_PACK,PROD_VI|PROD_V,520,Export pack audit capacity is limited.
+2026Q3,CELL_B,PRECISION_SERVO,PROD_III,610,Servo calibration bench has a quarterly cap.
+2026Q4,CELL_A,HEAVY_DRIVE,PROD_II|PROD_I,780,Heavy drive final inspection capacity.

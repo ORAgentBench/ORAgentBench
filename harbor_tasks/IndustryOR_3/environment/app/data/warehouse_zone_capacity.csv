@@ -1,0 +1,4 @@
+month,zone_id,product_ids,max_space_units,notes
+2026-04,BULKY,TBL_OUTDOOR|TBL_PREMIUM,7200,Large-format zone cannot absorb all slow-moving bulky stock.
+2026-08,FAST_PICK,TBL_STD|TBL_COMPACT|TBL_TRAINING,11800,Fast-pick retail area has a separate slotting limit.
+2026-11,BULKY,TBL_OUTDOOR|TBL_PREMIUM,7600,Holiday staging still has bulky-goods constraints.

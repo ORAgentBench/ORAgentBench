@@ -1,0 +1,193 @@
+operation_id,lot_id,op_index,station_type,recipe_id,setup_family,batch_group,can_batch,base_process_min,min_wait_after_prev,max_wait_after_prev,operator_skill,operator_minutes,reticle_id,max_batch_wafers,risk_load_factor,notes
+L001_OP1,L001,1,implant,IMP_P07,Phosphorus,,0,38.3,0,,implant_tech,10.0,RET_MC,,1.23,front-side implant with recipe-specific qualification
+L001_OP2,L001,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,62.2,41.7,679.7,furnace_tech,11.0,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L001_OP3,L001,3,metrology,MET_B,MET_B,,0,27.7,20.9,445.8,metrology_tech,4.9,,,0,"sheet resistance, overlay, and CD verification"
+L002_OP1,L002,1,implant,IMP_BF2,BF2,,0,39.2,0,,implant_tech,12.7,RET_PM,,1.3,front-side implant with recipe-specific qualification
+L002_OP2,L002,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,64.8,43.9,640.2,furnace_tech,10.1,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L002_OP3,L002,3,metrology,MET_PWR,MET_PWR,,0,24.1,20.3,595.5,metrology_tech,7.7,,,0,"sheet resistance, overlay, and CD verification"
+L003_OP1,L003,1,implant,IMP_P07,Phosphorus,,0,32.6,0,,implant_tech,13.3,RET_LB,,1.19,front-side implant with recipe-specific qualification
+L003_OP2,L003,2,furnace,ANL_B,ANL_B,ANL_B,1,72.1,33.8,703.0,furnace_tech,9.2,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L003_OP3,L003,3,metrology,MET_B,MET_B,,0,27.3,22.0,613.5,metrology_tech,7.9,,,0,"sheet resistance, overlay, and CD verification"
+L004_OP1,L004,1,implant,IMP_B23,Boron,,0,54.1,0,,implant_tech,12.5,RET_LA,,1.02,front-side implant with recipe-specific qualification
+L004_OP2,L004,2,furnace,ANL_A,ANL_A,ANL_A,1,76.9,44.1,431.2,furnace_tech,11.3,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L004_OP3,L004,3,metrology,MET_A,MET_A,,0,25.0,22.7,407.9,metrology_tech,8.1,,,0,"sheet resistance, overlay, and CD verification"
+L004_OP4,L004,4,implant,IMP_P07,Phosphorus,,0,33.5,34.7,577.3,implant_tech,14.6,RET_LA,,0.87,trim implant after metrology disposition
+L005_OP1,L005,1,implant,IMP_P07,Phosphorus,,0,49.8,0,,implant_tech,13.8,RET_MC,,1.2,front-side implant with recipe-specific qualification
+L005_OP2,L005,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,94.3,40.6,560.4,furnace_tech,8.2,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L005_OP3,L005,3,metrology,MET_B,MET_B,,0,25.4,24.8,400.5,metrology_tech,5.2,,,0,"sheet resistance, overlay, and CD verification"
+L006_OP1,L006,1,implant,IMP_BF2,BF2,,0,47.9,0,,implant_tech,10.5,RET_PM,,1.22,front-side implant with recipe-specific qualification
+L006_OP2,L006,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,80.2,45.6,501.8,furnace_tech,9.8,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L006_OP3,L006,3,metrology,MET_PWR,MET_PWR,,0,26.1,19.0,477.1,metrology_tech,6.6,,,0,"sheet resistance, overlay, and CD verification"
+L007_OP1,L007,1,implant,IMP_P07,Phosphorus,,0,42.1,0,,implant_tech,10.7,RET_LB,,0.94,front-side implant with recipe-specific qualification
+L007_OP2,L007,2,furnace,ANL_B,ANL_B,ANL_B,1,79.2,43.5,656.5,furnace_tech,8.2,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L007_OP3,L007,3,metrology,MET_B,MET_B,,0,40.9,15.4,550.4,metrology_tech,6.9,,,0,"sheet resistance, overlay, and CD verification"
+L008_OP1,L008,1,implant,IMP_B11,Boron,,0,51.4,0,,implant_tech,11.8,RET_LA,,1.07,front-side implant with recipe-specific qualification
+L008_OP2,L008,2,furnace,ANL_A,ANL_A,ANL_A,1,64.7,37.5,426.7,furnace_tech,11.5,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L008_OP3,L008,3,metrology,MET_A,MET_A,,0,33.8,24.2,587.8,metrology_tech,5.4,,,0,"sheet resistance, overlay, and CD verification"
+L008_OP4,L008,4,implant,IMP_P19,Phosphorus,,0,32.6,62.4,678.1,implant_tech,8.8,RET_LA,,1.13,trim implant after metrology disposition
+L009_OP1,L009,1,implant,IMP_P07,Phosphorus,,0,34.7,0,,implant_tech,9.2,RET_MC,,0.99,front-side implant with recipe-specific qualification
+L009_OP2,L009,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,86.9,35.5,493.9,furnace_tech,10.6,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L009_OP3,L009,3,metrology,MET_B,MET_B,,0,40.1,24.7,630.4,metrology_tech,6.0,,,0,"sheet resistance, overlay, and CD verification"
+L010_OP1,L010,1,implant,IMP_BF2,BF2,,0,44.8,0,,implant_tech,12.9,RET_PM,,1.02,front-side implant with recipe-specific qualification
+L010_OP2,L010,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,81.3,50.3,365.0,furnace_tech,7.6,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L010_OP3,L010,3,metrology,MET_PWR,MET_PWR,,0,38.9,24.6,596.1,metrology_tech,7.6,,,0,"sheet resistance, overlay, and CD verification"
+L011_OP1,L011,1,implant,IMP_P07,Phosphorus,,0,44.7,0,,implant_tech,11.8,RET_LB,,0.97,front-side implant with recipe-specific qualification
+L011_OP2,L011,2,furnace,ANL_B,ANL_B,ANL_B,1,87.9,35.4,672.7,furnace_tech,8.8,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L011_OP3,L011,3,metrology,MET_B,MET_B,,0,33.4,16.9,575.1,metrology_tech,7.6,,,0,"sheet resistance, overlay, and CD verification"
+L011_OP4,L011,4,implant,IMP_B23,Boron,,0,39.1,55.9,667.1,implant_tech,11.8,RET_LB,,0.97,trim implant after metrology disposition
+L012_OP1,L012,1,implant,IMP_B11,Boron,,0,54.0,0,,implant_tech,9.9,RET_LA,,1.05,front-side implant with recipe-specific qualification
+L012_OP2,L012,2,furnace,ANL_A,ANL_A,ANL_A,1,89.7,55.2,662.2,furnace_tech,8.5,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L012_OP3,L012,3,metrology,MET_A,MET_A,,0,35.0,19.9,553.0,metrology_tech,7.4,,,0,"sheet resistance, overlay, and CD verification"
+L012_OP4,L012,4,implant,IMP_P07,Phosphorus,,0,26.7,61.4,698.6,implant_tech,13.7,RET_LA,,0.83,trim implant after metrology disposition
+L013_OP1,L013,1,implant,IMP_P19,Phosphorus,,0,42.8,0,,implant_tech,9.8,RET_MC,,1.14,front-side implant with recipe-specific qualification
+L013_OP2,L013,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,80.6,56.1,682.6,furnace_tech,7.8,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L013_OP3,L013,3,metrology,MET_B,MET_B,,0,29.2,24.8,477.4,metrology_tech,5.2,,,0,"sheet resistance, overlay, and CD verification"
+L014_OP1,L014,1,implant,IMP_BF2,BF2,,0,43.1,0,,implant_tech,11.2,RET_PM,,1.03,front-side implant with recipe-specific qualification
+L014_OP2,L014,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,67.2,50.9,405.4,furnace_tech,11.8,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L014_OP3,L014,3,metrology,MET_PWR,MET_PWR,,0,27.3,19.5,504.8,metrology_tech,7.8,,,0,"sheet resistance, overlay, and CD verification"
+L015_OP1,L015,1,implant,IMP_P07,Phosphorus,,0,50.4,0,,implant_tech,13.5,RET_LB,,1.07,front-side implant with recipe-specific qualification
+L015_OP2,L015,2,furnace,ANL_B,ANL_B,ANL_B,1,94.9,41.5,591.0,furnace_tech,6.6,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L015_OP3,L015,3,metrology,MET_B,MET_B,,0,34.2,19.8,412.8,metrology_tech,6.7,,,0,"sheet resistance, overlay, and CD verification"
+L016_OP1,L016,1,implant,IMP_B23,Boron,,0,35.7,0,,implant_tech,11.8,RET_LA,,0.95,front-side implant with recipe-specific qualification
+L016_OP2,L016,2,furnace,ANL_A,ANL_A,ANL_A,1,71.0,30.5,437.9,furnace_tech,7.8,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L016_OP3,L016,3,metrology,MET_A,MET_A,,0,24.6,18.2,464.0,metrology_tech,6.5,,,0,"sheet resistance, overlay, and CD verification"
+L016_OP4,L016,4,implant,IMP_P19,Phosphorus,,0,40.1,71.2,779.5,implant_tech,10.8,RET_LA,,1.12,trim implant after metrology disposition
+L017_OP1,L017,1,implant,IMP_P07,Phosphorus,,0,47.4,0,,implant_tech,10.5,RET_MC,,0.94,front-side implant with recipe-specific qualification
+L017_OP2,L017,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,68.3,32.2,581.3,furnace_tech,9.7,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L017_OP3,L017,3,metrology,MET_B,MET_B,,0,32.5,16.7,615.5,metrology_tech,5.6,,,0,"sheet resistance, overlay, and CD verification"
+L018_OP1,L018,1,implant,IMP_BF2,BF2,,0,36.8,0,,implant_tech,11.5,RET_PM,,1.03,front-side implant with recipe-specific qualification
+L018_OP2,L018,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,90.5,28.4,559.3,furnace_tech,10.4,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L018_OP3,L018,3,metrology,MET_PWR,MET_PWR,,0,24.6,24.8,408.6,metrology_tech,6.4,,,0,"sheet resistance, overlay, and CD verification"
+L019_OP1,L019,1,implant,IMP_P19,Phosphorus,,0,35.0,0,,implant_tech,13.9,RET_LB,,1.11,front-side implant with recipe-specific qualification
+L019_OP2,L019,2,furnace,ANL_B,ANL_B,ANL_B,1,86.9,34.6,527.9,furnace_tech,7.1,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L019_OP3,L019,3,metrology,MET_B,MET_B,,0,38.5,21.4,503.2,metrology_tech,7.2,,,0,"sheet resistance, overlay, and CD verification"
+L020_OP1,L020,1,implant,IMP_B11,Boron,,0,34.9,0,,implant_tech,11.6,RET_LA,,0.98,front-side implant with recipe-specific qualification
+L020_OP2,L020,2,furnace,ANL_A,ANL_A,ANL_A,1,93.9,48.5,438.3,furnace_tech,8.8,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L020_OP3,L020,3,metrology,MET_A,MET_A,,0,39.9,23.1,390.7,metrology_tech,7.9,,,0,"sheet resistance, overlay, and CD verification"
+L020_OP4,L020,4,implant,IMP_P19,Phosphorus,,0,33.7,33.6,591.6,implant_tech,13.5,RET_LA,,1.09,trim implant after metrology disposition
+L021_OP1,L021,1,implant,IMP_P07,Phosphorus,,0,49.9,0,,implant_tech,13.6,RET_MC,,0.95,front-side implant with recipe-specific qualification
+L021_OP2,L021,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,91.1,40.5,534.0,furnace_tech,10.2,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L021_OP3,L021,3,metrology,MET_B,MET_B,,0,27.8,17.9,533.3,metrology_tech,8.2,,,0,"sheet resistance, overlay, and CD verification"
+L022_OP1,L022,1,implant,IMP_BF2,BF2,,0,49.5,0,,implant_tech,12.2,RET_PM,,1.21,front-side implant with recipe-specific qualification
+L022_OP2,L022,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,83.7,39.0,709.1,furnace_tech,7.1,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L022_OP3,L022,3,metrology,MET_PWR,MET_PWR,,0,37.6,27.1,645.3,metrology_tech,7.7,,,0,"sheet resistance, overlay, and CD verification"
+L022_OP4,L022,4,implant,IMP_AS4,Arsenic,,0,36.0,52.3,817.3,implant_tech,12.7,RET_PM,,0.93,trim implant after metrology disposition
+L023_OP1,L023,1,implant,IMP_P07,Phosphorus,,0,51.4,0,,implant_tech,12.1,RET_LB,,1.34,front-side implant with recipe-specific qualification
+L023_OP2,L023,2,furnace,ANL_B,ANL_B,ANL_B,1,63.7,28.7,684.3,furnace_tech,11.0,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L023_OP3,L023,3,metrology,MET_B,MET_B,,0,30.5,12.7,481.8,metrology_tech,5.5,,,0,"sheet resistance, overlay, and CD verification"
+L024_OP1,L024,1,implant,IMP_B23,Boron,,0,53.6,0,,implant_tech,14.4,RET_LA,,0.98,front-side implant with recipe-specific qualification
+L024_OP2,L024,2,furnace,ANL_A,ANL_A,ANL_A,1,69.4,46.9,456.2,furnace_tech,8.7,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L024_OP3,L024,3,metrology,MET_A,MET_A,,0,27.0,18.4,644.7,metrology_tech,6.2,,,0,"sheet resistance, overlay, and CD verification"
+L024_OP4,L024,4,implant,IMP_P07,Phosphorus,,0,27.6,41.5,748.6,implant_tech,11.9,RET_LA,,0.89,trim implant after metrology disposition
+L025_OP1,L025,1,implant,IMP_P19,Phosphorus,,0,46.8,0,,implant_tech,13.0,RET_MC,,1.02,front-side implant with recipe-specific qualification
+L025_OP2,L025,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,90.2,37.3,627.6,furnace_tech,10.9,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L025_OP3,L025,3,metrology,MET_B,MET_B,,0,35.0,16.1,601.5,metrology_tech,5.9,,,0,"sheet resistance, overlay, and CD verification"
+L026_OP1,L026,1,implant,IMP_BF2H,BF2,,0,53.2,0,,implant_tech,13.3,RET_PM,,1.31,front-side implant with recipe-specific qualification
+L026_OP2,L026,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,82.4,33.7,622.0,furnace_tech,9.0,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L026_OP3,L026,3,metrology,MET_PWR,MET_PWR,,0,34.2,27.6,523.8,metrology_tech,4.8,,,0,"sheet resistance, overlay, and CD verification"
+L027_OP1,L027,1,implant,IMP_P07,Phosphorus,,0,43.0,0,,implant_tech,10.5,RET_LB,,1.12,front-side implant with recipe-specific qualification
+L027_OP2,L027,2,furnace,ANL_B,ANL_B,ANL_B,1,86.3,38.5,693.4,furnace_tech,8.9,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L027_OP3,L027,3,metrology,MET_B,MET_B,,0,30.9,18.0,509.6,metrology_tech,5.0,,,0,"sheet resistance, overlay, and CD verification"
+L028_OP1,L028,1,implant,IMP_B23,Boron,,0,37.1,0,,implant_tech,13.4,RET_LA,,1.14,front-side implant with recipe-specific qualification
+L028_OP2,L028,2,furnace,ANL_A,ANL_A,ANL_A,1,92.8,52.1,468.9,furnace_tech,7.9,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L028_OP3,L028,3,metrology,MET_A,MET_A,,0,24.7,26.3,487.9,metrology_tech,7.0,,,0,"sheet resistance, overlay, and CD verification"
+L028_OP4,L028,4,implant,IMP_P19,Phosphorus,,0,32.9,49.8,796.2,implant_tech,9.9,RET_LA,,0.98,trim implant after metrology disposition
+L029_OP1,L029,1,implant,IMP_P19,Phosphorus,,0,44.4,0,,implant_tech,9.3,RET_MC,,1.2,front-side implant with recipe-specific qualification
+L029_OP2,L029,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,64.2,43.7,509.4,furnace_tech,7.1,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L029_OP3,L029,3,metrology,MET_B,MET_B,,0,27.8,23.2,558.0,metrology_tech,5.3,,,0,"sheet resistance, overlay, and CD verification"
+L030_OP1,L030,1,implant,IMP_BF2,BF2,,0,54.0,0,,implant_tech,9.7,RET_PM,,0.98,front-side implant with recipe-specific qualification
+L030_OP2,L030,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,75.6,53.9,515.8,furnace_tech,10.1,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L030_OP3,L030,3,metrology,MET_PWR,MET_PWR,,0,27.0,16.8,545.6,metrology_tech,7.8,,,0,"sheet resistance, overlay, and CD verification"
+L031_OP1,L031,1,implant,IMP_P07,Phosphorus,,0,49.4,0,,implant_tech,11.1,RET_LB,,1.07,front-side implant with recipe-specific qualification
+L031_OP2,L031,2,furnace,ANL_B,ANL_B,ANL_B,1,85.1,48.8,462.4,furnace_tech,7.6,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L031_OP3,L031,3,metrology,MET_B,MET_B,,0,26.3,26.2,548.2,metrology_tech,5.9,,,0,"sheet resistance, overlay, and CD verification"
+L032_OP1,L032,1,implant,IMP_B23,Boron,,0,36.6,0,,implant_tech,9.5,RET_LA,,1.13,front-side implant with recipe-specific qualification
+L032_OP2,L032,2,furnace,ANL_A,ANL_A,ANL_A,1,67.1,41.8,428.9,furnace_tech,10.2,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L032_OP3,L032,3,metrology,MET_A,MET_A,,0,37.6,27.2,465.7,metrology_tech,5.4,,,0,"sheet resistance, overlay, and CD verification"
+L032_OP4,L032,4,implant,IMP_P19,Phosphorus,,0,38.2,58.5,574.6,implant_tech,11.0,RET_LA,,1.09,trim implant after metrology disposition
+L033_OP1,L033,1,implant,IMP_P19,Phosphorus,,0,40.5,0,,implant_tech,12.8,RET_MC,,1.31,front-side implant with recipe-specific qualification
+L033_OP2,L033,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,78.3,57.1,495.2,furnace_tech,8.5,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L033_OP3,L033,3,metrology,MET_B,MET_B,,0,35.2,20.6,599.4,metrology_tech,8.2,,,0,"sheet resistance, overlay, and CD verification"
+L033_OP4,L033,4,implant,IMP_B23,Boron,,0,27.4,33.4,692.5,implant_tech,9.0,RET_MC,,0.89,trim implant after metrology disposition
+L034_OP1,L034,1,implant,IMP_BF2H,BF2,,0,56.0,0,,implant_tech,10.1,RET_PM,,0.97,front-side implant with recipe-specific qualification
+L034_OP2,L034,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,89.2,39.1,381.2,furnace_tech,10.9,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L034_OP3,L034,3,metrology,MET_PWR,MET_PWR,,0,38.8,15.2,481.6,metrology_tech,7.3,,,0,"sheet resistance, overlay, and CD verification"
+L035_OP1,L035,1,implant,IMP_P07,Phosphorus,,0,40.0,0,,implant_tech,12.9,RET_LB,,1.11,front-side implant with recipe-specific qualification
+L035_OP2,L035,2,furnace,ANL_B,ANL_B,ANL_B,1,94.4,53.5,435.7,furnace_tech,9.9,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L035_OP3,L035,3,metrology,MET_B,MET_B,,0,34.5,15.0,440.7,metrology_tech,6.3,,,0,"sheet resistance, overlay, and CD verification"
+L036_OP1,L036,1,implant,IMP_B23,Boron,,0,38.3,0,,implant_tech,9.9,RET_LA,,1.04,front-side implant with recipe-specific qualification
+L036_OP2,L036,2,furnace,ANL_A,ANL_A,ANL_A,1,71.0,41.1,650.3,furnace_tech,9.3,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L036_OP3,L036,3,metrology,MET_A,MET_A,,0,34.6,18.1,595.5,metrology_tech,5.1,,,0,"sheet resistance, overlay, and CD verification"
+L036_OP4,L036,4,implant,IMP_P19,Phosphorus,,0,37.4,33.1,605.0,implant_tech,10.5,RET_LA,,1.03,trim implant after metrology disposition
+L037_OP1,L037,1,implant,IMP_P07,Phosphorus,,0,40.3,0,,implant_tech,13.5,RET_MC,,1.09,front-side implant with recipe-specific qualification
+L037_OP2,L037,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,77.7,28.5,556.1,furnace_tech,6.5,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L037_OP3,L037,3,metrology,MET_B,MET_B,,0,30.0,13.6,491.0,metrology_tech,7.9,,,0,"sheet resistance, overlay, and CD verification"
+L038_OP1,L038,1,implant,IMP_BF2H,BF2,,0,47.0,0,,implant_tech,12.7,RET_PM,,1.05,front-side implant with recipe-specific qualification
+L038_OP2,L038,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,85.3,31.5,482.9,furnace_tech,8.9,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L038_OP3,L038,3,metrology,MET_PWR,MET_PWR,,0,36.0,24.7,648.7,metrology_tech,4.8,,,0,"sheet resistance, overlay, and CD verification"
+L039_OP1,L039,1,implant,IMP_P07,Phosphorus,,0,38.3,0,,implant_tech,9.2,RET_LB,,1.04,front-side implant with recipe-specific qualification
+L039_OP2,L039,2,furnace,ANL_B,ANL_B,ANL_B,1,92.1,30.2,460.2,furnace_tech,11.4,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L039_OP3,L039,3,metrology,MET_B,MET_B,,0,34.2,24.4,600.9,metrology_tech,6.0,,,0,"sheet resistance, overlay, and CD verification"
+L040_OP1,L040,1,implant,IMP_B23,Boron,,0,37.9,0,,implant_tech,12.0,RET_LA,,0.94,front-side implant with recipe-specific qualification
+L040_OP2,L040,2,furnace,ANL_A,ANL_A,ANL_A,1,84.4,55.3,379.7,furnace_tech,10.6,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L040_OP3,L040,3,metrology,MET_A,MET_A,,0,27.7,27.1,606.5,metrology_tech,5.2,,,0,"sheet resistance, overlay, and CD verification"
+L040_OP4,L040,4,implant,IMP_P07,Phosphorus,,0,28.7,71.4,809.6,implant_tech,11.6,RET_LA,,0.86,trim implant after metrology disposition
+L041_OP1,L041,1,implant,IMP_P19,Phosphorus,,0,46.3,0,,implant_tech,9.6,RET_MC,,1.18,front-side implant with recipe-specific qualification
+L041_OP2,L041,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,65.9,31.3,659.5,furnace_tech,7.5,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L041_OP3,L041,3,metrology,MET_B,MET_B,,0,32.1,24.8,524.7,metrology_tech,7.3,,,0,"sheet resistance, overlay, and CD verification"
+L042_OP1,L042,1,implant,IMP_BF2H,BF2,,0,50.7,0,,implant_tech,11.4,RET_PM,,1.01,front-side implant with recipe-specific qualification
+L042_OP2,L042,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,94.3,32.2,690.0,furnace_tech,7.9,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L042_OP3,L042,3,metrology,MET_PWR,MET_PWR,,0,26.8,21.5,528.9,metrology_tech,5.2,,,0,"sheet resistance, overlay, and CD verification"
+L043_OP1,L043,1,implant,IMP_P19,Phosphorus,,0,32.7,0,,implant_tech,13.1,RET_LB,,1.23,front-side implant with recipe-specific qualification
+L043_OP2,L043,2,furnace,ANL_B,ANL_B,ANL_B,1,82.8,44.0,473.1,furnace_tech,11.3,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L043_OP3,L043,3,metrology,MET_B,MET_B,,0,29.5,11.9,638.0,metrology_tech,7.2,,,0,"sheet resistance, overlay, and CD verification"
+L044_OP1,L044,1,implant,IMP_B23,Boron,,0,49.5,0,,implant_tech,14.4,RET_LA,,1.05,front-side implant with recipe-specific qualification
+L044_OP2,L044,2,furnace,ANL_A,ANL_A,ANL_A,1,81.7,45.6,549.3,furnace_tech,8.4,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L044_OP3,L044,3,metrology,MET_A,MET_A,,0,35.7,11.6,426.3,metrology_tech,6.3,,,0,"sheet resistance, overlay, and CD verification"
+L044_OP4,L044,4,implant,IMP_P07,Phosphorus,,0,25.8,54.2,633.7,implant_tech,10.8,RET_LA,,0.99,trim implant after metrology disposition
+L045_OP1,L045,1,implant,IMP_P07,Phosphorus,,0,35.9,0,,implant_tech,12.0,RET_MC,,1.31,front-side implant with recipe-specific qualification
+L045_OP2,L045,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,74.6,57.7,585.5,furnace_tech,9.1,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L045_OP3,L045,3,metrology,MET_B,MET_B,,0,30.7,15.4,479.1,metrology_tech,5.0,,,0,"sheet resistance, overlay, and CD verification"
+L046_OP1,L046,1,implant,IMP_BF2,BF2,,0,44.2,0,,implant_tech,12.7,RET_PM,,1.11,front-side implant with recipe-specific qualification
+L046_OP2,L046,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,94.4,56.4,513.1,furnace_tech,11.3,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L046_OP3,L046,3,metrology,MET_PWR,MET_PWR,,0,38.5,10.4,500.0,metrology_tech,8.3,,,0,"sheet resistance, overlay, and CD verification"
+L047_OP1,L047,1,implant,IMP_P07,Phosphorus,,0,34.7,0,,implant_tech,11.8,RET_LB,,1.11,front-side implant with recipe-specific qualification
+L047_OP2,L047,2,furnace,ANL_B,ANL_B,ANL_B,1,81.5,33.5,407.1,furnace_tech,7.2,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L047_OP3,L047,3,metrology,MET_B,MET_B,,0,36.8,11.2,604.9,metrology_tech,7.0,,,0,"sheet resistance, overlay, and CD verification"
+L048_OP1,L048,1,implant,IMP_B11,Boron,,0,53.3,0,,implant_tech,11.8,RET_LA,,1.32,front-side implant with recipe-specific qualification
+L048_OP2,L048,2,furnace,ANL_A,ANL_A,ANL_A,1,77.9,32.1,673.0,furnace_tech,9.7,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L048_OP3,L048,3,metrology,MET_A,MET_A,,0,38.0,11.7,431.3,metrology_tech,5.5,,,0,"sheet resistance, overlay, and CD verification"
+L048_OP4,L048,4,implant,IMP_P07,Phosphorus,,0,26.3,50.7,809.6,implant_tech,9.6,RET_LA,,1.03,trim implant after metrology disposition
+L049_OP1,L049,1,implant,IMP_P07,Phosphorus,,0,37.1,0,,implant_tech,9.7,RET_MC,,1.08,front-side implant with recipe-specific qualification
+L049_OP2,L049,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,92.0,38.8,657.5,furnace_tech,10.0,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L049_OP3,L049,3,metrology,MET_B,MET_B,,0,37.3,18.9,508.0,metrology_tech,7.5,,,0,"sheet resistance, overlay, and CD verification"
+L050_OP1,L050,1,implant,IMP_BF2,BF2,,0,45.2,0,,implant_tech,14.3,RET_PM,,0.94,front-side implant with recipe-specific qualification
+L050_OP2,L050,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,67.5,44.5,524.7,furnace_tech,9.8,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L050_OP3,L050,3,metrology,MET_PWR,MET_PWR,,0,29.4,23.3,499.0,metrology_tech,7.2,,,0,"sheet resistance, overlay, and CD verification"
+L051_OP1,L051,1,implant,IMP_P07,Phosphorus,,0,32.5,0,,implant_tech,11.8,RET_LB,,1.15,front-side implant with recipe-specific qualification
+L051_OP2,L051,2,furnace,ANL_B,ANL_B,ANL_B,1,92.9,35.6,694.8,furnace_tech,6.5,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L051_OP3,L051,3,metrology,MET_B,MET_B,,0,40.7,26.3,544.4,metrology_tech,8.3,,,0,"sheet resistance, overlay, and CD verification"
+L052_OP1,L052,1,implant,IMP_B23,Boron,,0,48.6,0,,implant_tech,13.6,RET_LA,,1.12,front-side implant with recipe-specific qualification
+L052_OP2,L052,2,furnace,ANL_A,ANL_A,ANL_A,1,89.0,40.0,500.0,furnace_tech,7.2,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L052_OP3,L052,3,metrology,MET_A,MET_A,,0,33.2,21.6,490.5,metrology_tech,6.8,,,0,"sheet resistance, overlay, and CD verification"
+L052_OP4,L052,4,implant,IMP_P19,Phosphorus,,0,39.8,64.5,704.0,implant_tech,12.6,RET_LA,,1.05,trim implant after metrology disposition
+L053_OP1,L053,1,implant,IMP_P07,Phosphorus,,0,52.2,0,,implant_tech,11.5,RET_MC,,1.32,front-side implant with recipe-specific qualification
+L053_OP2,L053,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,74.1,29.7,640.2,furnace_tech,6.9,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L053_OP3,L053,3,metrology,MET_B,MET_B,,0,37.5,19.1,576.1,metrology_tech,8.1,,,0,"sheet resistance, overlay, and CD verification"
+L054_OP1,L054,1,implant,IMP_BF2H,BF2,,0,36.3,0,,implant_tech,11.2,RET_PM,,1.09,front-side implant with recipe-specific qualification
+L054_OP2,L054,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,68.1,41.0,499.6,furnace_tech,7.0,,104,0,dopant activation anneal; compatible lots may share a furnace batch
+L054_OP3,L054,3,metrology,MET_PWR,MET_PWR,,0,33.5,10.1,417.4,metrology_tech,5.6,,,0,"sheet resistance, overlay, and CD verification"
+L055_OP1,L055,1,implant,IMP_P19,Phosphorus,,0,33.5,0,,implant_tech,10.9,RET_LB,,0.99,front-side implant with recipe-specific qualification
+L055_OP2,L055,2,furnace,ANL_B,ANL_B,ANL_B,1,88.6,56.2,600.1,furnace_tech,8.2,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L055_OP3,L055,3,metrology,MET_B,MET_B,,0,34.4,22.7,441.8,metrology_tech,5.0,,,0,"sheet resistance, overlay, and CD verification"
+L055_OP4,L055,4,implant,IMP_B11,Boron,,0,36.5,37.4,628.7,implant_tech,13.4,RET_LB,,0.98,trim implant after metrology disposition
+L056_OP1,L056,1,implant,IMP_B11,Boron,,0,36.6,0,,implant_tech,14.0,RET_LA,,1.27,front-side implant with recipe-specific qualification
+L056_OP2,L056,2,furnace,ANL_A,ANL_A,ANL_A,1,65.9,26.2,546.3,furnace_tech,8.1,,112,0,dopant activation anneal; compatible lots may share a furnace batch
+L056_OP3,L056,3,metrology,MET_A,MET_A,,0,33.1,28.0,616.4,metrology_tech,6.6,,,0,"sheet resistance, overlay, and CD verification"
+L056_OP4,L056,4,implant,IMP_P19,Phosphorus,,0,36.3,64.9,591.8,implant_tech,12.3,RET_LA,,1.04,trim implant after metrology disposition
+L057_OP1,L057,1,implant,IMP_P07,Phosphorus,,0,43.4,0,,implant_tech,13.2,RET_MC,,1.04,front-side implant with recipe-specific qualification
+L057_OP2,L057,2,furnace,ANL_MEM,ANL_MEM,ANL_MEM,1,75.2,38.4,588.7,furnace_tech,8.6,,118,0,dopant activation anneal; compatible lots may share a furnace batch
+L057_OP3,L057,3,metrology,MET_B,MET_B,,0,36.3,15.0,423.9,metrology_tech,6.3,,,0,"sheet resistance, overlay, and CD verification"
+L058_OP1,L058,1,implant,IMP_BF2H,BF2,,0,52.9,0,,implant_tech,11.5,RET_PM,,1.04,front-side implant with recipe-specific qualification
+L058_OP2,L058,2,furnace,ANL_PWR,ANL_PWR,ANL_PWR,1,86.5,51.9,610.8,furnace_tech,11.8,,126,0,dopant activation anneal; compatible lots may share a furnace batch
+L058_OP3,L058,3,metrology,MET_PWR,MET_PWR,,0,37.2,22.0,552.8,metrology_tech,6.5,,,0,"sheet resistance, overlay, and CD verification"

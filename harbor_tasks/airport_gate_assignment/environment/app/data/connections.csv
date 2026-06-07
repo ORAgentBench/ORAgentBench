@@ -1,0 +1,11 @@
+connection_id,inbound_flight_id,outbound_flight_id,passenger_count,max_walk_minutes,critical_connection
+C001,F001,F005,42,24,1
+C002,F004,F008,38,24,1
+C003,F005,F011,26,26,0
+C004,F007,F014,36,24,1
+C005,F010,F016,44,24,1
+C006,F012,F020,22,28,0
+C007,F014,F019,32,24,1
+C008,F016,F020,18,28,0
+C009,F021,F027,38,24,1
+C010,F024,F026,44,22,1

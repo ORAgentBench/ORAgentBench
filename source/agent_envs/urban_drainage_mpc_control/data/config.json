@@ -1,0 +1,13 @@
+{
+  "cvar_tail_probability": 0.2,
+  "district_overflow_penalty_per_ml": 642.0,
+  "feasibility_tolerance": 1e-05,
+  "final_storage_penalty_per_ml": 183.5,
+  "first_flush_release_penalty_per_ml": 85.0,
+  "first_flush_slots": 6,
+  "locked_nonanticipative_slots": 4,
+  "planning_horizon_slots": 24,
+  "slot_minutes": 15,
+  "tail_risk_weight": 0.45,
+  "task_name": "urban_drainage_mpc_control"
+}

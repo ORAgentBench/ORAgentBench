@@ -1,0 +1,12 @@
+task: IndustryOR_36_medium
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 2
+  total: 14
+  level: L4
+  band: medium
+rationale: "Medium CBD VRPTW retains 20 customers, five vehicles, appointment choices, traffic-period restrictions, load and timing propagation, breaks, dock capacity, zone access, escort precedence, route conflicts, and vehicle stop limits."

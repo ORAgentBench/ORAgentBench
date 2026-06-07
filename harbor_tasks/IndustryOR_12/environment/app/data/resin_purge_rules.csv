@@ -1,0 +1,4 @@
+month,plant_id,resin_families,max_active_resin_families,max_purge_pairs,notes
+2026-03,P_REDSTAR_MAIN,PET|PP|HDPE,2,1,March resin purge labor limits active resin families.
+2026-05,P_WEST_MOLDING,PET|PP|HDPE,2,1,Color and resin cleaning budget limits mixed resin campaigns.
+2026-07,P_PORT_HUB,PET|PP|HDPE,2,1,Jumbo hub has one validated resin purge slot.

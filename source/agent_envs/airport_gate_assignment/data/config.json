@@ -1,0 +1,30 @@
+{
+  "environment_name": "airport_gate_assignment",
+  "instance_name": "integrated_terminal_day_slice",
+  "source_inspiration": {
+    "primary_article": "Learning-driven feasible and infeasible tabu search for airport gate assignment",
+    "primary_journal": "European Journal of Operational Research",
+    "primary_year": 2022,
+    "primary_doi": "10.1016/j.ejor.2021.12.019",
+    "landside_article": "Robust flight-to-gate assignment with landside capacity constraints",
+    "landside_year": 2021,
+    "landside_doi": "10.1080/03081060.2021.1919347"
+  },
+  "time_unit": "minutes_after_midnight",
+  "remote_apron_positions": 3,
+  "walking_formula": {
+    "same_terminal_base_walk": 4,
+    "walk_minutes_per_grid": 2,
+    "inter_terminal_transfer_minutes": 14,
+    "remote_connection_extra_minutes": 9
+  },
+  "scoring": {
+    "walk_cost_per_passenger_minute": 1.0,
+    "connection_walk_cost_per_passenger_minute": 1.4,
+    "taxi_cost_per_minute": 8.0,
+    "terminal_mismatch_penalty": 550.0,
+    "remote_apron_fixed_penalty": 1800.0,
+    "remote_apron_passenger_penalty": 4.0,
+    "noncritical_connection_excess_penalty": 20.0
+  }
+}

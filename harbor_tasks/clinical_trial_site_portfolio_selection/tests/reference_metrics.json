@@ -1,0 +1,32 @@
+{
+  "best_bound": 20987493.759755477,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 20977130.629959118,
+    "profit": 20977130.629959118,
+    "total_cost": 459541.82679119986
+  },
+  "generated_at": "2026-05-22T07:01:36.979398+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 20977130.629959118,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/clinical_trial_site_portfolio_selection_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 20987493.759755477,
+    "evaluation_objective": 20977130.629959118,
+    "expected_covered_value": 2580.244651604891,
+    "mip_gap": 0.0004940203681401932,
+    "objective": 20977130.62995914,
+    "robust_floor_value": 2580.2445999999986,
+    "selected_sites": 114,
+    "solution": "reference_solutions/clinical_trial_site_portfolio_selection_reference_solution.csv",
+    "status": "gaplimit"
+  },
+  "task_name": "clinical_trial_site_portfolio_selection",
+  "time_limit_seconds": 300.0
+}

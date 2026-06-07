@@ -1,0 +1,42 @@
+{
+  "task_id": "electric_bus_depot_charging",
+  "snapshot_date": "2026-05-15",
+  "primary_sources": [
+    {
+      "title": "Optimal charging strategy for large-scale electric buses considering resource constraints",
+      "year": 2021,
+      "venue": "Transportation Research Part D: Transport and Environment",
+      "doi": "10.1016/j.trd.2021.103009",
+      "url": "https://doi.org/10.1016/j.trd.2021.103009",
+      "retained_structure": "time-indexed electric bus charging with limited charging resources and time-varying electricity price"
+    },
+    {
+      "title": "Matheuristics for a multi-day electric bus assignment and overnight recharge scheduling problem",
+      "year": 2023,
+      "venue": "Transportation Research Part C: Emerging Technologies",
+      "doi": "10.1016/j.trc.2023.104360",
+      "url": "https://doi.org/10.1016/j.trc.2023.104360",
+      "retained_structure": "overnight recharge scheduling with charger scarcity and depot grid capacity"
+    },
+    {
+      "title": "Cost minimizing decisions on equipment and charging schedule for electric buses in a single depot",
+      "year": 2023,
+      "venue": "Transportation Research Part E: Logistics and Transportation Review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554523003253",
+      "retained_structure": "single-depot charging schedule with power-supply limits and switching considerations"
+    }
+  ],
+  "data_policy": "Synthetic medium-scale depot instance derived from published electric-bus charging structures; no proprietary transit data is included.",
+  "scale_reduction": "10 buses, 15 assignable service blocks, 6 chargers, 24 hourly periods, 2 feeders, 3 physical aisles, 4 SOC charging bands, and 6 crew-capacity intervals.",
+  "added_rule_layers": [
+    "joint service-block reassignment and charging schedule",
+    "plug-family to charger-type compatibility",
+    "state-of-charge dependent charging-power tapering",
+    "charger outage windows",
+    "feeder and whole-site import limits including a demand-response event",
+    "aisle-level active-plug limits",
+    "pre-trip inspection no-charge buffers",
+    "minimum charging session length and per-bus session limits",
+    "hourly plug-in and unplug crew capacity"
+  ]
+}

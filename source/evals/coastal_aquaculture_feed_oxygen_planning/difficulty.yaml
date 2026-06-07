@@ -1,0 +1,12 @@
+task: coastal_aquaculture_feed_oxygen_planning
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 1
+  data_scale: 0
+  problem_understanding: 1
+  total: 4
+  level: L2
+  band: easy
+rationale: "Small one-week continuous feed-formula and aeration LP with cage-day ration bounds, protein blending, oxygen safeguards, barge capacity, aerator limits, and fishmeal caps over clear tables."

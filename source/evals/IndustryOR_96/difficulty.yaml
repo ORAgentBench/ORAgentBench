@@ -1,0 +1,12 @@
+task: IndustryOR_96
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 2
+  dynamic_structure: 1
+  data_scale: 1
+  problem_understanding: 2
+  total: 11
+  level: L3
+  band: medium
+rationale: "Steel pipe cutting-stock task requires feasible lot-shift pattern generation, integer pattern-use choices, rank-prefix charges, lot eligibility and release minimums, forbidden pairings, shift commitments, and saw-shift capacity coupling."

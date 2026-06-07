@@ -1,0 +1,31 @@
+month,machine_id,regular_hours,overtime_hours,availability_note
+2026-01,A1,190,20,Normal capacity
+2026-01,A2,230,25,Normal capacity
+2026-01,B1,180,20,Normal capacity
+2026-01,B2,190,20,Normal capacity
+2026-01,B3,170,20,Normal capacity
+2026-02,A1,190,20,Normal capacity
+2026-02,A2,220,25,Priority qualification checks
+2026-02,B1,180,20,Normal capacity
+2026-02,B2,185,20,Priority validation checks
+2026-02,B3,170,20,Normal capacity
+2026-03,A1,185,15,Operator training
+2026-03,A2,225,25,Sterile validation window
+2026-03,B1,178,18,Normal capacity
+2026-03,B2,195,20,Sterile validation window
+2026-03,B3,168,18,Normal capacity
+2026-04,A1,155,15,Preventive maintenance
+2026-04,A2,230,25,Normal capacity
+2026-04,B1,180,20,Normal capacity
+2026-04,B2,190,20,Normal capacity
+2026-04,B3,170,18,Normal capacity
+2026-05,A1,195,20,Normal capacity
+2026-05,A2,230,25,Normal capacity
+2026-05,B1,185,20,Aftermarket lift
+2026-05,B2,190,20,Normal capacity
+2026-05,B3,176,20,Aftermarket lift
+2026-06,A1,190,20,Quarter close
+2026-06,A2,235,25,Quarter close
+2026-06,B1,185,20,Quarter close
+2026-06,B2,195,20,Quarter close
+2026-06,B3,174,20,Quarter close

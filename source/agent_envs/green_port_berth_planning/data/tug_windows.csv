@@ -1,0 +1,5 @@
+window_id,hour_start,hour_end,max_starts,max_departures,note
+CH1,0,8,4,3,morning channel window
+CH2,8,16,4,4,midday channel window
+CH3,16,24,4,4,evening channel window
+CH4,24,36,3,5,overnight channel window

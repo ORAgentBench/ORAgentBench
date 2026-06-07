@@ -1,0 +1,1 @@
+Use binary assignment variables by patient-provider-slot-mode. Enforce one assignment per patient, provider-slot capacity, room/channel/exam capacity, daily provider limits, mode eligibility, and continuity requirements. Minimize weighted wait, preferred-provider, and mode penalties.

@@ -1,0 +1,27 @@
+{
+  "task_name": "robust_microgrid_islanding_dispatch",
+  "source_theme": "Scenario-based robust microgrid scheduling with renewable/load uncertainty, islanding, storage, and electric vehicles.",
+  "inspiration_sources": [
+    {
+      "title": "Two-stage optimal scheduling of an islanded microgrid considering uncertainties of renewable energy",
+      "year": "2024",
+      "url": "https://doi.org/10.1016/j.ijepes.2024.110324",
+      "retained_structure": "islanded microgrid scheduling under renewable uncertainty with energy and reserve decisions"
+    },
+    {
+      "title": "Two-stage robust scheduling and real-time load control of community microgrid with multiple uncertainties",
+      "year": "2024",
+      "url": "https://doi.org/10.1016/j.ijepes.2023.109684",
+      "retained_structure": "two-stage robust day-ahead and real-time dispatch with renewable/load uncertainty and demand response"
+    },
+    {
+      "title": "Distributionally Robust Frequency-Constrained Microgrid Scheduling Towards Seamless Islanding",
+      "year": "2024",
+      "url": "https://arxiv.org/abs/2401.03381",
+      "retained_structure": "unit commitment, reserve, storage, virtual inertia, and islanding security ideas adapted into linear benchmark checks"
+    }
+  ],
+  "data_policy": "All numeric data is synthetic but scaled to a medium industrial energy park. The data is fixed, public, and generated for deterministic benchmark evaluation.",
+  "scale_reduction": "24 hourly periods, 3 thermal units, 2 stationary batteries, 2 EV clusters, 2 renewable sources, and 8 weighted stress scenarios.",
+  "snapshot_date": "2026-05-17"
+}

@@ -1,0 +1,7 @@
+month,channel_id,product_id,min_sales_fraction_of_current_demand,rule_note
+2026-03,C_EVENTS,TBL_OUTDOOR,0.85,spring exhibition contracts must be mostly delivered in-month
+2026-04,C_EVENTS,TBL_OUTDOOR,0.90,spring exhibition contracts must be mostly delivered in-month
+2026-07,C_EDU,TBL_TRAINING,0.92,classroom refit shipments before autumn term
+2026-08,C_EDU,TBL_TRAINING,0.95,classroom refit shipments before autumn term
+2026-11,C_HOSPITALITY,TBL_PREMIUM,0.88,hotel banquet renewals before year-end events
+2026-12,C_HOSPITALITY,TBL_PREMIUM,0.90,hotel banquet renewals before year-end events

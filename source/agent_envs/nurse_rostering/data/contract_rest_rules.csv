@@ -1,0 +1,9 @@
+contract_id,number_of_consecutive_assignments,min_rest_minutes,rule_note
+Contract_1,1,660,Original W7-01 rule: after any single consecutive roster assignment the next detailed shift must allow at least 660 minutes of rest.
+Contract_1,6,2100,Original W7-01 rule: after six consecutive counted roster assignments the next detailed shift must allow at least 2100 minutes of recovery rest.
+Contract_2,1,660,Original W7-01 rule: after any single consecutive roster assignment the next detailed shift must allow at least 660 minutes of rest.
+Contract_2,6,2100,Original W7-01 rule: after six consecutive counted roster assignments the next detailed shift must allow at least 2100 minutes of recovery rest.
+Contract_3,1,660,Original W7-01 rule: after any single consecutive roster assignment the next detailed shift must allow at least 660 minutes of rest.
+Contract_3,6,2100,Original W7-01 rule: after six consecutive counted roster assignments the next detailed shift must allow at least 2100 minutes of recovery rest.
+Contract_4,1,660,Original W7-01 rule: after any single consecutive roster assignment the next detailed shift must allow at least 660 minutes of rest.
+Contract_4,6,2100,Original W7-01 rule: after six consecutive counted roster assignments the next detailed shift must allow at least 2100 minutes of recovery rest.

@@ -1,0 +1,10 @@
+sku_id,lane,min_units,max_units,business_note
+B_MOTOR_CORE,EAST,25,,East service center has a minimum motor-core allocation
+C_CUSHION_INSERT,NORTH,50,,Northern distributor needs cushion inserts for local kit assembly
+G_PREMIUM_BOARD,EAST,20,,East lane carries the premium-board customs entry
+H_DOC_SAMPLE,NORTH,8,,North lane needs sample cartons for receiving inspection
+I_WARRANTY_KIT,NORTH,12,,North distributor warranty kits
+J_RETURN_LABEL,EAST,10,,East distributor returns program
+K_SOLAR_INVERTER,EAST,20,,East distributor launch allocation
+L_COLD_SENSOR,NORTH,24,,North cold-chain service commitment
+M_DG_LABEL_KIT,EAST,12,,DG paperwork bundle follows east convoy

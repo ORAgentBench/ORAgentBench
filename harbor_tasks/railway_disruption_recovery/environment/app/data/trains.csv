@@ -1,0 +1,15 @@
+train_id,origin,destination,direction,planned_departure,min_dwell_minutes,priority,demand,preferred_unit,preferred_crew,allow_cancel,allow_short_turn
+T01,W0,E2,east,18,2,3.0,310,RS1,CR1,1,1
+T02,E2,W0,west,24,2,2.6,260,RS2,CR2,1,1
+T03,W0,E2,east,34,2,2.4,225,RS3,CR3,1,1
+T04,C1,W0,west,48,2,1.8,150,RS4,CR4,1,0
+T05,W0,C1,east,66,2,1.7,140,RS5,CR5,1,0
+T06,E2,C1,west,76,2,2.2,215,RS6,CR6,1,0
+T07,W0,E2,east,96,2,3.0,330,RS7,CR7,1,1
+T08,E2,W0,west,160,2,2.8,290,RS1,CR1,1,1
+T09,W0,E2,east,176,2,2.2,190,RS2,CR2,1,1
+T10,E2,W0,west,198,2,2.0,175,RS3,CR3,1,1
+T11,W0,C1,east,216,2,1.5,125,RS4,CR4,1,0
+T12,C1,E2,east,226,2,1.6,130,RS5,CR5,1,0
+T13,E2,W0,west,242,2,2.4,235,RS6,CR6,1,1
+T14,W0,E2,east,262,2,2.5,255,RS7,CR7,1,1

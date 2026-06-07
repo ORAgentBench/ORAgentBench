@@ -1,0 +1,3 @@
+# Reference Model
+
+The oracle uses a binary assignment model. Each visible order is either rejected or assigned to one eligible fulfillment center and one feasible delivery slot. Previously rejected orders are fixed rejected; previously accepted orders are fixed accepted and either locked to the prior assignment or allowed to move with a change penalty. Capacity constraints are enforced per current wave, fulfillment center, and slot for picker minutes, driver minutes, chilled totes, and cube. Zone acceptance and premium acceptance are hard constraints. The objective maximizes net operating contribution.

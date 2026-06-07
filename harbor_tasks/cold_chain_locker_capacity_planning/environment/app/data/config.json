@@ -1,0 +1,5 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "solver_mip_gap": 0.0005,
+  "unserved_penalty_per_order": 32.0
+}

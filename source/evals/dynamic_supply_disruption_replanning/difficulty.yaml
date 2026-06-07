@@ -1,0 +1,12 @@
+task: dynamic_supply_disruption_replanning
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 3
+  data_scale: 1
+  problem_understanding: 3
+  total: 13
+  level: L4
+  band: medium
+rationale: "Multi-step disruption replanning with setup-linked production, material and lane limits, inventory carryover, frozen or deviation-controlled prior commitments, and event-specific data updates; each stage is still a structured rolling MIP rather than an expert heuristic search."

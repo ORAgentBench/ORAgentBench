@@ -1,0 +1,9 @@
+terminal_id,name,region,reefer_supported,hazmat_allowed,timezone_group
+RDM,Rotterdam Maasvlakte,NL,1,1,CET
+ANT,Antwerp Gateway,BE,1,1,CET
+DUI,Duisburg Intermodal,DE,1,1,CET
+KOL,Cologne North,DE,0,1,CET
+MAN,Mannheim Rail-River,DE,1,0,CET
+STR,Strasbourg Port,FR,1,0,CET
+BAS,Basel Gateway,CH,1,1,CET
+ZEE,Zeebrugge Coastal,BE,1,1,CET

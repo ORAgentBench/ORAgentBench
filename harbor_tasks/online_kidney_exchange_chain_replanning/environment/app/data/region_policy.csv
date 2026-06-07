@@ -1,0 +1,13 @@
+wave,region,min_transplants,max_net_export,sensitized_floor
+1,North,0,2,0
+1,Lake,0,2,0
+1,Metro,0,3,0
+1,South,0,2,0
+2,North,3,2,1
+2,Lake,3,2,2
+2,Metro,4,3,2
+2,South,3,2,1
+3,North,2,2,1
+3,Lake,0,2,0
+3,Metro,3,3,1
+3,South,1,2,0

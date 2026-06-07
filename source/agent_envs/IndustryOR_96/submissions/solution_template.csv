@@ -1,0 +1,3 @@
+row_type,pattern_id,lot_id,shift_id,rank,size_id,quantity
+use,P001,LOT_A,DAY,1,,8
+cut,P001,LOT_A,DAY,,S287,2

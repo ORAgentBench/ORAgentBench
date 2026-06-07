@@ -1,0 +1,7 @@
+shelter_id,name,capacity,wheelchair_capacity,pet_capacity,medical_beds,backup_power,smoke_safe_rating,open_cost,x,y
+S1,Civic Center,260,34,60,50,1,5,15000,-2,1
+S2,West High Gym,210,22,44,38,1,4,12000,-3,5
+S3,Lakeside Arena,240,26,55,28,0,5,13000,3,-3
+S4,County Fairgrounds,185,12,80,12,0,3,8200,9,-2
+S5,North College Fieldhouse,230,30,38,42,1,4,9000,1,13
+S6,Valley Church Hall,150,10,28,14,0,3,5200,8,8

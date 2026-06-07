@@ -1,0 +1,12 @@
+task: portable_battery_swap_rebalancing
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 1
+  total: 5
+  level: L2
+  band: easy
+rationale: "Multi-period battery-swap inventory LP with charged and depleted balances across 12 kiosks and 8 days, onsite charging, depot delivery and pickup pools, energy limits, kiosk capacities, and service floors."

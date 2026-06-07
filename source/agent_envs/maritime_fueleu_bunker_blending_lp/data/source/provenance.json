@@ -1,0 +1,35 @@
+{
+  "adaptation": "Changed the source decision setting into a continuous LP for a liner carrier's 2026 fuel portfolio: first-stage contract lifts and scenario-wise spot purchase, shore-power, and voyage fuel allocation decisions.",
+  "scale": {
+    "fuels": 8,
+    "ports": 10,
+    "scenarios": 24,
+    "spot_supply_rows": 23040,
+    "vessel_classes": 5,
+    "voyages": 360
+  },
+  "source_snapshot_date": "2026-05-22",
+  "sources": [
+    {
+      "retained_structure": "multi-port bunker procurement under stochastic prices and capacity limits",
+      "title": "An eXplainable Multi-Stage Stochastic Optimisation for Bunker Procurement Planning",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4544710",
+      "year": 2023
+    },
+    {
+      "doi": "10.1016/j.jclepro.2023.138182",
+      "retained_structure": "fuel and carbon-price uncertainty for alternative marine fuels",
+      "title": "A stochastic approach for economic valuation of alternative fuels: The case of container ship investments",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959652623023405",
+      "venue": "Journal of Cleaner Production",
+      "year": 2023
+    },
+    {
+      "retained_structure": "well-to-wake GHG-intensity limits and shore-power compliance setting",
+      "title": "Decarbonising maritime transport - FuelEU Maritime",
+      "url": "https://transport.ec.europa.eu/transport-modes/maritime/decarbonising-maritime-transport-fueleu-maritime_en",
+      "year": 2026
+    }
+  ],
+  "task": "maritime_fueleu_bunker_blending_lp"
+}

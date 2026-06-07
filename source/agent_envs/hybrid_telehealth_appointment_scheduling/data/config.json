@@ -1,0 +1,8 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "in_person_mode_penalty": 1.15,
+  "nonpreferred_provider_penalty": 22.0,
+  "solver_mip_gap": 0.0005,
+  "telehealth_mode_penalty": 2.25,
+  "wait_penalty_per_slot_priority": 1.55
+}

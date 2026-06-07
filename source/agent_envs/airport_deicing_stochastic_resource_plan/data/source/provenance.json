@@ -1,0 +1,22 @@
+{
+  "source_title": "A discrete-event simulation tool for airport deicing activities: Dallas-Fort Worth International Airport",
+  "year": 2022,
+  "venue": "SIMULATION",
+  "doi": "10.1177/00375497221101064",
+  "url": "https://journals.sagepub.com/doi/10.1177/00375497221101064",
+  "supporting_source": {
+    "title": "Modeling Deicing Operations in Departure Scheduling using Fast Time Simulation",
+    "year": 2019,
+    "organization": "NASA Ames / KARI",
+    "url": "https://aviationsystems.arc.nasa.gov/publications/2019/2019-70865_Zhu_DASC2019_manuscript.pdf"
+  },
+  "retained_structure": [
+    "airport deicing pads and zones",
+    "scenario uncertainty in deicing demand and service time",
+    "centralized deicing resource allocation before winter operations",
+    "glycol runoff and environmental exposure from deicing fluid use"
+  ],
+  "adaptation": "Synthetic medium-plus benchmark instance. The paper's deicing simulation and airport-specific operations context are transformed into a two-stage stochastic resource-allocation task with 9 zones, 30 flight banks, and 10 storm scenarios. Exact DFW/ICN operational data is not included, and the scenario/resource tables are synthesized to prevent direct memorized reproduction.",
+  "snapshot_date": "2026-05-22",
+  "public_data_policy": "Only synthesized benchmark data is shipped in Harbor. Provenance remains source-side and is excluded from environment/app during export."
+}

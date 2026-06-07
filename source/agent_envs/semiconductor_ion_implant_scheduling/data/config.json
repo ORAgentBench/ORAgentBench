@@ -1,0 +1,11 @@
+{
+  "batch_start_cost": 37.5,
+  "clean_event_cost": 168.0,
+  "flow_time_cost_per_priority_minute": 0.46,
+  "horizon_minutes": 3600,
+  "hot_lot_late_multiplier": 2.55,
+  "operator_check_tolerance_minutes": 0.01,
+  "schedule_timezone": "plant local minutes from Monday 06:00",
+  "setup_cost_per_minute": 6.1,
+  "tardiness_cost_per_priority_minute": 18.7
+}

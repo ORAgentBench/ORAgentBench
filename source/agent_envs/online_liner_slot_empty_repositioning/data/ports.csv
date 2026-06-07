@@ -1,0 +1,7 @@
+port_id,region,initial_std,initial_reefer,yard_capacity,reefer_plug_capacity,gate_out_default,gate_in_default,storage_cost_std,storage_cost_reefer
+SHA,CN,52,14,118,42,58,62,3.8,8.7
+NGB,CN,39,10,96,35,46,48,3.4,8.2
+KHH,TW,24,18,88,39,40,44,3.9,9.5
+SGN,VN,17,9,76,29,34,36,3.1,7.9
+SIN,SG,31,24,109,52,50,55,5.2,10.8
+JKT,ID,13,6,73,24,32,34,2.9,7.1

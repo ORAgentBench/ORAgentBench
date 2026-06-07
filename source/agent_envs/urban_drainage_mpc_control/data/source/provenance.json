@@ -1,0 +1,45 @@
+{
+  "anonymization": "All basin names, capacities, and inflow traces are stylized and do not represent a specific city.",
+  "primary_sources": [
+    {
+      "doi": "10.1016/j.jhydrol.2023.130570",
+      "title": "Real-time model predictive control of urban drainage system in coastal areas",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022169423015123",
+      "venue": "Journal of Hydrology",
+      "year": 2024
+    },
+    {
+      "doi": "10.1016/j.conengprac.2021.104900",
+      "title": "Chance-constrained stochastic MPC of Astlingen urban drainage benchmark network",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0967066121001775",
+      "venue": "Control Engineering Practice",
+      "year": 2021
+    },
+    {
+      "doi": "10.1016/j.jenvman.2023.118974",
+      "title": "Machine learning-based surrogate model assisting stochastic model predictive control of urban drainage systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301479723017620",
+      "venue": "Journal of Environmental Management",
+      "year": 2023
+    }
+  ],
+  "retained_structure": [
+    "multi-period model predictive control horizon",
+    "rainfall and tide scenarios",
+    "surrogate storage-balance drainage dynamics",
+    "pump and gate operating constraints",
+    "travel-time delays for inter-basin transfers",
+    "rolling electrical feeder and channel duty limits",
+    "overflow and downstream release cost tradeoffs",
+    "tail-risk objective component"
+  ],
+  "scale_reduction": {
+    "basins": 12,
+    "controls": 14,
+    "scenarios": 5,
+    "slots": 24
+  },
+  "snapshot_date": "2026-05-18",
+  "source_type": "synthetic benchmark data inspired by recent urban drainage real-time control literature",
+  "task": "urban_drainage_mpc_control"
+}

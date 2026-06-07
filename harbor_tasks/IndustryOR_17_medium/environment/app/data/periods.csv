@@ -1,0 +1,5 @@
+period_id,period_name,sequence,planning_note
+P1,First-light bridge window,1,Use this opening for urgent access before crews lose daylight on ridge and urban sites
+P2,Midday stabilization window,2,Main operating window after debris assessment and additional fuel staging
+P3,Evening contingency window,3,Last safe access window focused on remaining reachable coastal and valley sites
+P4,Night contingency window,4,Late contingency flights after road crews clear secondary access zones

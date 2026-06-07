@@ -1,0 +1,14 @@
+period_id,from_zone,to_zone,vehicle_type,travel_time_multiplier,allowed,description
+P1_SCHOOL_AM,PERIMETER,PERIMETER,ALL,1.18,1,School-zone curb traffic between perimeter sites
+P1_SCHOOL_AM,SOUTH,SOUTH,ALL,1.16,1,South mall school-adjacent queueing
+P2_MIDDAY_LOCKDOWN,SOUTH,WEST,ALL,1.25,1,Civic-event traffic from south retail district to west medical/market district
+P2_MIDDAY_LOCKDOWN,WEST,SOUTH,ALL,1.25,1,Civic-event traffic from west district to south retail district
+P2_MIDDAY_LOCKDOWN,WEST,CORE,ALL,1.00,0,Direct west-to-core movement is closed during the civic-event control window
+P2_MIDDAY_LOCKDOWN,CORE,WEST,ALL,1.00,0,Direct core-to-west movement is closed during the civic-event control window
+P3_AFTERNOON,WEST,CORE,ALL,1.22,1,Afternoon tower approach delay from west district to core
+P3_AFTERNOON,CORE,WEST,ALL,1.22,1,Afternoon tower departure delay toward the west district
+P3_AFTERNOON,PERIMETER,CORE,ALL,1.18,1,Afternoon inbound core access delay
+P4_LATE_CBD,CORE,CORE,electric_box,1.12,1,Late tower-to-tower security screening for electric box trucks
+P4_LATE_CBD,CORE,CORE,compact_van,1.20,1,Late tower-to-tower curb queue for compact van
+P4_LATE_CBD,SOUTH,CORE,ALL,1.00,0,Direct south-to-core movement is closed after the CBD security perimeter starts
+P4_LATE_CBD,CORE,SOUTH,ALL,1.00,0,Direct core-to-south movement is closed after the CBD security perimeter starts

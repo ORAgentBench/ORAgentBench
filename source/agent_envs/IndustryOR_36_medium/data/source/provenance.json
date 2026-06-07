@@ -1,0 +1,9 @@
+{
+  "source_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 36,
+  "seed_difficulty": "Hard",
+  "seed_core": "Vehicle Routing Problem with Hard Time Windows: a depot at (40, 50), 20 customer deliveries, at most 5 vehicles, capacity limits, hard service-start windows, fixed service time, and total-distance minimization.",
+  "expanded_task": "CBD delivery routing with a five-vehicle mixed fleet, optional appointment choices, dock group capacities, vehicle zone access, security escort same-vehicle precedence, and route co-loading conflicts.",
+  "scale_choice": "Keep the original 20-customer scale but add medium-complexity operational rule tables so the task stays in the L3-L4 range rather than becoming a large VRPTW stress test.",
+  "public_data_policy": "The Harbor task exports only public operational tables; this provenance file remains in the source layer and is excluded from Harbor packages."
+}

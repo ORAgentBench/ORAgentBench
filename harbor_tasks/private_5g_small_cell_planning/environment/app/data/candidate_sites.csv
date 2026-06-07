@@ -1,0 +1,17 @@
+site_id,district,site_type,x_km,y_km,build_cost_kusd,annual_opex_kusd,capacity_mbps,fiber_ready,max_zone_assignments
+S01,north,rooftop,1.10,8.40,171.3,26.5,194.2,1,5
+S02,north,street,3.20,7.90,104.4,20.0,173.1,0,3
+S03,north,macro,5.40,8.60,241.9,28.5,324.2,1,7
+S04,east,rooftop,7.70,7.10,163.3,17.4,225.5,1,5
+S05,east,street,8.80,5.20,114.9,23.9,164.9,0,3
+S06,east,rooftop,6.40,4.40,169.2,24.5,212.6,1,5
+S07,central,macro,4.80,5.60,239.9,23.1,356.6,1,7
+S08,central,street,3.30,4.90,108.7,23.2,136.4,0,3
+S09,central,rooftop,5.90,3.10,165.8,18.5,209.8,1,5
+S10,south,street,2.10,2.70,103.2,16.4,162.9,0,3
+S11,south,rooftop,4.10,1.80,163.8,19.4,209.1,1,5
+S12,south,macro,6.80,1.60,249.5,30.2,314.3,1,7
+S13,west,rooftop,0.90,5.80,156.5,18.5,241.0,1,5
+S14,west,street,1.60,4.00,109.6,25.4,146.6,0,3
+S15,west,macro,2.80,6.30,228.7,31.7,313.0,1,7
+S16,harbor,rooftop,8.50,2.40,167.3,21.2,223.1,1,5

@@ -1,0 +1,7 @@
+kit_id,available_units,handoff_minutes,kit_note
+med_pouch,1,5,Single medication pouch shared by certified caregivers.
+wound_kit,1,15,One wound-care kit; handoff requires restocking and signoff.
+infusion_pump,1,10,One portable infusion pump.
+telemetry_kit,1,10,One monitoring kit shared by advanced therapy visits.
+lift_assist,1,10,One compact lift-assist device.
+

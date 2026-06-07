@@ -1,0 +1,17 @@
+slot_id,period_id,bay_id,sequence,customs_window,allowed_container_types,allows_dg,reefer_plug_available,max_loaded_weight_tons,slot_cost,business_note
+AM1_B1,AM1,BAY_1,1,AM,DRY|REEFER,0,0,58,140,Early dry bay before the first customs document handoff
+AM1_B2,AM1,BAY_2,1,AM,DRY|REEFER,0,0,60,145,Second early bay for AM export boxes
+AM2_B1,AM2,BAY_1,2,AM,DRY|REEFER,0,1,50,180,AM bay with a reefer plug and inspection lead
+AM2_B2,AM2,BAY_2,2,AM,DRY,0,0,60,150,Backup dry bay in the late-AM appointment block
+PM1_B1,PM1,BAY_1,3,PM,DRY|REEFER,0,0,60,95,Afternoon low-cost general cargo bay
+PM1_B2,PM1,BAY_2,3,PM,DRY,0,0,60,90,Afternoon dry-only bay with standard crew
+PM2_B1,PM2,BAY_1,4,PM,DRY|REEFER,0,1,50,130,Late afternoon bay with reefer plug availability
+PM2_B2,PM2,BAY_2,4,PM,DRY,0,0,60,105,Late afternoon dry overflow bay
+DG1_B3,DG1,BAY_3,3,DG,DG_DRY,1,0,54,240,Dangerous-goods supervised loading bay
+DG1_B4,DG1,BAY_4,3,DG,DG_DRY,1,0,54,255,Backup dangerous-goods bay with a higher escort charge
+AM3_B1,AM3,BAY_1,2,AM,DRY|REEFER,0,1,56,420,Overflow AM customs slot with plug
+PM3_B2,PM3,BAY_2,4,PM,DRY|REEFER,0,1,56,360,Overflow PM slot after liner inspection
+DG2_B3,DG2,BAY_3,4,DG,DG_DRY,1,0,54,540,Second supervised DG convoy window
+AM4_B1,AM4,BAY_1,2,AM,DRY|REEFER,0,1,56,460,QA-supervised AM overflow slot with reefer plug
+PM4_B2,PM4,BAY_2,5,PM,DRY|REEFER,0,1,58,390,Late QA release slot
+DG3_B3,DG3,BAY_3,4,DG,DG_DRY,1,0,54,620,Second DG convoy slot after label audit

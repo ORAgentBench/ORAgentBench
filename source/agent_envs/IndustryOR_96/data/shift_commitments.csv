@@ -1,0 +1,7 @@
+shift_id,size_id,min_units,max_units,note
+DAY,S842,7,,certified mast sections need same-day inspection
+DAY,S456,18,,rail posts promised to afternoon staging
+SWING,S608,10,,galvanized manifolds use evening coating audit
+SAT,S287,0,18,Saturday overflow should not be dominated by small spacers
+SAT,S314,18,,Saturday crew must stage pump guard tubes for Monday kitting
+NIGHT,S667,10,,night recovery crew clears flanged support tubes for weld prep

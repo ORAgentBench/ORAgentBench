@@ -1,0 +1,4 @@
+rule_id,rule_type,item_id_a,item_id_b,description
+A01,positive,0,3,All cases of item IDs 0 and 3 must be stored in the same bin.
+A02,positive,0,8,All cases of item IDs 0 and 8 must be stored in the same bin.
+I01,incompatible,7,9,No bin may contain both item ID 7 and item ID 9.

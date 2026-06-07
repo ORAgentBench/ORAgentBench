@@ -1,0 +1,7 @@
+vessel_id,window_id,earliest_start,latest_start,note
+V02,TW_V02_A,1,6,deep-draft inbound tide
+V02,TW_V02_B,11,13,secondary tide
+V04,TW_V04_A,4,8,deep-draft inbound tide
+V04,TW_V04_B,14,17,secondary tide
+V08,TW_V08_A,12,15,deep-draft inbound tide
+V08,TW_V08_B,22,24,secondary tide

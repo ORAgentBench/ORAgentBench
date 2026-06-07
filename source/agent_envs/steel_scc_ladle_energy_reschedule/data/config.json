@@ -1,0 +1,26 @@
+{
+  "base_ladle_preheat_min": 7,
+  "caster_break_penalty_per_min": 36.0,
+  "cutback_penalty": 420.0,
+  "electricity_cost_scale": 0.42,
+  "extra_preheat_per_idle_min": 0.055,
+  "ladle_cleanout_min": 22,
+  "ladle_preheat_penalty_per_min": 11.0,
+  "max_hot_idle_before_preheat_min": 120,
+  "max_wait_to_cast_min": 185,
+  "min_transfer_min": {
+    "BOF:CAS": 8,
+    "BOF:LF": 9,
+    "CAS:LF": 7,
+    "LF:CC": 11,
+    "LF:RH": 7,
+    "RH:CC": 13
+  },
+  "oxygen_shortage_penalty_per_tonne": 95.0,
+  "oxygen_vent_penalty_per_tonne": 18.0,
+  "planning_horizon_min": 1260,
+  "scenario_risk_weight_scale": 1.0,
+  "tardiness_penalty_per_priority_min": 18.0,
+  "temperature_loss_penalty_per_c": 7.5,
+  "time_bucket_min": 15
+}

@@ -1,0 +1,6 @@
+day_id,day_index,regional_slot_factor
+DAY1,0,1.0
+DAY2,1,0.96
+DAY3,2,1.04
+DAY4,3,0.92
+DAY5,4,1.08

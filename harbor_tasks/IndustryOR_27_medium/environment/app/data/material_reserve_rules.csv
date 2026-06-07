@@ -1,0 +1,19 @@
+month,material_id,min_unused_units,note
+2026-01,ALLOY,0,No alloy reserve in restart month
+2026-01,POLYMER,80,Polymer reserve for sample rework
+2026-01,CLEAN_PACK,15,Clean-pack reserve for lot validation
+2026-02,ALLOY,0,No alloy reserve in priority month
+2026-02,POLYMER,80,Polymer reserve for sample rework
+2026-02,CLEAN_PACK,15,Clean-pack reserve for lot validation
+2026-03,ALLOY,0,No alloy reserve in sterile validation month
+2026-03,POLYMER,100,Sterile validation keeps polymer reserve
+2026-03,CLEAN_PACK,20,Sterile validation keeps clean-pack reserve
+2026-04,ALLOY,0,No alloy reserve during A1 maintenance
+2026-04,POLYMER,80,Polymer reserve for maintenance disruptions
+2026-04,CLEAN_PACK,20,Clean-pack reserve for maintenance disruptions
+2026-05,ALLOY,0,No alloy reserve during aftermarket lift
+2026-05,POLYMER,80,Polymer reserve for aftermarket returns
+2026-05,CLEAN_PACK,20,Clean-pack reserve for aftermarket returns
+2026-06,ALLOY,0,No alloy reserve at quarter close
+2026-06,POLYMER,100,Quarter close reserve
+2026-06,CLEAN_PACK,25,Quarter close clean-pack reserve

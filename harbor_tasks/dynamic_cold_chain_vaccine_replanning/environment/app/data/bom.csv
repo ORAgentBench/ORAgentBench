@@ -1,0 +1,9 @@
+product_id,material_id,tons_material_per_ton_product
+V_MRNA,LIPID,0.44
+V_MRNA,VIAL,1.0
+V_MRNA,COLD_PACK,0.62
+V_VECTOR,VIAL,0.92
+V_VECTOR,COLD_PACK,0.34
+V_PED,LIPID,0.31
+V_PED,VIAL,1.08
+V_PED,COLD_PACK,0.56

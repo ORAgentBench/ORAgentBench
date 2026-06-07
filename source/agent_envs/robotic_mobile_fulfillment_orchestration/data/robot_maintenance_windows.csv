@@ -1,0 +1,4 @@
+robot_id,start_slot,end_slot,reason
+RB02,18,24,firmware_calibration
+RB04,31,36,lift_table_inspection
+RB06,44,49,battery_health_check

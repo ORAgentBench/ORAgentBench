@@ -1,0 +1,12 @@
+{
+  "selected_instance": "3dBPP_11",
+  "selection_reason": "The article reports 3dBPP_11 and 3dBPP_12 as the smallest instances, each with 38 physical cases. 3dBPP_11 is fully visible in Fig. 1, including dimensions and all extra rules.",
+  "article_doi": "10.1016/j.dib.2023.109309",
+  "data_doi": "10.17632/y258s6d939.2",
+  "transcription_source": "Fig. 1 of the open-access PMC article, plus Mendeley Description.txt for the instance description.",
+  "transcription_notes": [
+    "Coordinates and dimensions use the same unitless integer scale as the benchmark.",
+    "Relation code q=6 is treated as an 'above' relation, as defined in Table 3 of the paper.",
+    "The center-of-mass target is retained as an objective scoring term because no hard tolerance is published."
+  ]
+}

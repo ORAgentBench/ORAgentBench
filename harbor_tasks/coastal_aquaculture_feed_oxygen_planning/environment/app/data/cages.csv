@@ -1,0 +1,9 @@
+cage_id,species,biomass_tonnes,min_feed_kg,max_feed_kg,min_protein_fraction,min_oxygen_mg_l
+C01,salmon,21.4,345.0,432.0,0.405,7.20
+C02,salmon,18.7,302.0,389.0,0.398,7.10
+C03,trout,12.6,188.0,257.0,0.375,6.90
+C04,seabass,14.9,215.0,291.0,0.352,6.70
+C05,salmon,23.1,371.0,458.0,0.410,7.30
+C06,trout,11.8,176.0,238.0,0.368,6.80
+C07,seabass,16.2,241.0,318.0,0.356,6.70
+C08,salmon,19.5,318.0,401.0,0.402,7.10

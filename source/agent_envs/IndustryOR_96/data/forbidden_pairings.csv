@@ -1,0 +1,5 @@
+size_id,conflict_size_id,reason
+S842,S522,shared precision deburring fixture cannot process both lengths in one pipe pattern
+S731,S608,thread protection sleeves collide on mixed long-piece racks
+S456,S842,galvanized post residue cannot share a pattern with certified mast sections
+S667,S456,flanged support tack labels conflict with galvanized post residue in shared rack

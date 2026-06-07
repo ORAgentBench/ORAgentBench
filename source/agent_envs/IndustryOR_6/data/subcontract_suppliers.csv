@@ -1,0 +1,4 @@
+supplier_id,description,fixed_cost_per_quarter_if_used
+SUB_FAST,nearby emergency assembly partner,18000
+SUB_CERT,certified export assembly partner,26000
+SUB_LOW,low-cost overflow partner with narrow capability,21000

@@ -1,0 +1,1 @@
+Integer pack-production MIP with line-family setup binaries, compatible lot-order-line build quantities, line-hour capacity, lot cell availability, fill commitments, and average SOH/safety thresholds.

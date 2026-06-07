@@ -1,0 +1,11 @@
+pickup_id,name,priority_class,corridor_id,service_floor,boarding_bays,medical_share,shelter_in_place_limit_fraction,x,y
+P01,Canyon View Estates,high,C1,0.93,2,0.16,0.05,12,4
+P02,Oak Ridge Apartments,high,C1,0.94,1,0.22,0.04,13,7
+P03,Pine Elementary,standard,C2,0.70,2,0.06,0.10,10,10
+P04,Mesa Mobile Home Park,high,C2,0.83,1,0.18,0.05,14,11
+P05,River Bend Blocks,standard,C3,0.86,2,0.05,0.12,16,5
+P06,Valley Clinic Annex,medical,C3,0.96,1,0.35,0.03,18,7
+P07,North Camp Cabins,remote,C4,0.80,1,0.08,0.15,7,16
+P08,Lake Estates,standard,C4,0.86,2,0.07,0.10,10,15
+P09,Red Bluff Senior Housing,high,C5,0.84,1,0.26,0.04,18,13
+P10,Quarry Road Homes,remote,C5,0.79,1,0.04,0.18,20,10

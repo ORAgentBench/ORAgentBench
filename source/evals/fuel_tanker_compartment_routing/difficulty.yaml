@@ -1,0 +1,12 @@
+task: fuel_tanker_compartment_routing
+difficulty:
+  solving_strategy_requirement: 3
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 3
+  total: 16
+  level: L5
+  band: hard
+rationale: "Rich fuel-tanker CVRP with heterogeneous multi-compartment vehicles, terminal loading slots and bays, hose cleanout, station time windows, product-pairing and unloading precedence rules, access exceptions, rest planning, and multi-candidate route construction."

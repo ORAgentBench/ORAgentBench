@@ -1,0 +1,28 @@
+{
+  "solver_mip_gap": 0.0005,
+  "feasibility_tolerance": 1e-06,
+  "integer_tolerance": 1e-06,
+  "weekly_budget_cap": 101.0,
+  "max_single_protein_fraction": 0.45,
+  "min_daily_protein_types": 2,
+  "min_daily_vegetable_types": 3,
+  "min_daily_green_vegetable_types": 1,
+  "min_daily_warm_vegetable_types": 1,
+  "min_seafood_days": 1,
+  "max_seafood_days": 2,
+  "min_plant_protein_days": 3,
+  "solution_columns": [
+    "variable",
+    "day",
+    "ingredient",
+    "quantity"
+  ],
+  "environment_name": "IndustryOR_14",
+  "source_variant": "hard_prep_inventory_supplier_contracts",
+  "max_active_prep_stations_per_day": 5,
+  "allowed_variables": [
+    "serving",
+    "prep",
+    "carryover"
+  ]
+}

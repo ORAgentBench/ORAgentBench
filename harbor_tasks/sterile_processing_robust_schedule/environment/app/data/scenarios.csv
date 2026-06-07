@@ -1,0 +1,5 @@
+scenario_id,probability,wash_multiplier,assembly_multiplier,sterilizer_multiplier,initial_sterile_multiplier,loaner_delay_min,max_emergency_cycles,wet_pack_risk_multiplier,staff_capacity_factor
+nominal,0.46,1.0,1.0,1.0,1.0,0,5,1.0,1.0
+staff_callout,0.21,1.03,1.32,1.03,0.91,18,4,1.1,0.78
+wet_pack_surge,0.18,1.07,1.09,1.24,0.88,11,4,1.55,0.92
+add_on_trauma,0.15,1.04,1.18,1.08,0.84,27,6,1.22,0.86

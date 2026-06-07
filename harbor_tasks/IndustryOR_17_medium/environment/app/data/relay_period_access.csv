@@ -1,0 +1,49 @@
+period_id,relay_id,accessible,max_period_drops,effectiveness_multiplier,access_note
+P1,R_NORTH_PASS,1,2,1.10,Ridge gap is briefly clear after sunrise
+P1,R_PINE_CREEK,0,0,0.00,Tree-clearing crew not yet through the valley
+P1,R_COAST_LINK,1,2,0.90,Coastal crosswind reduces drop quality
+P1,R_HARBOR_EDGE,1,1,0.85,Harbor cranes share the same approach corridor
+P1,R_CIVIC_CORE,1,2,1.05,Urban rooftop crew is already staged
+P2,R_NORTH_PASS,1,2,1.00,Normal ridge access
+P2,R_PINE_CREEK,1,2,0.95,Valley access opens but visibility remains patchy
+P2,R_COAST_LINK,0,0,0.00,Coastal flight corridor is closed during tide-front gusts
+P2,R_HARBOR_EDGE,1,1,1.00,Harbor approach is available with tower coordination
+P2,R_CIVIC_CORE,1,2,0.95,Urban crane cycle slows during midday traffic controls
+P3,R_NORTH_PASS,0,0,0.00,Ridge landing corridor closes before dusk
+P3,R_PINE_CREEK,1,2,1.05,Valley winds settle late in the day
+P3,R_COAST_LINK,1,2,1.10,Coastal wind shear improves after the front passes
+P3,R_HARBOR_EDGE,1,1,1.05,Harbor tower releases the final evening slot
+P3,R_CIVIC_CORE,0,0,0.00,Rooftop crane crew stands down before night operations
+P1,R_RIVER_PUMP,1,1,0.86,Expanded incident wave access
+P2,R_RIVER_PUMP,1,2,1.00,Expanded incident wave access
+P3,R_RIVER_PUMP,1,2,0.93,Expanded incident wave access
+P1,R_CEDAR_RIDGE,1,1,0.86,Expanded incident wave access
+P2,R_CEDAR_RIDGE,1,2,1.00,Expanded incident wave access
+P3,R_CEDAR_RIDGE,1,2,0.93,Expanded incident wave access
+P1,R_FERRY_POINT,1,1,0.86,Expanded incident wave access
+P2,R_FERRY_POINT,1,2,1.00,Expanded incident wave access
+P3,R_FERRY_POINT,1,2,0.93,Expanded incident wave access
+P1,R_MOUNTAIN_CACHE,1,2,0.95,Generated contingency access rule for expanded relay set
+P1,R_DELTA_MARKET,0,0,0.00,Generated contingency access rule for expanded relay set
+P1,R_WATER_TOWER,1,2,0.95,Generated contingency access rule for expanded relay set
+P1,R_ISLAND_NODE,0,0,0.00,Generated contingency access rule for expanded relay set
+P2,R_MOUNTAIN_CACHE,1,2,0.95,Generated contingency access rule for expanded relay set
+P2,R_DELTA_MARKET,1,2,0.95,Generated contingency access rule for expanded relay set
+P2,R_WATER_TOWER,1,2,0.95,Generated contingency access rule for expanded relay set
+P2,R_ISLAND_NODE,1,2,0.95,Generated contingency access rule for expanded relay set
+P3,R_MOUNTAIN_CACHE,1,2,0.95,Generated contingency access rule for expanded relay set
+P3,R_DELTA_MARKET,1,2,0.95,Generated contingency access rule for expanded relay set
+P3,R_WATER_TOWER,1,2,0.95,Generated contingency access rule for expanded relay set
+P3,R_ISLAND_NODE,1,2,0.95,Generated contingency access rule for expanded relay set
+P4,R_NORTH_PASS,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_PINE_CREEK,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_COAST_LINK,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_HARBOR_EDGE,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_CIVIC_CORE,1,2,0.98,Generated contingency access rule for expanded relay set
+P4,R_RIVER_PUMP,1,2,0.98,Generated contingency access rule for expanded relay set
+P4,R_CEDAR_RIDGE,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_FERRY_POINT,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_MOUNTAIN_CACHE,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_DELTA_MARKET,1,2,0.88,Generated contingency access rule for expanded relay set
+P4,R_WATER_TOWER,1,2,0.98,Generated contingency access rule for expanded relay set
+P4,R_ISLAND_NODE,1,2,0.88,Generated contingency access rule for expanded relay set

@@ -1,0 +1,6 @@
+scenario_id,probability,description,smoke_severity,global_travel_multiplier,warning_time_min,min_shelter_smoke_rating
+SLOW_WIND,0.30,slow wind with westward flame front,2,1.00,0,3
+WIND_SHIFT,0.24,midday wind shift blocks northern exits,3,1.14,0,4
+NIGHT_IGNITION,0.18,night ignition with delayed public warning,2,1.08,20,3
+RED_FLAG,0.16,red flag wind with fast closure pressure,4,1.24,0,4
+SPOT_FIRE,0.12,spot fire isolates quarry and lake corridors,3,1.18,0,4

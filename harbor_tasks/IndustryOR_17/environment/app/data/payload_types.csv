@@ -1,0 +1,4 @@
+payload_type,payload_name,loaded_km_per_liter,empty_return_km_per_liter,fixed_fuel_liters_per_trip,prep_hours_per_trip,handling_note
+HEAVY_REPAIR,Heavy repair kit,2.0,4.0,100,1.6,High tool coverage but fuel intensive
+LIGHT_REPAIR,Light repair kit,3.0,4.0,100,1.0,Faster handling and better distance efficiency
+MICRO_RELAY,Portable micro-relay kit,3.4,4.4,85,0.8,Lightweight fallback kit for line-of-sight service

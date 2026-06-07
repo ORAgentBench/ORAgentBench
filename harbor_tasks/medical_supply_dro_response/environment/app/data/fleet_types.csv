@@ -1,0 +1,5 @@
+fleet_type,capacity_load,cold_chain_capable,rough_road_capable,airlift_capable,fixed_trip_cost,max_travel_time_hours
+box_truck,155,0,0,0,420,15
+reefer_van,92,1,0,0,560,13
+high_clearance,74,0,1,0,690,18
+airlift,48,1,1,1,1950,99

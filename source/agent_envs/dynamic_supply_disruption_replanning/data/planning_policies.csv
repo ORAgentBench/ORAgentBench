@@ -1,0 +1,4 @@
+stage,start_week,reserve_multiplier_next_week_demand,material_robust_discount,replan_change_penalty_per_ton
+initial,1,0.18,0.92,0
+week2,2,0.11,1.0,18
+week4,4,0.06,1.0,24

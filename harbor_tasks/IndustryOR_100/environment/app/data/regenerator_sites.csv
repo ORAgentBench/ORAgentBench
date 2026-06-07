@@ -1,0 +1,4 @@
+node_id,region,max_services,notes
+C,core,3,Packet inspection site can also regenerate protected optical slots.
+H,east,2,East-side regeneration room.
+J,south,2,South-side regeneration room.

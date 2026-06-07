@@ -1,0 +1,6 @@
+printer_id,cell,technology,available_hours,medical_certified
+P01,north,SLS,47.6,1
+P02,north,SLA,42.3,1
+P03,central,MJF,51.8,0
+P04,central,SLS,39.7,0
+P05,south,SLA,45.4,1

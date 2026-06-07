@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda env *)",
+      "Bash(python3 -c \"import gurobipy; print\\('gurobi', gurobipy.gurobi.version\\(\\)\\)\")",
+      "Bash(python3 -c \"from ortools.sat.python import cp_model; print\\('ortools available'\\)\")",
+      "Bash(python3 -c \"import pulp; print\\('pulp available'\\)\")",
+      "Bash(python3 -c \"import numpy; print\\('numpy', numpy.__version__\\)\")",
+      "Bash(python3 -c \"import pandas; print\\('pandas', pandas.__version__\\)\")",
+      "Bash(conda run -n or python3 -c ' *)",
+      "Bash(conda run *)",
+      "Bash(/opt/miniconda3/envs/or/bin/python *)"
+    ]
+  }
+}

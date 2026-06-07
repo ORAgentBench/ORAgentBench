@@ -1,0 +1,25 @@
+{
+  "edge_budget_km_equivalent": 18.4,
+  "node_budget_km_equivalent": 6.4,
+  "capex_budget_mcad": 71.0,
+  "max_total_projects": 27,
+  "max_downtown_disruption_projects": 11,
+  "min_equity_capex_fraction": 0.36,
+  "impedance": {
+    "breakpoint_1_minutes": 20.0,
+    "breakpoint_2_minutes": 40.0,
+    "slope_1_per_minute": 0.015,
+    "slope_2_per_minute": 0.035
+  },
+  "objective": "maximize sum over OD pairs of resident_weight * job_opportunities * impedance(shortest low-stress travel time)",
+  "stress_rule": {
+    "low_stress_edges": "Always usable.",
+    "high_stress_edges": "Usable only when their edge-upgrade project is selected and endpoint high-stress intersection rules are satisfied.",
+    "high_stress_nodes": "A high-stress node is passable for upgraded high-stress edges if its node treatment is selected or all incident high-stress edge-upgrade projects are selected."
+  },
+  "solution_schema": {
+    "selected_projects": [
+      "project_id"
+    ]
+  }
+}

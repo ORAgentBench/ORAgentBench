@@ -1,0 +1,6 @@
+quarter,customer_id,product_id,min_ship_fraction_of_current_demand,rule_note
+2026Q2,C_STRATEGIC,PROD_II,0.88,strategic OEM line-down risk
+2026Q3,C_STRATEGIC,PROD_III,0.90,peak build commitment
+2026Q4,C_EXPORT,PROD_V,0.86,container booking commitment
+2027Q3,C_EXPORT,PROD_VI,0.92,export peak-season service promise
+2027Q4,C_STRATEGIC,PROD_VI,0.90,year-end OEM installation window

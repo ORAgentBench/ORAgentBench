@@ -1,0 +1,2 @@
+vehicle_id,stop_sequence,customer_id,appointment_id,arrival_time,service_start_time,departure_time
+TRK1,1,C02,C02_PRIMARY,0,825,915

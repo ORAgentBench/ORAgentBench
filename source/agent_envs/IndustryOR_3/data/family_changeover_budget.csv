@@ -1,0 +1,4 @@
+month,plant_id,family_id,product_ids,max_active_campaigns,notes
+2026-03,P_NORTH,CORE,TBL_STD|TBL_COMPACT|TBL_TRAINING,2,March labor plan allows only two core-table campaigns in North.
+2026-05,P_SOUTH,SEASONAL,TBL_OUTDOOR|TBL_PREMIUM,1,South plant has one seasonal-table tooling window in May.
+2026-08,P_NORTH,CORE,TBL_STD|TBL_COMPACT|TBL_TRAINING,2,Back-to-school tooling budget limits active campaigns.

@@ -1,0 +1,4 @@
+month,plant_id,channel_id,product_ids,min_direct_fraction_from_plant,notes
+2026-04,P_REDSTAR_MAIN,C_MEDICAL,CTR_1500_ROUND|CTR_2500_RECT,0.45,Medical packaging needs qualified Redstar cleanroom supply.
+2026-06,P_WEST_MOLDING,C_FOOD_SERVICE,CTR_4000_DEEP|CTR_6000_SQUARE,0.40,Food-service demand needs West Molding hygiene campaign coverage.
+2026-08,P_PORT_HUB,C_INDUSTRIAL,CTR_12000_DRUM|CTR_18000_JUMBO,0.35,Bulk industrial accounts need port hub audited campaign coverage.

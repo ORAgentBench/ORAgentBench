@@ -1,0 +1,15 @@
+supplier_id,supplier_name,ingredient_id,lead_time_days,minimum_order_units,reliability_score,context_note
+NORTHSIDE_MEATS,Northside Meats,CHICKEN,2,20,0.96,Relevant purchasing context but not a planning constraint
+NORTHSIDE_MEATS,Northside Meats,EGG,1,12,0.94,Relevant purchasing context but not a planning constraint
+NORTHSIDE_MEATS,Northside Meats,TURKEY,2,12,0.93,Relevant purchasing context but not a planning constraint
+HARBOR_SEAFOOD,Harbor Seafood,SALMON,3,8,0.90,Relevant purchasing context but not a planning constraint
+RIVER_BEAN,River Bean Foods,TOFU,1,16,0.97,Relevant purchasing context but not a planning constraint
+DRY_GOODS_CO,Dry Goods Co,LENTILS,5,25,0.99,Relevant purchasing context but not a planning constraint
+DRY_GOODS_CO,Dry Goods Co,PEAS,4,18,0.95,Relevant purchasing context but not a planning constraint
+GREEN_VALLEY,Green Valley Produce,BROCCOLI,1,10,0.92,Relevant purchasing context but not a planning constraint
+GREEN_VALLEY,Green Valley Produce,CARROTS,1,10,0.95,Relevant purchasing context but not a planning constraint
+GREEN_VALLEY,Green Valley Produce,SPINACH,1,8,0.89,Relevant purchasing context but not a planning constraint
+GREEN_VALLEY,Green Valley Produce,BELL_PEPPER,1,8,0.91,Relevant purchasing context but not a planning constraint
+GREEN_VALLEY,Green Valley Produce,ZUCCHINI,1,8,0.93,Relevant purchasing context but not a planning constraint
+GREEN_VALLEY,Green Valley Produce,SWEET_POTATO,1,10,0.96,Relevant purchasing context but not a planning constraint
+URBAN_FUNGI,Urban Fungi,MUSHROOMS,2,6,0.88,Relevant purchasing context but not a planning constraint

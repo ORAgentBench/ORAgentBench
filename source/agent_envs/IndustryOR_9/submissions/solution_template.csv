@@ -1,0 +1,10 @@
+variable,month,product,plant,supplier,channel,family,quantity
+family_active,,,,,,AIRPLANE,1
+product_launch,,PLANE_GLIDER,,,,,1
+plant_setup,2026-01,PLANE_GLIDER,P_WOODSHOP,,,,1
+supplier_use,2026-03,,,S_IMPORT,,,1
+production,2026-01,PLANE_GLIDER,P_WOODSHOP,,,,1200
+outsourcing,2026-03,PLANE_GLIDER,,S_IMPORT,,,400
+sales,2026-01,PLANE_GLIDER,,,C_ECOMM,,300
+backorder,2026-01,PLANE_GLIDER,,,C_ECOMM,,0
+inventory,2026-01,PLANE_GLIDER,,,,,900

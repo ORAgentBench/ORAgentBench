@@ -1,0 +1,5 @@
+rule_id,leg_id,priority,min_teu,description
+PS_SIN_SHA_CONTRACT,L09,contract,6,Carrier must preserve contract customer space on the congested Shanghai-bound sailing after the Singapore berth-labor slowdown.
+PS_NGB_SIN_PREMIUM,L11,premium,5,Premium electronics bookings retain a protected slot block on the NGB-SIN leg after the service bulletin.
+PS_SGN_KHH_CONTRACT,L16,contract,15,The final medical-reefer wave raises the contract-protected block on the Vietnam-Taiwan feeder.
+PS_SIN_JKT_PREMIUM,L20,premium,20,Indonesia reefer and retail cargo receive a protected premium block after the Jakarta yard incident.

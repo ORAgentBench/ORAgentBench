@@ -1,0 +1,1 @@
+Use binary assignment variables over workload, eligible region, and feasible start. Enforce one assignment per workload, slot capacity, and a weighted green-energy floor. Minimize carbon, energy, latency, transfer, and deferral costs.

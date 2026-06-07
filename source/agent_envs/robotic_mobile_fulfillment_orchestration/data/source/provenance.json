@@ -1,0 +1,33 @@
+{
+  "anonymization": "No proprietary warehouse data are included.",
+  "scale_reduction": "42 orders, 30 pods, 36 SKUs, 6 robots, 3 stations, 72 five-minute slots, robot maintenance windows, and four customer promise groups; data are synthetic and deterministic.",
+  "snapshot_date": "2026-05-17",
+  "source_type": "synthesized benchmark data anchored to recent RMFS optimization literature",
+  "sources": [
+    {
+      "doi": "10.1016/j.cor.2024.106571",
+      "retained_structure": "order sequencing, rack allocation, rack scheduling, robot routing, travel and tardiness tradeoff, decomposition/VNS motivation",
+      "title": "Optimal resource allocation and routing in robotic mobile fulfillment systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305054824000431",
+      "venue": "Computers & Operations Research",
+      "year": 2024
+    },
+    {
+      "doi": "10.1016/j.tre.2024.103930",
+      "retained_structure": "integrated order-station-pod-robot routing decisions and VNS-style practical solution motivation",
+      "title": "Joint optimization of order picking and replenishment in robotic mobile fulfillment systems",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1366554524005210",
+      "venue": "Transportation Research Part E",
+      "year": 2024
+    },
+    {
+      "doi": "10.48550/arXiv.2605.03842",
+      "retained_structure": "event-driven industrial pressure, strong coupling of order allocation and robot scheduling, fast-response requirement",
+      "title": "SOAR: Real-Time Joint Optimization of Order Allocation and Robot Scheduling in Robotic Mobile Fulfillment Systems",
+      "url": "https://arxiv.org/abs/2605.03842",
+      "venue": "arXiv",
+      "year": 2026
+    }
+  ],
+  "task": "robotic_mobile_fulfillment_orchestration"
+}

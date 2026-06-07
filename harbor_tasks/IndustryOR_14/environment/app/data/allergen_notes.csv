@@ -1,0 +1,15 @@
+ingredient_id,contains_major_allergen,allergen_family,handling_note
+CHICKEN,0,none,No major allergen flag
+SALMON,1,fish,Requires seafood cleanout on the grill line when prepped
+TOFU,1,soy,Vegetarian program accepts soy ingredients
+LENTILS,0,none,No major allergen flag
+EGG,1,egg,Requires egg cleanout on the cold-prep line when prepped
+TURKEY,0,none,No major allergen flag
+BROCCOLI,0,none,No major allergen flag
+CARROTS,0,none,No major allergen flag
+SPINACH,0,none,No major allergen flag
+BELL_PEPPER,0,none,No major allergen flag
+MUSHROOMS,0,none,No major allergen flag
+ZUCCHINI,0,none,No major allergen flag
+PEAS,0,none,No major allergen flag
+SWEET_POTATO,0,none,No major allergen flag

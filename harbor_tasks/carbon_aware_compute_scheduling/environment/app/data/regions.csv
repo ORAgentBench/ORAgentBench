@@ -1,0 +1,8 @@
+region_id,region_name,grid_zone,base_latency_ms,data_residency,opex_multiplier
+pnw,Pacific Northwest,west,24,US,0.98
+norcal,Northern California,west,19,US,1.08
+midwest,Upper Midwest,central,33,US,0.94
+texas,Texas Interconnect,south,45,US,0.91
+virginia,Northern Virginia,east,17,US,1.03
+georgia,Georgia Cloud Campus,southeast,39,US,0.95
+quebec,Quebec Hydro,canada,58,NA,0.96

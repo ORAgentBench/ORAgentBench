@@ -1,0 +1,5 @@
+terminal_id,region,daily_rack_notes
+T_NORTH,north inland,rail-fed rack with weather-sensitive additive line
+T_RIVER,river corridor,barge-fed rack exposed to river lock congestion
+T_COAST,coastal import terminal,marine terminal with storm surge curtailments
+T_INLAND,inland refinery,reliable but longer haul refinery rack

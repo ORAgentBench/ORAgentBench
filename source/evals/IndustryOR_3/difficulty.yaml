@@ -1,0 +1,12 @@
+task: IndustryOR_3
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 2
+  constraint_coupling: 2
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 3
+  total: 12
+  level: L4
+  band: medium
+rationale: "Twelve-month foldable-table S&OP MIP links workforce, hiring and firing, plant-product setup, outsourcing activation, production, sales, backorders, inventory, warehouse capacity, service rules, and fulfillment windows over many long-table decisions."

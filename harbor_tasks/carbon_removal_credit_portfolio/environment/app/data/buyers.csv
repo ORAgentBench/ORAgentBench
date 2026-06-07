@@ -1,0 +1,7 @@
+buyer_id,sector,home_region,target_tonnes,budget_kusd,min_durable_share,min_home_region_share,max_single_project_share
+B01,cloud,NA,1840.0,472.8,0.54,0.22,0.38
+B02,aviation,EU,1325.0,391.7,0.62,0.18,0.42
+B03,food,LATAM,960.0,213.4,0.35,0.25,0.44
+B04,pharma,EU,1120.0,338.9,0.58,0.20,0.40
+B05,fintech,APAC,780.0,183.6,0.30,0.16,0.46
+B06,shipping,NA,1510.0,367.5,0.47,0.21,0.41

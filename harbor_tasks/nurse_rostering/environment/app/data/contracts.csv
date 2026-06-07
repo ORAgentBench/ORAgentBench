@@ -1,0 +1,5 @@
+contract_id,min_assignments,max_assignments,min_work_minutes,max_work_minutes,average_work_minutes,working_weekdays,max_consecutive_working_days,max_consecutive_days_off,min_rest_minutes,max_sundays,max_weekends,max_holidays,complete_weekend,minimum_night_gap_days
+Contract_1,20,22,8640,9504,432,Mon;Tue;Wed;Thu;Fri,8,6,660,5,5,5,0,4
+Contract_2,20,22,6480,7128,324,Mon;Tue;Wed;Thu;Fri,8,6,660,5,5,5,0,4
+Contract_3,7,9,2268,2916,324,Tue;Fri,8,6,660,5,5,5,0,4
+Contract_4,20,22,7776,8553,388,Mon;Tue;Wed;Thu;Fri,8,6,660,5,5,5,0,4

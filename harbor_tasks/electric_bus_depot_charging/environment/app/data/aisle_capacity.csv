@@ -1,0 +1,4 @@
+aisle_id,hour_start,hour_end,max_active_buses
+A1,0,24,2
+A2,0,24,2
+A3,0,24,1

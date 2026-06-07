@@ -1,0 +1,9 @@
+relay_id,forecast_ceiling_m,wind_gust_kph,icing_risk,context_note
+R_NORTH_PASS,850,42,medium,Weather context only; eligibility table carries hard restrictions
+R_PINE_CREEK,900,30,low,Weather context only
+R_COAST_LINK,700,55,medium,Weather context only; heavy restriction is in eligibility table
+R_HARBOR_EDGE,760,48,medium,Weather context only
+R_CIVIC_CORE,1200,25,low,Weather context only
+R_RIVER_PUMP,,,,
+R_CEDAR_RIDGE,,,,
+R_FERRY_POINT,,,,

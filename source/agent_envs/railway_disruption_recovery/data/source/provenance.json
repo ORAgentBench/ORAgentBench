@@ -1,0 +1,30 @@
+{
+  "primary_source_title": "Passenger service-oriented timetable rescheduling for large-scale disruptions in a railway network: A heuristic-based alternating direction method of multipliers",
+  "primary_source_year": 2024,
+  "primary_source_journal": "Omega",
+  "primary_source_doi": "10.1016/j.omega.2024.103040",
+  "primary_source_url": "https://www.sciencedirect.com/science/article/pii/S0305048324000070",
+  "related_sources": [
+    {
+      "title": "A data-driven mixed-integer linear programming approach for real-time rescheduling of urban rail transit under rolling stock faults",
+      "year": 2024,
+      "journal": "Transportation Research Part C",
+      "doi": "10.1016/j.trc.2024.104893"
+    },
+    {
+      "title": "From railway disruptions to recovery: An improved Benders decomposition for the dynamic train timetable rescheduling and rolling stock reassignment",
+      "year": 2026,
+      "journal": "Computers & Industrial Engineering",
+      "doi": "10.1016/j.cie.2025.111794"
+    }
+  ],
+  "retained_structure": [
+    "large-disruption passenger-oriented timetable recovery",
+    "infrastructure blockage and headway conflict handling",
+    "rolling-stock chainability",
+    "connection protection and cancellation penalties",
+    "finite-budget heuristic recovery strategy"
+  ],
+  "data_policy": "Synthetic corridor data generated for ORAgentBench from the operational structure of the literature; no proprietary railway timetable is included.",
+  "snapshot_date": "2026-05-17"
+}

@@ -1,0 +1,5 @@
+role_id,contract_type,min_assignments,max_assignments,note
+CASHIER,REGULAR,132,152,Core cashier roster contract band
+STOCK,REGULAR,184,206,Core stock roster contract band
+LEAD,REGULAR,40,48,Manager roster must include enough lead assignments across the week
+FLEX,RELIEF,24,44,Relief pool is available but capped by weekly staffing agreement

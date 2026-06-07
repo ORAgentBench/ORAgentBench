@@ -1,0 +1,9 @@
+{
+  "source_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 100,
+  "seed_difficulty": "Hard",
+  "seed_core": "Directed network path selection from A to E through required service node C, maximizing bottleneck bandwidth defined as the minimum bandwidth on the chosen path.",
+  "expanded_task": "Telecom service-chain routing with a primary path and a warm backup path, both passing through C, with latency ceilings, backup bandwidth floor, link disjointness, and shared-risk group disjointness.",
+  "scale_choice": "Expanded from 5 seed nodes to 10 network nodes and 30 directed links. The task stays medium-scale but requires bottleneck-path, path-continuity, service-node, and disjointness reasoning.",
+  "public_data_policy": "The Harbor task exports public network tables only; this provenance file remains in the source layer and is excluded from Harbor packages."
+}

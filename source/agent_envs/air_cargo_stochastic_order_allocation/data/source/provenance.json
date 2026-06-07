@@ -1,0 +1,16 @@
+{
+  "source_title": "An intelligent stochastic optimization approach for air cargo order allocation under carbon emission constraints",
+  "year": 2025,
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0319973",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0319973",
+  "retained_structure": [
+    "air cargo order assignment to aircraft",
+    "uncertain customer order realization represented by scenarios",
+    "weight and volume aircraft capacity limits",
+    "transport cost, delivery delay, and carbon emission penalties"
+  ],
+  "adaptation": "Synthetic medium-plus benchmark instance inspired by the paper's stochastic air-cargo order allocation setting. The paper's high-dimensional order-allocation structure is reduced to 42 booking requests, 7 aircraft, and 12 scenarios, with additional realistic route eligibility, cold-chain, hazmat, widebody, service-floor, and scenario-specific capacity rules.",
+  "snapshot_date": "2026-05-22",
+  "public_data_policy": "Only synthesized benchmark data is shipped in Harbor. Provenance remains source-side and is excluded from environment/app during export."
+}

@@ -1,0 +1,14 @@
+{
+  "parent_task": "IndustryOR_12",
+  "variant": "medium",
+  "preserved_core": [
+    "container production, setup activation, resin capacity, direct/substitute fulfillment, inventory, and contract planning"
+  ],
+  "simplifications": [
+    "6 months instead of 9",
+    "6 products instead of 9",
+    "2 plants instead of 3",
+    "3 channels instead of 4",
+    "only contracts fully contained in the shorter horizon"
+  ]
+}

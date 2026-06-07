@@ -1,0 +1,7 @@
+warehouse_id,region,open_cost,storage_capacity,outbound_capacity,cold_chain,flood_hardened,airport_access
+W_NORTH,north,52000,7600,2600,1,1,0
+W_EAST,east,47000,6900,2300,1,0,0
+W_SOUTH,south,45500,6800,2250,0,1,0
+W_CENTRAL,central,63500,8700,3000,1,1,1
+W_COAST,coast,38500,5600,1800,0,0,0
+W_AIRPORT,metro,69000,7200,3400,1,1,1

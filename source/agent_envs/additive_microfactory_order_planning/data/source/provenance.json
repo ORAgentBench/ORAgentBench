@@ -1,0 +1,8 @@
+{
+  "task": "additive_microfactory_order_planning",
+  "source_type": "synthetic benchmark from additive manufacturing order-planning practice",
+  "inspiration": "Capacitated lot planning with printer-material compatibility and setup activation for distributed 3D-printing cells.",
+  "snapshot_date": "2026-05-19",
+  "public_raw_data_in_harbor": false,
+  "scale": "5 printers, 5 materials, 20 orders, sparse printer-material eligibility"
+}

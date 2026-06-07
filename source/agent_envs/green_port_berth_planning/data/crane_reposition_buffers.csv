@@ -1,0 +1,5 @@
+rule_id,from_berth,to_berth,min_crane_count,min_reposition_hours,note
+MOVE_N12,B1,B2,3,1,north rail crane train needs one hour to shift between adjacent berths
+MOVE_N21,B2,B1,3,1,north rail crane train needs one hour to shift between adjacent berths
+MOVE_S45,B4,B5,3,1,south rail crane train needs one hour to shift between adjacent berths
+MOVE_S54,B5,B4,3,1,south rail crane train needs one hour to shift between adjacent berths

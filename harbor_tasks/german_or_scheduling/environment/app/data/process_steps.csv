@@ -1,0 +1,8 @@
+process_step,starts_at,resource_note
+anesthesia_induction,planned_start_minute,anesthesia pod is needed
+surgical_lead_in,after anesthesia induction,room and surgical team are preparing
+incision_to_closure,after surgical lead-in,main surgical work
+surgical_lead_out,after closure,surgical finish and handoff
+anesthesia_emergence,after surgical lead-out,anesthesia pod is needed again
+cleaning_reset,after patient leaves OR,room unavailable to next case
+pacu_recovery,after anesthesia emergence,PACU bed is needed

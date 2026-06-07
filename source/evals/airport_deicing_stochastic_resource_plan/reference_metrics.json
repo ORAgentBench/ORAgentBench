@@ -1,0 +1,29 @@
+{
+  "best_bound": 34041.816834058554,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 34058.1896688986,
+    "total_cost": 34058.1896688986
+  },
+  "generated_at": "2026-05-21T17:40:05.087600+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 34058.1896688986,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/airport_deicing_stochastic_resource_plan_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 34041.816834058554,
+    "evaluation_objective": 34058.1896688986,
+    "mip_gap": 0.0004809624268839378,
+    "objective": 34058.1896688986,
+    "solution": "reference_solutions/airport_deicing_stochastic_resource_plan_reference_solution.csv",
+    "status": "gaplimit",
+    "total_trucks": 17.0
+  },
+  "task_name": "airport_deicing_stochastic_resource_plan",
+  "time_limit_seconds": 300.0
+}

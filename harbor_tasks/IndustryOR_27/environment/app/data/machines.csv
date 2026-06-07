@@ -1,0 +1,6 @@
+machine_id,stage,machine_name,regular_cost_per_hour,overtime_premium_per_hour,business_note
+A1,A,Milling cell A1,18,9,Flexible older machining cell
+A2,A,Milling cell A2,20,10,Validated high-precision machining cell
+B1,B,Finish line B1,16,8,General finishing line
+B2,B,Finish line B2,24,13,Sterile and precision finishing line
+B3,B,Finish line B3,15,7,Low-cost general finishing line

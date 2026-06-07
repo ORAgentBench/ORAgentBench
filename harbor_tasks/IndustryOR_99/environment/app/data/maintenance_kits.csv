@@ -1,0 +1,3 @@
+kit_id,component_ids,min_total_spares,max_total_spares,notes
+KIT_CONTROL,C02|C05,5,7,Processor and memory field kit must be stocked as a compatible package.
+KIT_SENSOR_ACT,C01|C06|C07,6,9,Sensor and actuator service kit must fit one technician case.

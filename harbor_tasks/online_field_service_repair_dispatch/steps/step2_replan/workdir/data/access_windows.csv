@@ -1,0 +1,5 @@
+ticket_id,window_id,earliest_start_minute,latest_start_minute,reason
+FS021,W2-NORTH-ESCORT,390,455,police escort for high-risk apartment equipment room
+FS027,W2-EAST-UTILITY,258,315,utility switching clearance for damaged power cabinet
+FS032,W2-EAST-FOLLOWUP,340,430,post-clearance cabinet verification window
+FS037,W2-EAST-LANE,430,520,municipal lane closure access period

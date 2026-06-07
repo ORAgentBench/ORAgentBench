@@ -1,0 +1,12 @@
+task: offshore_wind_maintenance
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 1
+  problem_understanding: 3
+  total: 13
+  level: L4
+  band: medium
+rationale: "Weather-approved offshore maintenance dispatch with route-pattern selection, mandatory and preventive work-order assignment, vessel/day limits, route turnaround, technician and spare capacities, fatigue, cable capability, downtime, lateness, and opportunity-credit coupling."

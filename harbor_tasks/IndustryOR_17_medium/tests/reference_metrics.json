@@ -1,0 +1,248 @@
+{
+  "best_bound": 0.061979017958957314,
+  "best_bound_source": "reference_objective_no_valid_global_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 0.061979017958957314,
+    "profit": 0.061979017958957314
+  },
+  "generated_at": "2026-05-25T05:05:40.052519+00:00",
+  "mip_gap": 0.0005,
+  "notes": [
+    "Reference objective is used as the quality anchor; no valid global upper bound is claimed for this heuristic/nonlinear scenario formulation."
+  ],
+  "objective_sense": "maximize",
+  "quality_formula": "if no valid global bound, anchor quality at the reference objective; improvements are clipped to the maximum quality score",
+  "reference_objective": 0.061979017958957314,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/IndustryOR_17_medium_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 0.061979017958957314,
+    "evaluation": {
+      "aircraft_period_usage": {
+        "P1/CARGO_HAWK": {
+          "fuel_liters": 1055.0,
+          "prep_hours": 3.5200000000000005,
+          "trips": 2.0
+        },
+        "P1/GUARDIAN": {
+          "fuel_liters": 0.0,
+          "prep_hours": 0.0,
+          "trips": 0.0
+        },
+        "P1/SWIFT_MEDIC": {
+          "fuel_liters": 334.325,
+          "prep_hours": 0.9,
+          "trips": 1.0
+        },
+        "P2/CARGO_HAWK": {
+          "fuel_liters": 1040.0,
+          "prep_hours": 3.5200000000000005,
+          "trips": 2.0
+        },
+        "P2/GUARDIAN": {
+          "fuel_liters": 454.8125,
+          "prep_hours": 1.6,
+          "trips": 1.0
+        },
+        "P2/SWIFT_MEDIC": {
+          "fuel_liters": 1058.1583333333333,
+          "prep_hours": 2.7,
+          "trips": 3.0
+        },
+        "P3/CARGO_HAWK": {
+          "fuel_liters": 0.0,
+          "prep_hours": 0.0,
+          "trips": 0.0
+        },
+        "P3/GUARDIAN": {
+          "fuel_liters": 497.5625,
+          "prep_hours": 1.6,
+          "trips": 1.0
+        },
+        "P3/SWIFT_MEDIC": {
+          "fuel_liters": 1040.6,
+          "prep_hours": 2.7,
+          "trips": 3.0
+        },
+        "P4/CARGO_HAWK": {
+          "fuel_liters": 1081.25,
+          "prep_hours": 3.5200000000000005,
+          "trips": 2.0
+        },
+        "P4/GUARDIAN": {
+          "fuel_liters": 558.125,
+          "prep_hours": 1.6,
+          "trips": 1.0
+        },
+        "P4/SWIFT_MEDIC": {
+          "fuel_liters": 0.0,
+          "prep_hours": 0.0,
+          "trips": 0.0
+        }
+      },
+      "aircraft_total_trips": {
+        "CARGO_HAWK": 6.0,
+        "GUARDIAN": 3.0,
+        "SWIFT_MEDIC": 7.0
+      },
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective": 0.061979017958957314,
+      "objective_sense": "maximize",
+      "payload_use": {
+        "HEAVY_REPAIR": 9.0,
+        "LIGHT_REPAIR": 7.0
+      },
+      "period_usage": {
+        "P1": {
+          "fuel_liters": 1389.325,
+          "prep_hours": 4.420000000000001,
+          "trips": 3.0
+        },
+        "P2": {
+          "fuel_liters": 2552.9708333333333,
+          "prep_hours": 7.820000000000002,
+          "trips": 6.0
+        },
+        "P3": {
+          "fuel_liters": 1538.1625,
+          "prep_hours": 4.300000000000001,
+          "trips": 4.0
+        },
+        "P4": {
+          "fuel_liters": 1639.375,
+          "prep_hours": 5.120000000000001,
+          "trips": 3.0
+        }
+      },
+      "profit": 0.061979017958957314,
+      "scenario_mission_probabilities": {
+        "BASELINE": 0.07230828577579254,
+        "COASTAL_GUST": 0.04623125836716281,
+        "LOW_CEILING": 0.05003468054816625,
+        "RIDGE_ICING": 0.05554687304467999
+      },
+      "total_fuel_liters": 7119.833333333333,
+      "total_prep_hours": 21.660000000000007,
+      "total_trips": 16.0,
+      "weighted_mission_success_probability": 0.061979017958957314
+    },
+    "mip_gap": 0.0,
+    "objective": 0.061979017958957314,
+    "objective_components": {
+      "aircraft_period_usage": {
+        "P1/CARGO_HAWK": {
+          "fuel_liters": 1055.0,
+          "prep_hours": 3.5200000000000005,
+          "trips": 2.0
+        },
+        "P1/GUARDIAN": {
+          "fuel_liters": 0.0,
+          "prep_hours": 0.0,
+          "trips": 0.0
+        },
+        "P1/SWIFT_MEDIC": {
+          "fuel_liters": 334.325,
+          "prep_hours": 0.9,
+          "trips": 1.0
+        },
+        "P2/CARGO_HAWK": {
+          "fuel_liters": 1040.0,
+          "prep_hours": 3.5200000000000005,
+          "trips": 2.0
+        },
+        "P2/GUARDIAN": {
+          "fuel_liters": 454.8125,
+          "prep_hours": 1.6,
+          "trips": 1.0
+        },
+        "P2/SWIFT_MEDIC": {
+          "fuel_liters": 1058.1583333333333,
+          "prep_hours": 2.7,
+          "trips": 3.0
+        },
+        "P3/CARGO_HAWK": {
+          "fuel_liters": 0.0,
+          "prep_hours": 0.0,
+          "trips": 0.0
+        },
+        "P3/GUARDIAN": {
+          "fuel_liters": 497.5625,
+          "prep_hours": 1.6,
+          "trips": 1.0
+        },
+        "P3/SWIFT_MEDIC": {
+          "fuel_liters": 1040.6,
+          "prep_hours": 2.7,
+          "trips": 3.0
+        },
+        "P4/CARGO_HAWK": {
+          "fuel_liters": 1081.25,
+          "prep_hours": 3.5200000000000005,
+          "trips": 2.0
+        },
+        "P4/GUARDIAN": {
+          "fuel_liters": 558.125,
+          "prep_hours": 1.6,
+          "trips": 1.0
+        },
+        "P4/SWIFT_MEDIC": {
+          "fuel_liters": 0.0,
+          "prep_hours": 0.0,
+          "trips": 0.0
+        }
+      },
+      "aircraft_total_trips": {
+        "CARGO_HAWK": 6.0,
+        "GUARDIAN": 3.0,
+        "SWIFT_MEDIC": 7.0
+      },
+      "fuel_liters": 7119.833333333333,
+      "payload_use": {
+        "HEAVY_REPAIR": 9.0,
+        "LIGHT_REPAIR": 7.0
+      },
+      "period_usage": {
+        "P1": {
+          "fuel_liters": 1389.325,
+          "prep_hours": 4.420000000000001,
+          "trips": 3.0
+        },
+        "P2": {
+          "fuel_liters": 2552.9708333333333,
+          "prep_hours": 7.820000000000002,
+          "trips": 6.0
+        },
+        "P3": {
+          "fuel_liters": 1538.1625,
+          "prep_hours": 4.300000000000001,
+          "trips": 4.0
+        },
+        "P4": {
+          "fuel_liters": 1639.375,
+          "prep_hours": 5.120000000000001,
+          "trips": 3.0
+        }
+      },
+      "prep_hours": 21.660000000000007,
+      "scenario_mission_probabilities": {
+        "BASELINE": 0.07230828577579254,
+        "COASTAL_GUST": 0.04623125836716281,
+        "LOW_CEILING": 0.05003468054816625,
+        "RIDGE_ICING": 0.05554687304467999
+      },
+      "total_trips": 16.0,
+      "weighted_mission_success_probability": 0.061979017958957314
+    },
+    "profit": 0.061979017958957314,
+    "solution_path": "reference_solutions/IndustryOR_17_medium_reference_solution.csv",
+    "status": "optimal",
+    "time_limit_seconds": 300.0
+  },
+  "task_name": "IndustryOR_17_medium",
+  "time_limit_seconds": 300.0
+}

@@ -1,0 +1,2 @@
+resource,limit,unit,note
+weekly_labor_cost,70000,cost_units,Maximum weekly roster cost

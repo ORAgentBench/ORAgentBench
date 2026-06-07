@@ -1,0 +1,3 @@
+segment_id,start_minute,end_minute,reason
+G04,88,154,bridge inspection hold
+G05,118,145,signal power reset

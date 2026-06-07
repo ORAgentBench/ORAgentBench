@@ -1,0 +1,27 @@
+{
+  "task_id": "offshore_wind_maintenance",
+  "source_type": "paper_adapted_synthetic_instance",
+  "primary_source": {
+    "title": "Holistic opportunistic maintenance scheduling and routing for offshore wind farms",
+    "authors": "Guojin Si, Tangbin Xia, Nagi Gebraeel, Dong Wang, Ershun Pan, Lifeng Xi",
+    "year": 2025,
+    "venue": "Renewable and Sustainable Energy Reviews",
+    "doi": "10.1016/j.rser.2024.114991",
+    "url": "https://doi.org/10.1016/j.rser.2024.114991"
+  },
+  "retained_structure": [
+    "short-horizon offshore wind maintenance scheduling and vessel routing",
+    "weather-filtered vessel accessibility",
+    "mandatory and opportunistic maintenance work",
+    "technician allocation and vessel carrying limits",
+    "spare-part staging and cable repair capability",
+    "crew-rest and vessel turnaround fatigue limits",
+    "string-level cable isolation opportunity windows"
+  ],
+  "synthesized_data": {
+    "snapshot_date": "2026-05-15",
+    "scale": "8 turbines, 3 vessels, 18 feasible route patterns, 14 work orders, 5 planning days, 2 string opportunity rules",
+    "notes": "Data values are synthetic but calibrated to a small offshore wind dispatch desk; no proprietary wind-farm data is included."
+  },
+  "harbor_public_boundary": "This provenance file is source-layer only and is excluded from generated Harbor app data."
+}

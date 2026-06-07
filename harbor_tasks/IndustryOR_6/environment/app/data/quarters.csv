@@ -1,0 +1,9 @@
+quarter,period_index,calendar_label,season_note
+2026Q1,1,2026Q1,base contracts
+2026Q2,2,2026Q2,equipment changeover
+2026Q3,3,2026Q3,peak contract build
+2026Q4,4,2026Q4,year-end delivery
+2027Q1,5,2027Q1,renewal ramp
+2027Q2,6,2027Q2,maintenance window
+2027Q3,7,2027Q3,export peak
+2027Q4,8,2027Q4,closeout stock build

@@ -1,0 +1,6 @@
+vehicle_id,vehicle_type,capacity_units,shift_start,shift_end,max_route_minutes,fixed_dispatch_cost
+TRK1,electric_box,200,0,1236,1236,0
+TRK2,electric_box,200,0,1236,1236,0
+TRK3,diesel_box,200,0,1236,1236,0
+TRK4,diesel_box,200,0,1236,1236,0
+TRK5,compact_van,140,0,1236,1236,0

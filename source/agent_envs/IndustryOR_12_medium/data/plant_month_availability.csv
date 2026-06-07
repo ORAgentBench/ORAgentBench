@@ -1,0 +1,13 @@
+month,plant_id,regular_labor_hours,overtime_labor_hours,availability_note
+2026-01,P_REDSTAR_MAIN,430,82,post-holiday demand reset
+2026-01,P_WEST_MOLDING,340,58,post-holiday demand reset
+2026-02,P_REDSTAR_MAIN,430,82,steady retail replenishment
+2026-02,P_WEST_MOLDING,340,58,steady retail replenishment
+2026-03,P_REDSTAR_MAIN,430,82,spring food-service promotions
+2026-03,P_WEST_MOLDING,340,58,spring food-service promotions
+2026-04,P_REDSTAR_MAIN,430,82,school and catering build
+2026-04,P_WEST_MOLDING,320,50,school and catering build
+2026-05,P_REDSTAR_MAIN,430,82,normal production month
+2026-05,P_WEST_MOLDING,340,58,normal production month
+2026-06,P_REDSTAR_MAIN,355,54,maintenance and resin transition
+2026-06,P_WEST_MOLDING,340,58,maintenance and resin transition

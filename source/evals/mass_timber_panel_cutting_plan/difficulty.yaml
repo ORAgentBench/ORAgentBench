@@ -1,0 +1,12 @@
+task: mass_timber_panel_cutting_plan
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 1
+  dynamic_structure: 0
+  data_scale: 1
+  problem_understanding: 0
+  total: 2
+  level: L1
+  band: easy
+rationale: "Linear approved-pattern cutting model with 48 components, 32 stock lots, and 1856 patterns, using continuous pattern batches, component demand, lot availability, trim, labor, and overage costs over tidy data."

@@ -1,0 +1,33 @@
+{
+  "environment_name": "german_or_scheduling",
+  "source_inspiration": {
+    "article_title": "Leveraging the potential of the German operating room benchmarking initiative for planning: A ready-to-use surgical process data set",
+    "article_doi": "10.1007/s10729-024-09672-9",
+    "public_dataset_title": "Surgical case mixes and distributions of perioperative surgical process durations for German hospitals",
+    "public_dataset_doi": "10.5281/zenodo.7147921"
+  },
+  "public_source_slice": {
+    "hospital_type": "Specialized",
+    "surgical_specialty": "General surgery",
+    "retained_source_features": [
+      "OPS procedure categories",
+      "patient type categories",
+      "case-mix frequency signal",
+      "perioperative process-time means",
+      "process-time variability summaries"
+    ]
+  },
+  "instance_construction_assumptions": [
+    "The published data is a benchmark process-time data set, not a named hospital's weekly roster; case IDs, room IDs, team IDs, and calendar notes are synthetic.",
+    "The weekly case list was scaled to 66 cases so local SCIP runs remain practical while still requiring a real scheduling formulation.",
+    "Room capabilities, shared equipment, PACU bands, protected windows, team availability, paired-case groups, and contamination sequencing were added as realistic operating policies.",
+    "Duration values are planning means by OPS code and patient type. The instance does not claim to reproduce a specific historical week.",
+    "Priority levels and postponement eligibility are synthetic clinical-planning labels used to create an evaluable tradeoff between access, overtime, and postponement."
+  ],
+  "anonymization_notes": [
+    "No patient identifiers, clinician names, hospital names, or actual weekly assignment records are included.",
+    "Identifiers such as C001, OR1, and T_UPPER_A are benchmark labels only.",
+    "Clinical procedure identifiers are kept at the OPS-code category level because they are already present in the public aggregate source."
+  ],
+  "benchmarking_intent": "Evaluate whether agents can translate realistic operating-room planning prose and data tables into a correct optimization model."
+}

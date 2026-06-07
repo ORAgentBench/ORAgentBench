@@ -1,0 +1,4 @@
+container_type,forklift_hours,inspection_hours,dg_escort_units,reefer_plug_units,business_note
+DRY,2.0,1.0,0,0,Standard dry containers need normal forklift and seal inspection time
+REEFER,2.2,1.2,0,1,Reefer containers need a powered pre-cool and telemetry check
+DG_DRY,3.0,2.0,1,0,Dangerous-goods dry containers require escort and extended inspection

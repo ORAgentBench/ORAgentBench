@@ -1,0 +1,11 @@
+clinic_id,district,priority_class,population,receiving_capacity,cold_storage_capacity,local_procure_fraction,target_response_hours,oxygen_floor,antiviral_floor,ppe_floor,dialysis_floor
+C01,north_city,critical,86000,940,1170,0.62,8,0.96,0.92,0.94,0.96
+C02,east_city,critical,72000,820,1170,0.62,9,0.95,0.91,0.93,0.95
+C03,south_city,critical,64000,790,1050,0.62,10,0.94,0.9,0.92,0.95
+C04,coastal_bay,remote,39000,560,520,0.68,16,0.86,0.8,0.84,0.82
+C05,mountain,remote,33000,510,520,0.68,18,0.84,0.78,0.82,0.8
+C06,inner_ring,standard,51000,690,740,0.65,12,0.88,0.83,0.86,0.86
+C07,west_suburb,standard,47000,640,740,0.65,13,0.87,0.82,0.86,0.86
+C08,riverbend,standard,44000,610,740,0.65,13,0.87,0.81,0.85,0.85
+C09,airport_zone,standard,58000,740,860,0.65,11,0.89,0.84,0.87,0.87
+C10,coastal_inlet,remote,31000,480,520,0.68,18,0.83,0.77,0.81,0.79

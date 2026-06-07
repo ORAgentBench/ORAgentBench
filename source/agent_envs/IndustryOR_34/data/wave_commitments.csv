@@ -1,0 +1,7 @@
+sku_id,wave,min_units,max_units,business_note
+A_EXPORT_KIT,W1,58,,Launch kits needed for early retail sailing
+B_MOTOR_CORE,W1,35,,Repair center needs early motor cores
+F_CHILLED_GEL,W1,34,,Cold-chain gel kits tied to first booking
+E_LITHIUM_PACK,W1,8,24,Only limited DG cargo can leave in wave 1
+J_FRAGILE_GLASS,W2,28,,Glass must be staged after first liner inspection
+L_MED_DEVICE,W3,12,,Final medical-device replenishment rides late reefer capacity

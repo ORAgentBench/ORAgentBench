@@ -1,0 +1,6 @@
+product_id,validation_level,shelf_life_days,context_note
+CORE_I,standard,365,Context only; route eligibility is in process_routes.csv
+PRECISION_II,precision,240,Context only; priority service rules are explicit elsewhere
+STERILE_III,sterile,120,Context only; cleaning conflicts are explicit elsewhere
+LIGHT_IV,standard,300,Context only
+PREMIUM_V,precision,180,Context only

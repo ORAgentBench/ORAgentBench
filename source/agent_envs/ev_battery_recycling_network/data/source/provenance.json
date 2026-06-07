@@ -1,0 +1,23 @@
+{
+  "source_title": "A Novel Sustainable Reverse Logistics Network Design for Electric Vehicle Batteries Considering Multi-Kind and Multi-Technology",
+  "source_authors": "Feng, Li, Li, and collaborators",
+  "source_year": 2023,
+  "venue": "Sustainability",
+  "doi": "10.3390/su151310128",
+  "url": "https://www.mdpi.com/2071-1050/15/13/10128",
+  "snapshot_date": "2026-05-19",
+  "retained_structure": [
+    "multi-echelon reverse logistics network for waste electric-vehicle batteries",
+    "multiple battery chemistries",
+    "candidate collection and testing facilities",
+    "multiple downstream recovery technologies",
+    "economic and environmental objective components"
+  ],
+  "benchmark_adaptation": [
+    "synthetic medium-sized regional data with 11 markets, 6 candidate collection hubs, 5 candidate testing centers, 8 downstream outlets, and 100 candidate lanes",
+    "continuous multi-commodity flows retain source-market and chemistry labels through the network",
+    "added public rules for damaged-pack reuse ceilings, low-traceability audit requirements, hydrometallurgical recycling shares, facility minimum utilization, lane capacities, and a hard carbon cap",
+    "reference solution is generated from a local PySCIPOpt MILP over public data"
+  ],
+  "data_notes": "Quantities, costs, distances, emissions, and capacities are synthetic but deliberately non-round. The expanded instance keeps a direct exact model viable while making the source-preserving network flow and policy joins more realistic."
+}

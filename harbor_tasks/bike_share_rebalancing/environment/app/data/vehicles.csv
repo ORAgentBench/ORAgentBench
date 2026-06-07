@@ -1,0 +1,4 @@
+vehicle_id,depot_id,capacity_bikes,ebike_capacity,initial_classic_load,initial_ebike_load,shift_start_minute,shift_end_minute,max_station_stops,home_zone,fixed_dispatch_cost,travel_cost_per_minute
+V1,D_MAN,24,12,9,9,0,420,8,Manhattan west,85,2.7
+V2,D_MAN,22,10,8,8,0,420,8,Manhattan east,80,2.6
+V3,D_BK,24,10,7,8,0,420,8,Brooklyn Queens,75,2.5

@@ -1,0 +1,4 @@
+product_id,description,sales_price,raw_material_cost,labor_hours_per_unit,inventory_holding_cost,warehouse_space_units,initial_inventory_units,max_inhouse_units,min_fill_rate
+TBL_STD,standard banquet folding table,300,90,5.0,15,1.0,1800,4800,0.92
+TBL_COMPACT,compact apartment folding table,240,70,3.8,12,0.78,1400,4300,0.9
+TBL_TRAINING,training-room flip-top table,360,110,5.7,18,1.12,900,3000,0.88

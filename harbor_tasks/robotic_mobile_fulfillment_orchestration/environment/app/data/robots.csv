@@ -1,0 +1,7 @@
+robot_id,start_zone,battery_capacity,initial_battery,min_battery,energy_per_distance,charge_per_slot,shift_start,shift_end
+RB01,Z01,170,100,14,0.24,24,0,72
+RB02,Z02,170,108,14,0.24,24,0,72
+RB03,Z03,170,92,14,0.24,24,0,72
+RB04,Z04,170,100,14,0.24,24,0,72
+RB05,Z05,170,108,14,0.24,24,0,72
+RB06,Z06,170,92,14,0.24,24,0,72

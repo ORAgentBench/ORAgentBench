@@ -1,0 +1,7 @@
+{
+  "feasibility_tolerance": 1e-05,
+  "integer_tolerance": 1e-05,
+  "planning_days": 5,
+  "priority_service_floor": 0.82,
+  "regulated_service_floor": 0.9
+}

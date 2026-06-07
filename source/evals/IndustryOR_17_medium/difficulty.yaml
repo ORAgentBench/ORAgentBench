@@ -1,0 +1,12 @@
+task: IndustryOR_17_medium
+difficulty:
+  solving_strategy_requirement: 2
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 3
+  data_scale: 2
+  problem_understanding: 2
+  total: 15
+  level: L4
+  band: medium
+rationale: "Twelve-relay, four-period, four-scenario aircraft recovery allocation with exact mission-success probability, district cumulative targets, shared relay corridors, aircraft turnaround caps, and scenario floors; structured option-based solving is useful but the band remains medium."

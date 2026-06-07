@@ -1,0 +1,52 @@
+{
+  "best_bound": null,
+  "best_bound_source": null,
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 15468.610262049602,
+    "total_cost": 15468.610262049602
+  },
+  "generated_at": "2026-05-21T17:04:45.808215+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 15468.610262049602,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/electric_medical_waste_lrp_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": null,
+    "candidate_count": 27,
+    "evaluation": {
+      "charging_cost": 95.68,
+      "error_count": 0,
+      "errors": [],
+      "facility_open_cost": 2511.0,
+      "feasible": true,
+      "fixed_vehicle_cost": 1861.1,
+      "objective": 15468.610262049602,
+      "open_facilities": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ],
+      "picked_clinics": 44,
+      "risk_cost": 4799.9592620496,
+      "risk_units": 266664.4034472,
+      "total_cost": 15468.610262049602,
+      "total_distance_km": 1057.6200000000001,
+      "travel_cost": 3014.2170000000006,
+      "treatment_cost": 3186.6540000000005,
+      "vehicle_count": 8
+    },
+    "feasible_candidate_count": 1,
+    "objective": 15468.610262049602,
+    "output": "reference_solutions/electric_medical_waste_lrp_reference_solution.csv",
+    "skipped_assignment_count": 12,
+    "status": "heuristic_feasible"
+  },
+  "task_name": "electric_medical_waste_lrp",
+  "time_limit_seconds": 300.0
+}

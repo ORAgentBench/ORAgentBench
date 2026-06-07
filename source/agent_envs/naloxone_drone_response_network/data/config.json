@@ -1,0 +1,27 @@
+{
+  "planning_horizon_hours": 168,
+  "daily_service_hours": 18,
+  "max_open_bases": 5,
+  "min_open_bases": 4,
+  "total_drones_available": 13,
+  "weekly_budget": 335000,
+  "drone_weekly_cost": 11800,
+  "kit_unit_cost": 38,
+  "service_minutes_at_scene": 4.5,
+  "reload_minutes": 7.0,
+  "base_drone_speed_kmph": 76.0,
+  "max_queue_utilization": 0.88,
+  "max_ground_share_flyable": 0.18,
+  "high_priority_backup_extra_minutes": 10.0,
+  "death_risk_decay_per_minute": 0.072,
+  "tail_scenario_count": 2,
+  "weights": {
+    "weekly_cost": 0.018,
+    "expected_response_minutes": 240.0,
+    "tail_response_minutes": 360.0,
+    "mortality_risk": 18000.0,
+    "equity_gap": 9500.0,
+    "ground_fallback": 5200.0,
+    "unserved_penalty": 250000.0
+  }
+}

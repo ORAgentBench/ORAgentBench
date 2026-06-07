@@ -1,0 +1,4 @@
+mix_id,start_month,end_month,product_id,channel_id,min_share,max_share,note
+MIX_CORE_Q2_PRIORITY,2026-04,2026-06,CORE_I,PRIORITY,0,1,Q2 core OEM mix must keep enough priority allocation
+MIX_STERILE_Q1_PRIORITY,2026-01,2026-03,STERILE_III,PRIORITY,0,1,Validation launch needs a priority-heavy sterile mix
+MIX_PREMIUM_Q2_AFTERMARKET,2026-04,2026-06,PREMIUM_V,AFTERMARKET,0,1,Premium Q2 plan reserves aftermarket service parts

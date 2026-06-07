@@ -1,0 +1,5 @@
+group_id,start_window_id,end_window_id,max_links_in_block,reason
+SG_HOSPITAL,W1,W3,4,Hospital carriers require a clear recovery night after early outages.
+SG_AIRPORT,W3,W6,4,Airport transport diverse routing cannot absorb a dense daytime block.
+SG_CLOUD,W5,W9,5,Cloud customers require rolling redundancy through Sunday morning.
+SG_CORE_RING,W1,W9,10,Core ring may not concentrate too many major cuts in one weekend.

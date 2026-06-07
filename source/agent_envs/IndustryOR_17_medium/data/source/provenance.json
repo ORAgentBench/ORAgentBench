@@ -1,0 +1,9 @@
+{
+  "seed_dataset": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+  "seed_id": 17,
+  "hard_ordinal": 6,
+  "seed_core": "Allocate two trip payload types to key sites under stock and fuel limits, using distance-dependent loaded and empty fuel consumption, to maximize the probability that at least a threshold number of sites succeed.",
+  "synthetic_expansion": "Reframed into civilian disaster-recovery relay repair drops with five relays, two payload types, eligibility, district coverage, crew preparation hours, and contextual weather/supplier/outage tables.",
+  "scale_choice": "Medium L3 target: small integer allocation with nonlinear probability evaluation and moderate multi-table data interpretation, without routing, sequencing, or large scenario policies.",
+  "public_data_policy": "All rules checked by the evaluator are visible in AGENT_BRIEF.md, PROBLEM_STATEMENT.md, and public data files. Reference objectives and solved allocations are hidden."
+}

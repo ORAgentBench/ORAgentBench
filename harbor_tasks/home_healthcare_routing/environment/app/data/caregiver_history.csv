@@ -1,0 +1,5 @@
+caregiver_id,prior_day_status,recovery_ready_minute,applies_to,history_note
+c1,normal,60,high_or_contact,No extra recovery restriction.
+c2,normal,120,high_or_contact,No extra recovery restriction beyond shift start.
+c3,late_shift,300,high_or_contact,Advanced specialist should not start high-acuity or contact-precaution care immediately after late work.
+c4,late_shift,210,high_or_contact,Mobility specialist needs recovery before high-acuity or contact-precaution care.

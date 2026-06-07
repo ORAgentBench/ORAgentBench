@@ -1,0 +1,34 @@
+{
+  "task": "recycling_mrf_stochastic_sorting_plan",
+  "snapshot_date": "2026-05-22",
+  "source_papers": [
+    {
+      "title": "Dynamic multi-period recycling collection routing with uncertain material quality",
+      "year": "2025",
+      "venue": "OR Spectrum",
+      "url": "https://link.springer.com/article/10.1007/s00291-025-00808-z",
+      "retained_structure": "uncertain recyclable supply volume and material quality with processing/inventory implications",
+      "adaptation": "removed routing and replaced depot collection decisions with single-day MRF line activation, labor, QC, and scenario recourse decisions"
+    },
+    {
+      "title": "Robust recycling facility location with clustering",
+      "year": "2021",
+      "venue": "Computers & Operations Research",
+      "doi": "10.1016/j.cor.2021.105466",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305054821002173",
+      "retained_structure": "feedstock volume/composition ambiguity and imperfectly observed recycling performance",
+      "adaptation": "used as motivation for robust first-stage line staffing under scenario quality uncertainty, not as a location model"
+    },
+    {
+      "title": "Material Recovery Facilities (MRFs) in the United States: Operations, revenue, and the impact of scale",
+      "year": "2024",
+      "venue": "Waste Management",
+      "doi": "10.1016/j.wasman.2024.12.008",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0956053X24006408",
+      "retained_structure": "MRF operations, revenue and scale motivation",
+      "adaptation": "calibrated non-round line capacities, sorting technologies, and commodity revenue categories without using proprietary facility data"
+    }
+  ],
+  "data_generation": "Non-round synthetic operating instance: 44 inbound batches, 10 sorting lines, 5 commodities, 14 scenarios. Values are generated from fixed seed 20260522 and hand-adjusted line/market parameters.",
+  "anti_memorization_changes": "The published routing/facility-location papers were transformed into an MRF shift-sorting recourse problem with QC gating, buyer contracts, and first-stage labor staffing, so no paper formulation directly solves the task."
+}

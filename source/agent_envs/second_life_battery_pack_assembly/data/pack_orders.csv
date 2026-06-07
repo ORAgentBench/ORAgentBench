@@ -1,0 +1,13 @@
+order_id,pack_family,chemistry,requested_packs,cells_per_pack,min_avg_soh,min_avg_safety_score,revenue_per_pack,minimum_fill_rate
+O01,home_storage,NMC,14,96,0.835,0.880,1040.00,0.82
+O02,telecom_backup,LFP,18,80,0.810,0.860,790.00,0.76
+O03,microgrid,LFP,11,120,0.825,0.900,1350.00,0.88
+O04,construction_site,NMC,10,108,0.805,0.840,970.00,0.72
+O05,farm_pump,LFP,16,72,0.795,0.820,640.00,0.68
+O06,clinic_backup,NMC,8,128,0.845,0.910,1510.00,0.92
+O07,school_bus_aux,LFP,12,100,0.815,0.870,1015.00,0.80
+O08,cold_room,NMC,13,84,0.800,0.850,820.00,0.74
+O09,island_resort,LFP,9,132,0.830,0.890,1425.00,0.86
+O10,mobile_charger,NMC,15,76,0.790,0.830,705.00,0.70
+O11,rail_signal,LFP,10,112,0.840,0.910,1280.00,0.90
+O12,backup_cart,NMC,17,64,0.785,0.820,610.00,0.66

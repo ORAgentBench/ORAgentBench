@@ -1,0 +1,18 @@
+shift_id,period,start_minute,duration_minutes,is_night,description
+Shift_1,Day,630,432,0,Day detailed shift from W7-01
+Shift_2,Day,630,324,0,Day detailed shift from W7-01
+Shift_3,Day,771,324,0,Day detailed shift from W7-01
+Shift_4,Early,480,432,0,Early detailed shift from W7-01
+Shift_5,Early,435,324,0,Early detailed shift from W7-01
+Shift_6,Early,435,461,0,Early detailed shift from W7-01
+Shift_7,Early,480,324,0,Early detailed shift from W7-01
+Shift_8,Early,480,389,0,Early detailed shift from W7-01
+Shift_9,Early,480,417,0,Early detailed shift from W7-01
+Shift_10,Early,510,324,0,Early detailed shift from W7-01
+Shift_11,Early,540,324,0,Early detailed shift from W7-01
+Shift_12,Early,540,417,0,Early detailed shift from W7-01
+Shift_13,Late,768,432,0,Late detailed shift from W7-01
+Shift_14,Late,810,390,0,Late detailed shift from W7-01
+Shift_15,Late,876,324,0,Late detailed shift from W7-01
+Shift_16,Day,480,720,0,Day detailed shift from W7-01
+Shift_17,Late,900,300,0,Late detailed shift from W7-01

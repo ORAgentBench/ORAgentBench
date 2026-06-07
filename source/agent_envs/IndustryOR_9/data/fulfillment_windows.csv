@@ -1,0 +1,8 @@
+month,channel_id,product_id,min_sales_fraction_of_current_demand,rule_note
+2026-04,C_EDU,PLANE_GLIDER,0.92,science fair kits must ship before spring programs
+2026-05,C_SPECIALTY,BOAT_SAIL,0.9,summer water-play promotion requires in-month delivery
+2026-08,C_BIGBOX,TRAIN_CLASSIC,0.88,holiday shelf-set preview allocation
+2026-10,C_BIGBOX,TRAIN_CARGO,0.9,holiday feature aisle commitment
+2026-11,C_ECOMM,PLANE_STUNT,0.86,online gift guide promise
+2026-05,C_ECOMM,PLANE_TRAINER,0.88,
+2026-09,C_BIGBOX,BOAT_PATROL,0.90,

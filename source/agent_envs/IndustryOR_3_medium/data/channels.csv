@@ -1,0 +1,5 @@
+channel_id,description,price_multiplier,backorder_penalty_multiplier
+C_RETAIL,national furniture retail chains,1.00,1.00
+C_ECOMM,direct-to-consumer e-commerce orders,1.06,1.10
+C_EDU,school and university procurement contracts,0.96,1.35
+C_EVENTS,seasonal event rental distributors,1.14,1.45

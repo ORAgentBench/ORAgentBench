@@ -1,0 +1,13 @@
+kiosk_id,district,charged_capacity,depleted_capacity,initial_charged,initial_depleted,charger_slots,energy_kwh_per_charge,holding_cost_per_battery
+ks01,campus,97,67,63,21,28,1.433,0.0365
+ks02,transit_hub,116,91,53,37,22,1.481,0.0433
+ks03,night_market,137,108,67,47,37,1.53,0.0502
+ks04,riverfront,132,103,71,38,21,1.58,0.0574
+ks05,campus,161,128,69,54,18,1.63,0.0354
+ks06,transit_hub,117,77,59,27,24,1.502,0.0419
+ks07,night_market,114,83,67,33,17,1.472,0.0487
+ks08,riverfront,143,99,67,38,31,1.521,0.0557
+ks09,campus,142,101,87,32,28,1.57,0.0382
+ks10,transit_hub,151,117,69,47,22,1.62,0.0451
+ks11,night_market,107,86,51,38,37,1.493,0.0472
+ks12,riverfront,114,93,63,34,21,1.543,0.054

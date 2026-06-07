@@ -1,0 +1,28 @@
+{
+  "best_bound": 6023.152001003186,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "profit": 6020.689910000004
+  },
+  "generated_at": "2026-05-19T09:13:00.126895+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 6020.689910000004,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/federated_learning_cohort_selection_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 6023.152001003186,
+    "evaluation_profit": 6020.689910000005,
+    "mip_gap": 0.00040893835091837305,
+    "objective": 6020.68991,
+    "selected_pairs": 445,
+    "solution": "reference_solutions/federated_learning_cohort_selection_reference_solution.csv",
+    "status": "gaplimit"
+  },
+  "task_name": "federated_learning_cohort_selection",
+  "time_limit_seconds": 120.0
+}

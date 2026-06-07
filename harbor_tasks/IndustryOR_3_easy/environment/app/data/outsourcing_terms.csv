@@ -1,0 +1,4 @@
+product_id,unit_cost,max_units,min_order_units,order_multiple_units
+TBL_STD,210,2600,400,100
+TBL_COMPACT,170,2200,300,100
+TBL_TRAINING,250,1600,300,100

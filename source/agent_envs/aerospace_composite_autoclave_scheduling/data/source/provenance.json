@@ -1,0 +1,43 @@
+{
+  "created_from": [
+    {
+      "doi": "10.1016/j.omega.2023.102918",
+      "retained_structure": "parallel autoclave loading and scheduling for aerospace composite production with fixture and recipe compatibility",
+      "title": "A real-world case of autoclave loading and scheduling problems in aerospace composite material production",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305048323000828",
+      "venue": "Omega",
+      "year": 2023
+    },
+    {
+      "doi": "10.1016/j.cor.2021.105381",
+      "retained_structure": "batch-machine scheduling with two-dimensional loading and quantitative/technological setup effects",
+      "title": "Single batch machine scheduling with dual setup times for autoclave molding manufacturing",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305054821001520",
+      "venue": "Computers & Operations Research",
+      "year": 2021
+    },
+    {
+      "doi": "10.1016/j.cie.2020.106599",
+      "retained_structure": "2D rectangle packing inside autoclave batches linked to schedule feasibility",
+      "title": "Two-dimensional packing algorithm for autoclave molding scheduling of aeronautical composite materials production",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0360835220303338",
+      "venue": "Computers & Industrial Engineering",
+      "year": 2020
+    }
+  ],
+  "data_policy": "Synthetic larger medium-scale instance; no proprietary plant data. Non-round dimensions, releases, due dates, tariffs, inspection calendars, manifold limits, and resource calendars were generated from fixed deterministic seeds.",
+  "realism_layers_added": [
+    "side-specific vacuum manifold limits",
+    "recipe batch composition and coupon limits",
+    "post-cure cooling lane capacity",
+    "NDT inspection cell capacity"
+  ],
+  "scale": {
+    "autoclaves": 3,
+    "parts": 68,
+    "recipes": 5,
+    "resource_tables": 13
+  },
+  "snapshot_date": "2026-05-22",
+  "task_id": "aerospace_composite_autoclave_scheduling"
+}

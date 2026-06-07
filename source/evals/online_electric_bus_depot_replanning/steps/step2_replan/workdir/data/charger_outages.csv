@@ -1,0 +1,3 @@
+charger_id,start_min,end_min,reason
+F1B,710,815,coolant leak lockout
+S3,710,820,connector insulation check

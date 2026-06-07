@@ -1,0 +1,28 @@
+{
+  "best_bound": 74738.33,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 74738.32999999999,
+    "total_cost": 74738.32999999999
+  },
+  "generated_at": "2026-05-25T05:05:39.818857+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 74738.32999999999,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/fiber_ring_maintenance_coloring_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 74738.33,
+    "evaluation_objective": 74738.32999999999,
+    "mip_gap": 0.0,
+    "objective": 74738.33,
+    "solution": "reference_solutions/fiber_ring_maintenance_coloring_reference_solution.csv",
+    "status": "optimal"
+  },
+  "task_name": "fiber_ring_maintenance_coloring",
+  "time_limit_seconds": 300.0
+}

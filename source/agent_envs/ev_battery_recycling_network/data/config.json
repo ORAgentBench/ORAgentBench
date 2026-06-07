@@ -1,0 +1,9 @@
+{
+  "task_name": "ev_battery_recycling_network",
+  "objective_sense": "minimize",
+  "carbon_price_per_kg": 0.052,
+  "carbon_cap_kg": 71837.5,
+  "feasibility_tolerance": 0.0001,
+  "min_total_collection_fraction": 1.0,
+  "notes": "All retired battery packs in the market table must be routed through the authorized reverse-logistics network."
+}

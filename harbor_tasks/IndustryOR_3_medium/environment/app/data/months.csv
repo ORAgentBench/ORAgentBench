@@ -1,0 +1,9 @@
+month,period_index,quarter,season_label
+2026-01,1,Q1,baseline
+2026-02,2,Q1,baseline
+2026-03,3,Q1,spring_ramp
+2026-04,4,Q2,spring_ramp
+2026-05,5,Q2,baseline
+2026-06,6,Q2,baseline
+2026-07,7,Q3,peak_education
+2026-08,8,Q3,peak_education

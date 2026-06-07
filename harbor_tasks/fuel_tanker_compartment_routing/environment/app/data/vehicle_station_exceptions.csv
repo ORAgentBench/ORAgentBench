@@ -1,0 +1,10 @@
+vehicle_id,station_id,rule,reason
+T01,S26,blocked,tight urban canopy
+T02,S26,blocked,tight urban canopy
+T01,S18,blocked,school-zone hazmat window
+T02,S18,blocked,school-zone hazmat window
+T06,S07,blocked,grade climb with small tanker
+T07,S13,blocked,turnaround geometry
+T08,S20,blocked,coastal access restriction
+T03,S24,allowed,documented night-port permit
+T03,S18,allowed,documented school-zone escort permit

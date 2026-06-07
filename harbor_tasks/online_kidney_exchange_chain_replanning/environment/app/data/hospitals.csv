@@ -1,0 +1,9 @@
+hospital_id,region,late_courier_ok,coordination_cost
+H01,North,1,154.78
+H02,North,0,163.54
+H03,Lake,1,175.09
+H04,Lake,0,195.47
+H05,Metro,1,228.12
+H06,Metro,1,241.64
+H07,South,0,257.62
+H08,South,1,278.14

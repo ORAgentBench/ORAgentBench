@@ -1,0 +1,7 @@
+customer_id,conflict_customer_id,reason
+C01,C13,Secure office material may not be carried on the same route as open-mall retail pallets.
+C01,C17,Secure office material may not be carried on the same route as open-mall retail pallets.
+C02,C13,Secure office material may not be carried on the same route as open-mall retail pallets.
+C02,C17,Secure office material may not be carried on the same route as open-mall retail pallets.
+C04,C18,Tower Bravo confidential deliveries cannot be mixed with open dock mall returns.
+C06,C18,Tower Bravo confidential deliveries cannot be mixed with open dock mall returns.

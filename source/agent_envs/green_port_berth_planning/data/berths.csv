@@ -1,0 +1,6 @@
+berth_id,position_index,length_limit_m,draft_limit_m,yard_block,crane_pool
+B1,0,280,13.8,YN,NORTH
+B2,1,330,15.0,YN,NORTH
+B3,2,360,15.6,YC,CENTRAL
+B4,3,330,14.7,YS,SOUTH
+B5,4,260,12.6,YS,SOUTH

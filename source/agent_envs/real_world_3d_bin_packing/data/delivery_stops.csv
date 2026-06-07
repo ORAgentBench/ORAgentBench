@@ -1,0 +1,4 @@
+stop_id,unload_sequence,door_side,description
+S1,1,positive_y,Unload first. These cartons must be easiest to reach from the rear door.
+S2,2,positive_y,Unload after S1.
+S3,3,positive_y,Unload last. These cartons may be deeper in the bin.

@@ -1,0 +1,6 @@
+region,max_open_bases,max_drones
+north,2,6
+central,3,9
+east,1,4
+south,2,7
+west,2,5

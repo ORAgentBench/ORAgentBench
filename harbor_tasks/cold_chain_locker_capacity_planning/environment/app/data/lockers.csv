@@ -1,0 +1,13 @@
+locker_id,district,open_cost,staff_hours,energy_kwh_limit
+lk01,east,874,12,102.9
+lk02,south,969,15.25,110.2
+lk03,west,1058,16.25,117.6
+lk04,central,1161,19.5,124.9
+lk05,north,1244,10.5,132.3
+lk06,east,1339,13.75,99
+lk07,south,798,14.75,106.3
+lk08,west,899,18,113.5
+lk09,central,982,19,120.4
+lk10,north,1077,10,127.2
+lk11,east,1166,13.25,134.1
+lk12,south,1269,14.25,100.3

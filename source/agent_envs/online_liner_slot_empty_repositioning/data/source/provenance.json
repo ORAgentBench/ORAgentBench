@@ -1,0 +1,35 @@
+{
+  "task": "online_liner_slot_empty_repositioning",
+  "snapshot_date": "2026-05-22",
+  "sources": [
+    {
+      "title": "A joint dynamic inventory-slot allocation model for liner shipping using revenue management concepts",
+      "year": 2022,
+      "venue": "Computers & Industrial Engineering",
+      "doi": "10.1016/j.cie.2022.108333",
+      "retained_structure": "dynamic slot allocation, empty container inventory, leasing and repositioning, profit objective"
+    },
+    {
+      "title": "Collaborative Optimization of Container Liner Slot Allocation and Empty Container Repositioning Based on Online Booking Platform",
+      "year": 2024,
+      "venue": "Applied Sciences",
+      "url": "https://www.mdpi.com/2076-3417/14/23/11092",
+      "retained_structure": "online booking acceptance with empty container scheduling and delayed demand revelation"
+    },
+    {
+      "title": "Optimizing Empty Container Repositioning and Fleet Deployment via Configurable Semi-POMDPs",
+      "year": 2022,
+      "venue": "arXiv",
+      "doi": "10.48550/arXiv.2207.12509",
+      "retained_structure": "sequential empty-container repositioning under stochastic supply and demand imbalance"
+    }
+  ],
+  "adaptation": "Synthetic intra-Asia liner network with anonymized ports/customers, staged event packets, non-round capacities/costs, and extra rules for reefer plugs, DG1 segregation, port-gate cuts, medical reefer commitments, frozen replanning, and change penalties.",
+  "scale": {
+    "ports": 6,
+    "vessel_legs": 20,
+    "bookings_total": 128,
+    "initial_bookings": 54,
+    "final_visible_bookings": 128
+  }
+}

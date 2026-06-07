@@ -1,0 +1,8 @@
+backhaul_group,district,capacity_mbps,max_active_towers,min_fiber_ready_towers,lease_cost_kusd
+BH1,north_hills,1210.3,4,1,59.1
+BH2,east_market,1365.0,4,1,62.7
+BH3,civic_core,1259.8,4,1,72.6
+BH4,south_industrial,1425.6,4,1,49.6
+BH5,west_residential,1327.1,4,1,72.0
+BH6,harbor_edge,1354.8,4,1,71.0
+BH7,university,1154.4,4,1,65.9

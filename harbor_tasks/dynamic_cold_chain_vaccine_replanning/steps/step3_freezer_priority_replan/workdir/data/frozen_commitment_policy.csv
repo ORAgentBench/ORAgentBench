@@ -1,0 +1,4 @@
+stage,variable,start_week,end_week,minimum_fraction,maximum_fraction,customer_filter
+week4,ship_dc_customer,4,4,0.60,1.50,hospital
+week4,ship_plant_dc,4,5,0.45,1.65,all
+week4,transfer_dc,4,4,0.35,1.80,all

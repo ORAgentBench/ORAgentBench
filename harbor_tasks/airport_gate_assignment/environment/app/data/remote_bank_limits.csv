@@ -1,0 +1,6 @@
+bank_id,max_remote_turnarounds,reason
+D_MORNING,1,morning remote bus dispatch has one spare tug-and-bus team
+D_MIDDAY,1,midday remote stands share the same bus dispatcher
+D_AFTERNOON,1,afternoon apron bus dispatch is capped by driver breaks and curb capacity
+D_EVENING,1,evening remote operation retains one recovery team
+D_LATE,1,Late remote stands share one bus dispatcher after curfew

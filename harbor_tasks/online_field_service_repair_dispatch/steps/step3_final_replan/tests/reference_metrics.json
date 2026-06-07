@@ -1,0 +1,15 @@
+{
+  "best_bound": null,
+  "bound_sense": "lower",
+  "calibration": "quality = clip(2 * (poor_objective - agent_objective) / (poor_objective - reference_objective), 0, 2) for feasible submissions",
+  "candidate_count": 24,
+  "deferred_count": 6,
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "poor_objective": 8437.1168,
+  "reference_objective": 6318.0599999999995,
+  "scheduled_count": 45,
+  "stage": "wave3",
+  "time_limit_seconds": 300,
+  "visible_ticket_count": 51
+}

@@ -1,0 +1,7 @@
+sku_id,conflict_sku_id,business_note
+E_LITHIUM_PACK,F_CHILLED_GEL,Lithium packs cannot share with chilled gel kits
+E_LITHIUM_PACK,G_PREMIUM_BOARD,DG box not insured for premium boards
+B_MOTOR_CORE,F_CHILLED_GEL,Motor cores excluded from reefers carrying gel kits
+M_BATTERY_MODULE,L_MED_DEVICE,DG battery modules cannot share with medical cold-chain crates
+I_SOLAR_INVERTER,J_FRAGILE_GLASS,Inverters and fragile glass require separate restraint patterns
+B_MOTOR_CORE,J_FRAGILE_GLASS,Motor cores cannot share with display glass

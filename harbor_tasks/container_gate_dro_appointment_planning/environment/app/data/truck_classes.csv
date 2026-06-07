@@ -1,0 +1,10 @@
+class_id,description,flow_type,work_units_default,shortage_penalty,waiting_cost_per_slot,exposure_units,reefer_flag,hazmat_flag,latest_service_slot,allowed_slots,cutoff_zero_queue
+dry_import_20,Dry import 20ft pickup,import,4.5,34,2.1,14.2,0,0,12,S01|S02|S03|S04|S05|S06|S07|S08|S09|S10|S11|S12,0
+dry_import_40,Dry import 40ft pickup,import,5.1,38,2.3,15.8,0,0,12,S01|S02|S03|S04|S05|S06|S07|S08|S09|S10|S11|S12,0
+export_laden_20,Loaded export 20ft drop,export,4.7,55,2.0,16.9,0,0,8,S01|S02|S03|S04|S05|S06|S07|S08,1
+export_laden_40,Loaded export 40ft drop,export,5.4,62,2.4,18.1,0,0,8,S01|S02|S03|S04|S05|S06|S07|S08,1
+reefer_export,Reefer export with plug-in inspection,reefer,6.3,88,3.2,20.4,1,0,7,S01|S02|S03|S04|S05|S06|S07,1
+hazmat_import,Hazardous import pickup,hazmat,6.8,96,3.8,23.2,0,1,6,S01|S02|S03|S04|S05|S06,1
+empty_return,Empty return repositioning,empty,3.8,24,1.6,11.5,0,0,12,S01|S02|S03|S04|S05|S06|S07|S08|S09|S10|S11|S12,0
+oog_export,Out-of-gauge export requiring escort,special,7.6,118,4.5,26.7,0,0,6,S01|S02|S03|S04|S05|S06,1
+customs_exam_import,Import container routed through customs exam pad,exam,7.1,104,4.2,24.6,0,0,9,S02|S03|S04|S05|S06|S07|S08|S09,1

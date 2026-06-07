@@ -1,0 +1,4 @@
+period_id,relay_id_a,relay_id_b,max_combined_drops,reason
+P2,R_CEDAR_RIDGE,R_MOUNTAIN_CACHE,3,Shared ridge approach slot
+P3,R_FERRY_POINT,R_ISLAND_NODE,3,Shared coastal flight corridor
+P4,R_WATER_TOWER,R_CIVIC_CORE,3,Night urban roof crew

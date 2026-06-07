@@ -1,0 +1,15 @@
+{
+  "emission_cost_per_kg": 0.035,
+  "energy_mwh_per_kg_h2": 0.052,
+  "numerical_tolerance": 0.0001,
+  "planning_horizon_hours": 12,
+  "polishing_mwh_per_kg": 0.003,
+  "startup_cost_per_module": 110.0,
+  "system_min_reserve_kg": 2600.0,
+  "tail_risk_alpha": 0.8,
+  "tail_risk_weight": 0.35,
+  "time_limit_note": "Benchmark agents have five minutes; feasible-first heuristics or decomposition may be useful.",
+  "vent_penalty_per_kg": 7.5,
+  "water_cost_per_m3": 2.2,
+  "water_m3_per_kg_h2": 0.0105
+}

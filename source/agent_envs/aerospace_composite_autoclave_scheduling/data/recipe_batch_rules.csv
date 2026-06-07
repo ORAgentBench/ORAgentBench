@@ -1,0 +1,6 @@
+recipe_id,max_parts_per_batch,max_area_fraction,max_programs_per_batch,max_coupon_panels,ndt_minutes_fixed,ndt_minutes_per_part,cooling_fixed_min,cooling_per_part_min
+R_FAST_EPOXY,8,0.74,3,4,32,9,38,5
+R_STD_EPOXY,8,0.7,3,4,35,10,44,6
+R_BMI_HIGH,6,0.62,2,5,58,16,96,10
+R_RADOME_LOW,6,0.58,2,5,46,13,72,8
+R_TOUGHENED,6,0.64,2,5,52,15,86,9

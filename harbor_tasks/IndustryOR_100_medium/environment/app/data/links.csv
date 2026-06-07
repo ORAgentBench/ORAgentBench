@@ -1,0 +1,31 @@
+link_id,from_node,to_node,capacity_mbps,latency_ms,provider,risk_group,primary_allowed,backup_allowed,notes
+L01,A,B,90,7,MetroWave,duct_north_1,1,1,Seed arc A-B
+L02,A,C,85,10,MetroWave,duct_core_direct,1,0,Seed direct A-C reserved for primary-only emergency service
+L03,A,E,65,16,MetroWave,duct_legacy_bypass,0,0,Seed direct A-E does not pass service C
+L04,B,A,95,7,MetroWave,duct_north_1,1,1,Seed reverse B-A
+L05,B,C,70,8,MetroWave,duct_north_core,1,1,Seed arc B-C
+L06,B,D,65,12,MetroWave,duct_north_east,1,1,Seed arc B-D
+L07,B,E,34,18,MetroWave,duct_legacy_bypass,1,1,Seed low-bandwidth B-E
+L08,C,A,60,11,MetroWave,duct_core_direct,1,1,Seed reverse C-A
+L09,C,D,88,8,MetroWave,duct_core_east,1,1,Seed arc C-D
+L10,C,E,80,10,MetroWave,duct_core_egress,1,1,Seed arc C-E
+L11,D,A,67,14,MetroWave,duct_north_east,1,1,Seed arc D-A
+L12,D,B,30,11,MetroWave,duct_north_east,1,1,Seed low-bandwidth D-B
+L13,D,C,25,8,MetroWave,duct_core_east,1,1,Seed low-bandwidth D-C
+L14,D,E,84,7,MetroWave,duct_east_egress,1,1,Seed arc D-E
+L15,E,B,51,16,MetroWave,duct_legacy_bypass,1,1,Seed reverse E-B
+L16,E,D,56,7,MetroWave,duct_east_egress,1,1,Seed reverse E-D
+L17,A,F,110,6,FiberNorth,duct_nw_1,1,1,New high-capacity ingress to northwest hub
+L18,F,C,95,7,FiberNorth,duct_nw_core,1,1,New high-capacity service ingress
+L19,A,G,88,8,CityLink,duct_west_1,1,1,West-side ingress alternative
+L20,G,B,80,6,CityLink,duct_west_north,1,1,West to north aggregation
+L21,G,C,74,9,CityLink,duct_west_core,1,1,West to service node
+L22,C,H,92,7,FiberSouth,duct_core_se,1,1,Core to southeast hub
+L23,H,E,86,8,FiberSouth,duct_se_egress,1,1,Southeast hub to egress
+L24,C,I,72,5,MetroWave,duct_core_edge,1,1,Fast but lower-bandwidth core edge path
+L25,I,E,90,6,MetroWave,duct_edge_egress,1,1,Edge to egress
+L26,C,J,76,9,CityLink,duct_core_south,1,1,Core to south aggregation
+L27,J,E,79,9,CityLink,duct_south_egress,1,1,South aggregation to egress
+L28,F,H,72,13,FiberNorth,duct_cross_town,1,0,Cross-town link held out of backup service
+L29,B,J,69,10,CityLink,duct_north_south,1,1,North to south aggregation
+L30,J,D,73,7,CityLink,duct_south_east,1,1,South to east aggregation

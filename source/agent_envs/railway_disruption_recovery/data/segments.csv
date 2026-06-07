@@ -1,0 +1,8 @@
+segment_id,from_station,to_station,run_minutes,conflict_group,min_headway_minutes
+G01,W0,W1,9,W0_W1,4
+G02,W1,C0,8,W1_C0,4
+G03,C0,C1,7,C0_C1,4
+G04,C1,C2,10,RIVER_CORE,7
+G05,C2,E0,8,RIVER_EAST,6
+G06,E0,E1,7,E0_E1,4
+G07,E1,E2,9,E1_E2,4

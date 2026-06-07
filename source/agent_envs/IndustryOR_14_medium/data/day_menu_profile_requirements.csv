@@ -1,0 +1,4 @@
+day,attribute,attribute_value,min_serving_units,max_serving_units,reason
+TUE,protein_source,plant,2,,Senior center menus require at least two plant-protein service units on Tuesday
+THU,color_group,warm,2,,Thursday high-attendance trays need two warm-color vegetable units for visual balance
+FRI,prep_station,COLD_PREP,2,4,Family pickup night needs cold-prep items but cannot overload the assembly line

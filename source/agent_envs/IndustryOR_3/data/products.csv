@@ -1,0 +1,6 @@
+product_id,description,sales_price,raw_material_cost,labor_hours_per_unit,inventory_holding_cost,backorder_cost,warehouse_space_units,terminal_min_inventory,max_horizon_outsource_share
+TBL_STD,standard 1.8m folding banquet table,300,90,5.0,15,35,1.00,4200,0.38
+TBL_COMPACT,compact apartment folding table,240,70,3.8,12,30,0.78,3600,0.42
+TBL_TRAINING,training-room flip-top table,360,110,5.7,18,42,1.12,3400,0.30
+TBL_OUTDOOR,weather-resistant patio folding table,420,140,6.5,22,50,1.30,2800,0.32
+TBL_PREMIUM,premium conference folding table,520,190,8.2,30,70,1.65,1600,0.22

@@ -1,0 +1,4 @@
+stage,variable,start_week,end_week,minimum_fraction,maximum_fraction,customer_filter
+week2,ship_dc_customer,2,2,0.55,1.55,all
+week2,produce_regular,2,2,0.50,1.55,all
+week2,ship_plant_dc,2,3,0.42,1.65,all

@@ -1,0 +1,21 @@
+{
+  "planning_day": "2026-03-17",
+  "time_zero": "06:00",
+  "nominal_end_min": 720,
+  "max_room_overtime_min": 105,
+  "max_spd_overtime_min": 360,
+  "max_open_case_delay_min": 210,
+  "case_start_granularity_min": 5,
+  "room_idle_weight": 1.7,
+  "room_overtime_weight": 73.0,
+  "spd_overtime_weight": 44.0,
+  "emergency_cycle_penalty": 1180.0,
+  "implant_emergency_penalty": 5200.0,
+  "loaner_checkin_penalty": 39.0,
+  "late_tray_penalty": 9000.0,
+  "scenario_tail_weight": 0.42,
+  "unserved_case_penalty_floor": 14000.0,
+  "robot_collision_penalty_weight": 280.0,
+  "cart_missing_penalty": 13000.0,
+  "cart_early_dwell_penalty_per_tray_min": 3.6
+}

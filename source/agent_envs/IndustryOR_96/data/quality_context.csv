@@ -1,0 +1,5 @@
+context_id,topic,detail
+QC01,customer_tolerance,Customers accept small surplus quantities shown in finished_sizes.csv but charge handling penalties.
+QC02,pattern_control,Operations wants few recurring patterns because each pattern needs a checked cutting card and QA signoff.
+QC03,rank_admin,More frequently used patterns are easier to administer, so rank surcharges rise for lower-frequency patterns.
+QC04,raw_length,Mill lots are nominally 1850 mm but usable lengths vary after end-trim and inspection allowances.

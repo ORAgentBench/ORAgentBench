@@ -1,0 +1,5 @@
+service,min_shore_power_vessels,max_total_delay_hours,note
+ASIA,3,8,green corridor commitment
+EURO,2,6,emissions reporting commitment
+COAST,1,7,local air-quality commitment
+FEEDER,0,8,no shore-power minimum for non-retrofitted feeders

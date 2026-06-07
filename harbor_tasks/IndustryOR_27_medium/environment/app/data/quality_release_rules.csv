@@ -1,0 +1,6 @@
+product_id,release_lag_months,max_unreleased_good_units,note
+CORE_I,0,0,Standard component can be released in the completion month
+PRECISION_II,1,1650,Precision orders need one-month metrology release
+STERILE_III,1,880,Sterile validation lots need one-month release
+LIGHT_IV,0,0,Standard aftermarket light parts can be released in the completion month
+PREMIUM_V,1,1100,Premium precision launch lots need one-month release

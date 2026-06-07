@@ -1,0 +1,12 @@
+task: nurse_rostering
+difficulty:
+  solving_strategy_requirement: 1
+  formulation_structure: 3
+  constraint_coupling: 3
+  dynamic_structure: 2
+  data_scale: 2
+  problem_understanding: 3
+  total: 14
+  level: L4
+  band: medium
+rationale: "Real 31-day nurse rostering MILP with 20 nurses, 17 shifts, three skills, skill coverage, contracts, rest and recovery windows, preassignments, charge rules, fairness, incompatibilities, weekends, and status-code semantics; careful direct formulation is the main burden."

@@ -1,0 +1,7 @@
+product_id,description,density_kg_per_liter,hose_family
+G87,Regular gasoline 87 octane,0.742,gasoline
+G91,Premium gasoline 91 octane,0.746,gasoline
+DSL,Ultra-low sulfur diesel,0.832,diesel
+BIO,Biodiesel blend B20,0.846,diesel
+KRO,Kerosene heating fuel,0.805,kerosene
+

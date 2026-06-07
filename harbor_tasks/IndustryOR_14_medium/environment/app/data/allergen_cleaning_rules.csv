@@ -1,0 +1,4 @@
+prep_station,allergen_family,cleanout_units,rule_note
+GRILL,fish,1,Seafood prep consumes one additional grill cleanout slot that day
+SAUTE,soy,1,Soy prep consumes one saute-pan allergen reset slot that day
+COLD_PREP,egg,1,Egg prep consumes one cold-prep sanitation slot that day

@@ -1,0 +1,8 @@
+{
+  "carbon_price_per_kg": 0.092,
+  "deferral_penalty_per_slot_priority": 0.82,
+  "feasibility_tolerance": 1e-05,
+  "flexible_green_energy_min_share": 0.53,
+  "latency_penalty_per_ms_priority": 0.021,
+  "solver_mip_gap": 0.0005
+}

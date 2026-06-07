@@ -1,0 +1,9 @@
+{
+  "best_bound": null,
+  "bound_sense": "upper",
+  "mip_gap": 0.0005,
+  "notes": "Multi-step task uses per-step reference_metrics.json files under steps/*/tests for rewards.",
+  "objective_sense": "maximize",
+  "reference_objective": 2330.1068325,
+  "time_limit_seconds": 300
+}

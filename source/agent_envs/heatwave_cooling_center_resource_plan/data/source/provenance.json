@@ -1,0 +1,23 @@
+{
+  "data_policy": "Synthetic city neighborhoods, candidate centers, travel, and emergency resource tables fixed as of 2026-05-18.",
+  "scale_reduction": "Forty-four neighborhoods, fourteen candidate centers, five resource types, and feasible coverage arcs only.",
+  "scenario": "Heatwave cooling center activation and resource allocation for a city emergency-management office.",
+  "sources": [
+    {
+      "title": "INFORMS OR application areas: public sector, environment, energy, health care, and logistics",
+      "url": "https://www.informs.org/Explore/History-of-O.R.-Excellence/OR-Application-Areas",
+      "year": 2026
+    },
+    {
+      "title": "Healthcare and public-sector OR examples from INFORMS",
+      "url": "https://www.informs.org/News-Room/O.R.-Analytics-for-Government-Officials/Topic-Areas/Healthcare",
+      "year": 2026
+    },
+    {
+      "retained_structure": "Used only for scale and numeric realism cues such as covering, capacity, service penalties, and resource budgets; no source instance is copied.",
+      "title": "ORAgentBench/source/datasets/OptMATH_Bench_166.jsonl and IndustryOR_fixedV2.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    }
+  ]
+}

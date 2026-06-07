@@ -1,0 +1,17 @@
+period_id,district_id,min_cumulative_drops,min_cumulative_active_relays,target_note
+P1,D_NORTH,1,1,cumulative district service target
+P1,D_COAST,1,1,cumulative district service target
+P1,D_URBAN,1,1,cumulative district service target
+P1,D_EAST,0,0,cumulative district service target
+P2,D_NORTH,2,1,cumulative district service target
+P2,D_COAST,2,1,cumulative district service target
+P2,D_URBAN,2,1,cumulative district service target
+P2,D_EAST,2,1,cumulative district service target
+P3,D_NORTH,3,2,cumulative district service target
+P3,D_COAST,3,2,cumulative district service target
+P3,D_URBAN,3,2,cumulative district service target
+P3,D_EAST,3,2,cumulative district service target
+P4,D_NORTH,4,2,cumulative district service target
+P4,D_COAST,4,2,cumulative district service target
+P4,D_URBAN,4,2,cumulative district service target
+P4,D_EAST,4,2,cumulative district service target

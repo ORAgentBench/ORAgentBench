@@ -1,0 +1,6 @@
+{
+  "data_policy": "All values are deterministic synthetic planning data with non-round sizes, lot costs, trim areas, and cut times.",
+  "retained_structure": "component demands, grade-specific stock lots, pre-engineered cutting patterns, trim and overage costs",
+  "scenario": "Synthetic fixed snapshot inspired by mass-timber modular construction cutting-stock planning.",
+  "snapshot_date": "2026-05-19"
+}

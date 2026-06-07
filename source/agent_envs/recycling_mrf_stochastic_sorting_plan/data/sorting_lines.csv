@@ -1,0 +1,11 @@
+line_id,line_name,family,capacity_tons,min_open_tons,fixed_cost,variable_cost_per_ton,base_labor_hours,labor_hours_per_ton,max_labor_hours,min_labor_hours,min_qc_tests,max_qc_tests,accepts_streams,wet_stream_allowed
+L01,North fiber presort,fiber,47.3,12.5,4380,56.4,5.8,0.214,24.0,7.2,1,4,fiber;mixed,1
+L02,Optical fiber cleanup,fiber,42.6,10.8,5125,63.7,4.9,0.193,21.5,6.1,1,4,fiber;mixed,0
+L03,PET optical lane A,plastic,36.4,8.0,6720,79.5,6.6,0.246,23.5,8.4,2,5,plastic;mixed,0
+L04,HDPE optical lane B,plastic,34.7,7.8,6490,82.1,6.1,0.251,22.8,8.0,2,5,plastic;mixed,0
+L05,Container magnet eddy-current,metal,39.8,9.0,5845,71.2,5.4,0.221,22.0,7.0,1,4,glass_metal;mixed,1
+L06,Glass cleanup bunker,glass_metal,44.2,11.2,3960,49.6,4.7,0.184,19.5,5.5,1,3,glass_metal;mixed,1
+L07,Robot mixed container lane,mixed,31.9,6.5,7240,92.4,7.3,0.267,24.5,9.2,3,6,mixed;plastic;glass_metal,0
+L08,Residue recovery bypass,mixed,28.6,5.8,2865,43.7,3.8,0.169,17.0,4.4,0,2,mixed;fiber;plastic;glass_metal,1
+L09,South fiber baler,fiber,52.8,13.0,4695,58.9,5.1,0.202,23.0,6.8,1,4,fiber;mixed,1
+L10,Plastic polish overtime lane,plastic,27.5,5.4,5520,88.2,5.7,0.284,19.0,7.1,2,5,plastic;mixed,0

@@ -1,0 +1,77 @@
+{
+  "best_bound": 508.70000000000005,
+  "best_bound_source": "best_bound",
+  "bound_sense": "upper",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 508.6,
+    "profit": 508.6,
+    "total_cost": 84.5
+  },
+  "generated_at": "2026-05-25T00:57:14.568227+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "maximize",
+  "quality_formula": "clip(1 + (O - R) / (B - R), 0, 2) if B exists and B - R >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(O - R)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 508.6,
+  "reference_objective_source": "profit",
+  "solution_path": "reference_solutions/IndustryOR_14_medium_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 508.70000000000005,
+    "evaluation": {
+      "error_count": 0,
+      "errors": [],
+      "feasible": true,
+      "objective": 508.6,
+      "objective_sense": "maximize",
+      "plant_protein_days": 3,
+      "profit": 508.6,
+      "seafood_days": 1,
+      "supplier_diagnostics": {
+        "DRY_GOODS_CO": {
+          "delivery_days": 2,
+          "units": 8.0
+        },
+        "GREEN_VALLEY": {
+          "delivery_days": 5,
+          "units": 10.0
+        },
+        "HARBOR_SEAFOOD": {
+          "delivery_days": 1,
+          "units": 2.0
+        },
+        "NORTHSIDE_MEATS": {
+          "delivery_days": 4,
+          "units": 18.0
+        },
+        "RIVER_BEAN": {
+          "delivery_days": 0,
+          "units": 0.0
+        },
+        "URBAN_FUNGI": {
+          "delivery_days": 1,
+          "units": 1.0
+        }
+      },
+      "total_carryover_units": 13.0,
+      "total_cost": 84.5,
+      "total_prep_units": 39.0,
+      "total_protein_grams": 508.6,
+      "total_service_units": 39.0
+    },
+    "mip_gap": 0.00019661816751872341,
+    "objective": 508.6,
+    "objective_components": {
+      "prep_cost": 84.5,
+      "prep_units": 39.0,
+      "protein_grams": 508.6,
+      "service_units": 39.0
+    },
+    "profit": 508.6,
+    "solution_path": "reference_solutions/IndustryOR_14_medium_reference_solution.csv",
+    "status": "gaplimit",
+    "time_limit_seconds": 300.0
+  },
+  "task_name": "IndustryOR_14_medium",
+  "time_limit_seconds": 300.0
+}

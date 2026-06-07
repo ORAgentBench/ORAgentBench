@@ -1,0 +1,14 @@
+{
+  "data_policy": "Synthetic zone, base, and drone flight arc data fixed as of 2026-05-18.",
+  "realism_adjustment": "Base capacities, zone package counts, trip times, and per-package costs were perturbed to remove clean multiples while keeping the same emergency delivery network structure.",
+  "scale_reduction": "Fourteen candidate bases, eighty-four demand zones, and feasible flight arcs only.",
+  "scenario": "Shared micro-drone base activation and package assignment for urgent neighborhood deliveries.",
+  "sources": [
+    {
+      "retained_structure": "Used only for realistic capacity/cost magnitudes and fixed-charge planning style; no source instance is copied.",
+      "title": "ORAgentBench/source/datasets/IndustryOR_fixedV2.jsonl",
+      "url": "local benchmark dataset",
+      "year": 2026
+    }
+  ]
+}

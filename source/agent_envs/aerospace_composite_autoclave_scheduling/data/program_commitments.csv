@@ -1,0 +1,4 @@
+program_id,min_on_time_fraction,commitment_due_min,penalty_if_short
+A320neo_spares,0.70,3840,4200
+UAV_block4,0.62,4080,3600
+Radar_upgrade,0.80,4320,3900

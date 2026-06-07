@@ -1,0 +1,12 @@
+task: industrial_water_reuse_blending
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 0
+  constraint_coupling: 2
+  dynamic_structure: 0
+  data_scale: 1
+  problem_understanding: 1
+  total: 4
+  level: L2
+  band: easy
+rationale: "Continuous water-reuse blending LP with 7 sources, 12 users, 82 lanes, source availability, lane capacities, service floors, shortfall, and linear volume-weighted quality limits for multiple contaminants."

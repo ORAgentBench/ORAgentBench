@@ -1,0 +1,3 @@
+storage_id,min_soc_kwh,max_soc_kwh,initial_soc_kwh,max_charge_kw,max_discharge_kw,charge_efficiency,discharge_efficiency,cycle_cost_per_kwh,grid_forming,inertia_score_per_100kwh
+B1,360,1800,1060,540,620,0.94,0.92,14,1,0.16
+B2,260,1250,720,420,470,0.93,0.91,17,1,0.14

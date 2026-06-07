@@ -1,0 +1,3 @@
+feeder_id,hour_start,hour_end,max_kw
+F1,0,24,320
+F2,0,24,260

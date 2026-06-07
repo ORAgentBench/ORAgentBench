@@ -1,0 +1,1 @@
+Use continuous source-user flow and shortfall variables. Enforce demand balance, service floors, source availability, lane capacities, and linear blend-quality constraints for TDS, nitrogen, and hardness. Minimize supply, transfer, and shortfall costs.

@@ -1,0 +1,4 @@
+trigger_sku,companion_sku,min_companion_per_trigger,scope,business_note
+A_EXPORT_KIT,C_CUSHION_INSERT,1.0,per_container,A kits need cushion inserts in the same box
+J_FRAGILE_GLASS,C_CUSHION_INSERT,0.5,per_container,Fragile glass needs local cushion stock
+M_BATTERY_MODULE,D_DUNNAGE_CARTON,0.25,per_container,DG battery modules need extra bracing cartons

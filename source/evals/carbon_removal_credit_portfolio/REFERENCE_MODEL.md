@@ -1,0 +1,1 @@
+Continuous buyer-project allocation with binary project contracts, buyer target/budget/durability/locality/concentration rules, project capacities and minimum contract sizes, minimizing adjusted procurement cost.

@@ -1,0 +1,4 @@
+vehicle_type,max_customer_stops,reason
+electric_box,8,CBD curb permits limit electric box trucks to eight staffed delivery stops per route
+diesel_box,6,Diesel trucks have stricter curb dwell limits in the same-day program
+compact_van,5,Compact van routes are reserved for small exception tours

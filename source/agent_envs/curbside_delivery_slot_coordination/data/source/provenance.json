@@ -1,0 +1,6 @@
+{
+  "construction": "Synthetic but business-realistic 2026 planning instance with non-round demand, capacity, cost, and forecast values.",
+  "scale_reduction": "Small enough for exact PySCIPOpt reference solving within the Harbor verifier budget.",
+  "scenario": "Curbside Delivery Slot Coordination",
+  "snapshot_date": "2026-05-19"
+}

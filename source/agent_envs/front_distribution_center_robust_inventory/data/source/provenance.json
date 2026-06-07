@@ -1,0 +1,16 @@
+{
+  "source_title": "Distributionally robust front distribution center inventory optimization with uncertain multi-item orders",
+  "year": 2022,
+  "venue": "Discrete and Continuous Dynamical Systems - S",
+  "doi": "10.3934/dcdss.2022006",
+  "url": "https://www.aimsciences.org/article/doi/10.3934/dcdss.2022006",
+  "retained_structure": [
+    "front distribution center opening inventory decisions",
+    "multi-item order baskets consuming multiple SKU inventories",
+    "uncertain demand summarized through scenarios",
+    "limited storage capacity and risk-aware service for priority demand"
+  ],
+  "adaptation": "Synthetic, deterministic, medium-scale grocery FDC instance inspired by the paper's setting. The original very large JD.com data is not included; values were reduced to 20 SKUs, 24 basket types, and 10 demand scenarios with non-round operational coefficients.",
+  "snapshot_date": "2026-05-22",
+  "public_data_policy": "Only synthesized benchmark data is shipped in Harbor. Provenance remains source-side and is excluded from environment/app during export."
+}

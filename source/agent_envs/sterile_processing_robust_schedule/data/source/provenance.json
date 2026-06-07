@@ -1,0 +1,35 @@
+{
+  "task": "sterile_processing_robust_schedule",
+  "snapshot_date": "2026-05-19",
+  "primary_source": {
+    "title": "A robust LP-based approach for a dynamic surgical case scheduling problem with sterilisation constraints",
+    "authors": [
+      "H. Al Hasan",
+      "C. Gueret",
+      "D. Lemoine",
+      "D. Rivreau"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Production Research",
+    "doi": "10.1080/00207543.2024.2304018",
+    "retained_structure": "elective surgery scheduling under uncertain durations and sterilisation delays, rolling-horizon robust planning, emergency sterilisation pressure"
+  },
+  "secondary_context": {
+    "title": "Towards Autonomous Instrument Tray Assembly for Sterile Processing Applications",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.01679",
+    "retained_structure": "sterile processing assembly bottleneck, robotic tray packing eligibility, collision-sensitive trays"
+  },
+  "data_policy": "Synthetic medium-scale data. No patient records or proprietary hospital data. Values are jittered and non-round to avoid toy structure while preserving a feasible instance.",
+  "scale": {
+    "cases": 42,
+    "tray_types": 18,
+    "rooms": 7,
+    "washers": 4,
+    "sterilizers": 4,
+    "assembly_stations": 6,
+    "scenarios": 4,
+    "cart_delivery_routes": 7,
+    "cart_delivery_windows": 60
+  }
+}

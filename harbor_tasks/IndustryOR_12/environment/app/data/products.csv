@@ -1,0 +1,10 @@
+product_id,product_name,volume_cm3,resin_family,base_variable_cost,labor_hours_per_unit,resin_kg_per_unit,holding_cost_per_unit_month,warehouse_space_units,terminal_min_inventory_units
+CTR_1500_ROUND,1500 ml round deli cup,1500,PET,5.0,0.026,0.05,0.12,1.0,180
+CTR_2500_RECT,2500 ml rectangular meal tub,2500,PET,8.0,0.034,0.078,0.16,1.4,170
+CTR_4000_DEEP,4000 ml deep prep container,4000,PET,10.0,0.044,0.118,0.22,2.0,150
+CTR_6000_SQUARE,6000 ml square catering box,6000,PP,12.0,0.058,0.17,0.3,2.8,130
+CTR_9000_BULK,9000 ml bulk ingredient bin,9000,PP,16.0,0.076,0.245,0.44,4.0,95
+CTR_12000_DRUM,12000 ml lidded drum,12000,HDPE,18.0,0.092,0.33,0.58,5.4,75
+CTR_18000_JUMBO,18000 ml jumbo commissary pail,18000,HDPE,24.0,0.118,0.465,0.82,7.5,55
+CTR_24000_STACK,24000 ml stackable logistics tote,24000,HDPE,30.0,0.145,0.61,1.05,9.6,40
+CTR_32000_TOTE,32000 ml export returnable tote,32000,HDPE,37.0,0.18,0.82,1.38,12.5,30

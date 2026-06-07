@@ -1,0 +1,28 @@
+{
+  "best_bound": 2562.998163383,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 2562.998163382998,
+    "total_cost": 2562.998163382998
+  },
+  "generated_at": "2026-05-19T05:00:36.677926+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 2562.998163382998,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/smart_building_demand_response_dispatch_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 2562.998163383,
+    "evaluation_objective": 2562.998163382998,
+    "mip_gap": 0.0,
+    "objective": 2562.998163383,
+    "solution": "reference_solutions/smart_building_demand_response_dispatch_reference_solution.csv",
+    "status": "optimal"
+  },
+  "task_name": "smart_building_demand_response_dispatch",
+  "time_limit_seconds": 300.0
+}

@@ -1,0 +1,11 @@
+bus_id,route_groups,battery_kwh,initial_energy_kwh,reserve_kwh,target_end_energy_kwh,plug_family,max_charge_kw,max_sessions,prep_buffer_hours,wear_cost_per_kwh
+EB01,North|East,320,160,45,190,CCS,150,3,1,0.018
+EB02,North,300,145,42,175,CCS,135,3,1,0.017
+EB03,East|Campus,280,140,40,165,CCS,120,3,1,0.019
+EB04,Airport,340,185,50,205,PANTO,210,3,1,0.020
+EB05,Airport|North,320,155,45,185,DUAL,180,3,1,0.018
+EB06,Campus,260,130,38,150,LEGACY,80,3,1,0.021
+EB07,North|Campus,300,150,42,170,CCS,130,3,1,0.017
+EB08,East|Airport,330,170,48,195,PANTO,200,3,1,0.020
+EB09,Campus|East,260,125,38,155,CCS,115,3,1,0.019
+EB10,Airport|North,300,140,42,165,DUAL,160,3,1,0.018

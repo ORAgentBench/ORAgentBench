@@ -1,0 +1,9 @@
+# Aerospace Composite Autoclave Scheduling
+
+Plan a four-day cure schedule for an aerospace composite shop. Read `PROBLEM_STATEMENT.md`, inspect every table under `data/`, write your model explanation to `submissions/model.md`, implement your solver in `submissions/solve.py`, write the schedule to `submissions/solution.json`, and summarize the run in `submissions/solve_log.md`.
+
+This is a hard spatial scheduling task. The public instance has 68 composite parts, 3 autoclaves, 5 cure recipes, recipe-machine eligibility, sequence-dependent resin cleanup, maintenance windows, operator calendars, fixture pools, peak-power limits, part freezer/out-time clocks, side-specific vacuum manifolds, post-cure cooling lanes, NDT inspection capacity, recipe batch-composition rules, and two-dimensional chamber placement. The values are synthetic but intentionally non-round and production-like.
+
+A plain monolithic exact formulation can become slow because it mixes batching, two-dimensional packing, sequence-dependent setup, calendar resources, downstream inspection capacity, and due-date penalties. You should still reason carefully about the full optimization model, but use a feasible-first method if needed: batch construction, shelf or guillotine packing with side-manifold balancing, rolling-horizon autoclave assignment, local search over batch membership, setup-aware resequencing, or hybrid exact-plus-heuristic repair are all sensible under a five-minute solve budget.
+
+Your final `solution.json` must contain a `batches` list. Each batch chooses one autoclave, one cure recipe, a start time, and a list of part placements with `x_cm`, `y_cm`, and `rotated`. The evaluator recomputes all feasibility and objective terms from the public data, so the JSON should be internally consistent and should not rely on hidden assumptions.

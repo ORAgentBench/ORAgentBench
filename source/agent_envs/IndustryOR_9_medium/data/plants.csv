@@ -1,0 +1,3 @@
+plant_id,city,monthly_labor_hours,labor_cost_per_hour,fixed_monthly_overhead,max_setup_campaigns,description
+P_WOODSHOP,Grand Rapids,6200,23.0,68000,4,legacy wood cutting and sanding plant
+P_FINAL,Fresno,7100,21.5,72000,5,final assembly and packaging plant

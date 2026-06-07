@@ -1,0 +1,4 @@
+wave,technician_id,part_ont,part_radio,part_battery,part_router
+2,T01,2,0,1,0
+2,T04,0,1,2,1
+2,T06,1,0,0,2

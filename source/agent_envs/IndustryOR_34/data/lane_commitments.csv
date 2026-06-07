@@ -1,0 +1,7 @@
+sku_id,lane,min_units,max_units,business_note
+B_MOTOR_CORE,EAST,28,,East service center motor-core allocation
+C_CUSHION_INSERT,NORTH,58,,Northern distributor cushion inserts
+G_PREMIUM_BOARD,EAST,25,,East premium-board customs entry
+I_SOLAR_INVERTER,WEST,18,,West importer needs inverter lots
+L_MED_DEVICE,SOUTH,12,,Southern hospital order needs medical devices
+M_BATTERY_MODULE,WEST,8,,West service center battery modules

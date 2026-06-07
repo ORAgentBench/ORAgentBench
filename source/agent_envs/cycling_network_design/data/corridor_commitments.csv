@@ -1,0 +1,7 @@
+corridor_id,min_selected_projects,reason
+midtown_spine,2,The midtown east-west spine must be delivered as a visible corridor package rather than a single isolated segment
+south_crosstown,2,The south crosstown equity corridor must include at least two linked protected-lane projects
+east_gateway_northsouth,2,The east gateway north-south approach must include at least two protected links for network legibility
+north_crosstown,3,North crosstown must be continuous enough for winter detours
+intersection_safety,8,Safety board requires a larger protected-intersection bundle
+west_central_northsouth,1,Resilience scenarios require at least one west-central north-south relief route when bridges or underpasses are closed.

@@ -1,0 +1,22 @@
+{
+  "environment_name": "IndustryOR_9",
+  "source_dataset": "datasets/IndustryOR_fixedV2.jsonl",
+  "source_record_id": 9,
+  "planning_horizon_months": 12,
+  "solver_mip_gap": 0.0005,
+  "feasibility_tolerance": 1e-05,
+  "binary_tolerance": 1e-05,
+  "min_launched_products": 7,
+  "min_active_families": 2,
+  "solution_columns": [
+    "variable",
+    "month",
+    "product",
+    "plant",
+    "supplier",
+    "channel",
+    "family",
+    "quantity"
+  ],
+  "objective_sense": "maximize_total_net_profit"
+}

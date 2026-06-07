@@ -1,0 +1,11 @@
+neighborhood,min_total_classic,max_total_classic,min_total_ebikes,max_total_ebikes,note
+midtown,40,48,13,18,three high-demand Midtown stations should be left collectively healthy
+financial,27,34,10,14,ferry and waterfront district must not be drained
+brooklyn_north,19,25,6,10,bridge and residential stations should remain balanced
+queens_north,25,31,11,15,LIC and Astoria both feed morning transit demand
+upper_manhattan,25,31,8,12,hospital and campus district guardrail
+bed_stuy,10,14,2,5,single-station residential district may not be emptied
+east_village,11,15,2,5,single-station residential district should not stay overfull
+chelsea,16,22,3,6,west-side source station should retain enough bikes
+village,17,21,5,8,central transfer hub should remain usable
+brooklyn_waterfront,10,14,2,5,waterfront station should not remain overfull

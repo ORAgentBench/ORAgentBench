@@ -1,0 +1,10 @@
+stage,machine_id,product_id,good_yield,note
+B,B1,CORE_I,0.985,General finishing yield for core components
+B,B2,CORE_I,0.992,Validated finish line has stronger core yield
+B,B3,CORE_I,0.978,Low-cost finish line has more rework loss
+B,B1,PRECISION_II,0.965,Precision product on B1 has inspection loss
+B,B2,STERILE_III,0.955,Sterile lot release yield after validation
+B,B1,LIGHT_IV,0.982,General light-product finish yield
+B,B3,LIGHT_IV,0.975,Secondary light-product line yield
+B,B2,PREMIUM_V,0.968,Premium finish on validated line
+B,B3,PREMIUM_V,0.948,Secondary premium finish with higher inspection loss

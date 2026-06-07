@@ -1,0 +1,14 @@
+{
+  "required_restored_relays": 6,
+  "solver_mip_gap": 0.0005,
+  "feasibility_tolerance": 1e-07,
+  "integer_tolerance": 1e-07,
+  "solution_columns": [
+    "variable",
+    "period",
+    "aircraft",
+    "relay",
+    "payload_type",
+    "trips"
+  ]
+}

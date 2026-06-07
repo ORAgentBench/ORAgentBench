@@ -1,0 +1,7 @@
+appointment_type,requires_exam_room,telehealth_allowed,base_minutes
+new_patient,1,0,45
+follow_up,0,1,30
+rash_review,0,1,20
+therapy_check,0,1,40
+device_check,1,0,30
+lab_review,0,1,25

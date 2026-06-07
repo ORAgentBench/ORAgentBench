@@ -1,0 +1,4 @@
+channel_id,price_multiplier,business_note
+STANDARD,1.00,Base catalog customers
+PRIORITY,1.12,Expedited OEM customers
+AFTERMARKET,0.94,Replacement part distributors

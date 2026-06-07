@@ -1,0 +1,3 @@
+contract_id,start_month,end_month,channel_id,product_id,min_exact_fulfillment_units,contract_note
+Q1_MEDICAL_SMALL,2026-01,2026-03,C_MEDICAL,CTR_1500_ROUND,260,lab kits require exact 1500 ml cups through Q1
+Q2_FOOD_6000,2026-04,2026-06,C_FOOD_SERVICE,CTR_6000_SQUARE,780,catering program prints lids for the exact 6000 ml footprint

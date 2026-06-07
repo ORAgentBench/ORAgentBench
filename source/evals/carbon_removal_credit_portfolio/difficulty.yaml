@@ -1,0 +1,12 @@
+task: carbon_removal_credit_portfolio
+difficulty:
+  solving_strategy_requirement: 0
+  formulation_structure: 1
+  constraint_coupling: 2
+  dynamic_structure: 0
+  data_scale: 1
+  problem_understanding: 1
+  total: 5
+  level: L2
+  band: easy
+rationale: "Carbon-removal portfolio MIP uses project activation and buyer-project allocation with eligibility, budgets, durability and locality floors, capacity, minimum contracts, and concentration caps over compact tables."

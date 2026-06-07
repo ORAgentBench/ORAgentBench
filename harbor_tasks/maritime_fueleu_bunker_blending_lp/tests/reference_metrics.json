@@ -1,0 +1,30 @@
+{
+  "best_bound": 238382845.49035877,
+  "best_bound_source": "best_bound",
+  "bound_sense": "lower",
+  "evaluation_summary": {
+    "error_count": 0,
+    "feasible": true,
+    "objective": 238382845.4903594,
+    "total_cost": 238382845.4903594
+  },
+  "generated_at": "2026-05-22T07:15:54.052537+00:00",
+  "mip_gap": 0.0005,
+  "objective_sense": "minimize",
+  "quality_formula": "clip(1 + (R - O) / (R - B), 0, 2) if B exists and R - B >= max(abs(R), 1e-8) * mip_gap; otherwise let d=(R - O)/(max(abs(R), 1e-8)*mip_gap), quality=clip(2+d if d>=-1 else 1.5+0.5*d, 0, 2); if no R, quality = 2",
+  "reference_objective": 238382845.4903594,
+  "reference_objective_source": "objective",
+  "solution_path": "reference_solutions/maritime_fueleu_bunker_blending_lp_reference_solution.csv",
+  "solver_summary": {
+    "best_bound": 238382845.49035877,
+    "evaluation_objective": 238382845.4903594,
+    "mean_ghg_intensity": 64.19999935800008,
+    "min_renewable_share": 0.33425080349907293,
+    "mip_gap": 0.0,
+    "objective": 238382845.49035877,
+    "solution": "reference_solutions/maritime_fueleu_bunker_blending_lp_reference_solution.csv",
+    "status": "optimal"
+  },
+  "task_name": "maritime_fueleu_bunker_blending_lp",
+  "time_limit_seconds": 300.0
+}

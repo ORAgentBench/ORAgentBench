@@ -1,0 +1,7 @@
+charger_id,plug_type,feeder_id,aisle_id,min_power_kw,max_power_kw,outage_start_hour,outage_end_hour
+CH_FAST_1,CCS,F1,A1,40,150,-1,-1
+CH_FAST_2,CCS,F1,A1,40,150,0,2
+CH_FAST_3,CCS,F2,A2,35,120,-1,-1
+CH_FAST_4,CCS,F2,A2,35,120,-1,-1
+CH_PANTO_1,PANTO,F1,A3,60,220,12,14
+CH_LEGACY_1,LEGACY,F2,A3,25,80,18,22
