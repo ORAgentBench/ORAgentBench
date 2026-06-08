@@ -205,56 +205,6 @@ After editing or syncing, inspect `instruction.md`, `task.toml`,
 `environment/Dockerfile`, `tests/test.sh`, and `solution/solve.sh` before
 treating the task as ready.
 
-## Skills And Skill Ablations
-
-The reusable skill set is documented in [`skills/README.md`](skills/README.md).
-These skills are intended to help agents with modeling patterns, PySCIPOpt
-usage, solver repair, and benchmark synchronization.
-
-For legacy source-harness experiments with skills enabled or disabled, use the legacy
-wrappers from the repository root:
-
-```bash
-bash legacy_orclaw/run_agent.sh --runner claude --backend deepseek --tasks IndustryOR_12 --use-skills
-bash legacy_orclaw/run_agent.sh --runner claude --backend deepseek --tasks IndustryOR_12 --no-skills
-
-bash legacy_orclaw/run_agent.sh --runner codex --backend deepseek --tasks IndustryOR_12 --use-skills
-bash legacy_orclaw/run_agent.sh --runner codex --backend deepseek --tasks IndustryOR_12 --no-skills
-```
-
-Backward-compatible shortcuts:
-
-```bash
-bash legacy_orclaw/run_claude_deepseek.sh --tasks IndustryOR_12 --use-skills
-bash legacy_orclaw/run_codex_deepseek.sh --tasks IndustryOR_12 --use-skills
-```
-
-## Verifier Output
-
-Harbor verifiers write logs under `/logs/verifier/` inside the task run. The
-important files are usually:
-
-- `evaluation.json`: feasibility, errors, and objective/score diagnostics.
-- `reward.json`: multi-reward dimensions, currently `feasibility` and `quality`.
-- `reward.txt`: backward-compatible scalar reward, computed as
-  `(feasibility + quality) / 3.0`.
-- `reward_details.json`: formula diagnostics, including agent objective `O`,
-  reference objective `R`, reference best bound `B`, and any fallback scale.
-
-Quality is clipped to `[0, 2]`. When the reference bound leaves a nonzero gap,
-minimization uses `clip(1 + (R - O)/(R - B), 0, 2)` and maximization uses
-`clip(1 + (O - R)/(B - R), 0, 2)`, so matching the reference gives quality `1`
-and matching the bound gives quality `2`. If `R == B`, the reference is treated
-as bound-matching quality `2`, and worse objectives are penalized with a
-mip-gap-scaled degradation around `R` using `max(abs(R), 1e-8)` as the guarded
-scale. If no bound is available, matching `R` gives quality `1`, with
-mip-gap-scaled movement for better or worse objectives using the same guarded
-scale. If no reference objective is available, any feasible solution receives
-full `quality = 2.0`; infeasible or missing solutions still receive zero.
-
-When a run fails, start with `evaluation.json`; its error list is the fastest
-way to identify missing artifacts, invalid schemas, infeasible decisions, or
-objective mismatches.
 
 ## Development Notes
 
