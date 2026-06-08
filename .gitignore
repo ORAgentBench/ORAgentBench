@@ -1,6 +1,7 @@
 /tests/jobs/*
 !/tests/jobs/.gitkeep
 !/ORAgentBench-trajectories/.gitkeep
+analysis/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
