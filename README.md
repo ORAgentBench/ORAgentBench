@@ -1,173 +1,250 @@
+<div align="center">
+
 # ORAgentBench
 
-ORAgentBench is a Harbor-style benchmark for evaluating how well AI agents turn
-realistic operations-research task descriptions into working optimization
-models and validated solution artifacts.
+**Can LLM Agents Solve Challenging Operations Research Tasks End to End?**
 
-**Editable Harbor tasks** live in [`harbor_tasks/`](harbor_tasks/).  
-**Source mirrors** live in [`source/agent_envs/`](source/agent_envs/) and
-[`source/evals/`](source/evals/).  
-**Reusable agent skill collections** live in [`skills/`](skills/).
+[Project Website](https://oragentbench.github.io/) · **arXiv: Coming soon**
 
-## What Is ORAgentBench?
+</div>
 
-ORAgentBench tasks ask an agent to read a public operations packet, write a
-mathematical model, implement a solver, and submit auditable files. The task
-containers are designed for native PySCIPOpt/SCIP solving by default, with
-hidden evaluators checking feasibility and objective/score from the submitted
-artifacts.
+> 107 human-reviewed executable tasks | Easy · Medium · Hard |
+> Feasibility · Quality · Pass Rate
 
-The benchmark focuses on natural-language-to-optimization ability: assignments,
-production planning, routing, scheduling, packing, inventory, and other
-modeling-heavy OR scenarios.
+ORAgentBench is the first execution-grounded benchmark for evaluating
+autonomous LLM agents on realistic end-to-end operations-research workflows.
+
+Real OR work is not formulation alone. It requires data reconciliation, model
+design, implementation, solver execution, validation, and revision before a
+decision can be used. Existing OR benchmarks usually evaluate either solvers on
+already-formalized instances or models that translate text into formulations.
+ORAgentBench instead evaluates the complete workflow from operational artifacts
+to validated decisions.
+
+![Motivation and scope of ORAgentBench](assets/figures/overview.png)
+
+*Realistic OR work relies on coordinated expertise. ORAgentBench asks one
+autonomous agent to complete the executable workflow inside an isolated OR
+environment.*
+
+## Benchmark Overview
+
+Each task is packaged as an isolated Harbor environment with a natural-language
+brief, multi-file operational data, configuration artifacts, and a required
+submission schema. Given this public task packet, an agent must jointly choose
+a modeling strategy and a solving strategy, implement them as executable code,
+and produce a concrete decision artifact. A hidden task-specific validator then
+checks the artifact rather than judging the plausibility of the formulation.
+
+| Component | Description |
+|---|---|
+| **Task input** | Operational brief, tables, calendars, scenarios, capacities, inventories, and domain rules |
+| **Agent workflow** | Reconcile the data, design the model and solving strategy, implement and execute the solver, validate, and revise |
+| **Agent output** | Model documentation, executable solver code, solver logs, and decision files |
+| **Hidden evaluation** | Submission schema, hard-constraint feasibility, and normalized objective quality |
+
+Tasks cover planning, routing, scheduling, packing, network design, inventory,
+resource allocation, and dynamic replanning. They are built from OR papers,
+benchmark seeds, public data, and realistic operational scenarios.
+
+The benchmark contains 107 tasks: 32 easy, 41 medium, and 34 hard. Eight tasks
+use staged events to evaluate multi-step replanning. Difficulty is calibrated
+from L1 to L5 using modeling burden, constraint coupling, dynamic structure,
+data scale, and solving-strategy requirements.
+
+![ORAgentBench composition](assets/figures/benchmark_composition.png)
+
+*ORAgentBench varies along six construction-time difficulty dimensions, task
+mode, and reference-model scale. Difficulty is not determined by instance size
+alone.*
+
+The benchmark reports feasibility, normalized objective quality, and pass rate.
+Feasibility is a hard gate, and a task is passed only when the decision artifact
+is feasible and its normalized quality exceeds `0.4`.
+
+The paper evaluates 14 frontier model-agent configurations over all 107 tasks.
+The best configuration passes 42.99% of all tasks and 20.59% of hard tasks.
+Feasibility is consistently higher than pass rate, exposing the benchmark's
+central **feasibility-quality gap**: current agents can often produce valid
+decisions, but still struggle to make them operationally competitive. Failure
+analysis attributes much of the remaining gap to missed business rules, brittle
+formulations, weak feasible-solution construction, and insufficient solution
+improvement rather than coding alone.
+
+ORAgentBench also provides reference solvers, reusable optimization skills,
+experiment configurations, and result-analysis utilities. The pre-build
+workflow currently supports Claude Code, Codex, and Mini SWE Agent.
+
+## Contents
+
+- [Benchmark Overview](#benchmark-overview)
+- [Prerequisites](#prerequisites)
+- [Quick Start](#quick-start)
+- [Run Agent Experiments](#run-agent-experiments)
+- [Configure Experiments](#configure-experiments)
+- [Skills](#skills)
+- [Task Development](#task-development)
+- [Project Structure](#project-structure)
+- [Common Commands](#common-commands)
+- [Citation](#citation)
+- [License](#license)
+
+## Prerequisites
+
+- Python with [`uv`](https://docs.astral.sh/uv/) available for installing
+  Harbor.
+- Docker with a running daemon. Task environments are Linux containers.
+- Bash for the repository scripts.
+- An API key for the model provider used by an agent experiment. The bundled
+  oracle does not require a model API key.
+
+Install the Harbor CLI:
+
+```bash
+uv tool install harbor
+```
+
+Confirm that Harbor and Docker are available:
+
+```bash
+harbor --version
+docker ps
+```
+
+The task image uses Python 3.11 with PySCIPOpt/SCIP, Pyomo, NumPy, pandas,
+SciPy, and NetworkX. Agent-facing tasks do not require Gurobi.
 
 ## Quick Start
 
-Build the shared task base image once:
+Run all commands in this README from the ORAgentBench project root.
+
+Build the shared task image:
 
 ```bash
-cd ORAgentBench
 bash scripts/build_base_image.sh
 ```
 
-Run one Harbor task:
+Run one task with the bundled deterministic oracle:
 
 ```bash
-cd ORAgentBench
-harbor run -p harbor_tasks/IndustryOR_12 -a claude-code -m "<model>"
-```
-
-Run the local Harbor task directory:
-
-```bash
-cd ORAgentBench
-harbor run -p harbor_tasks -a claude-code -m "<model>"
-```
-
-Run an experiment config with an agent pre-built into the task base image:
-
-```bash
-cd ..
-bash ORAgentBench/scripts/run_harbor_prebuild.sh -c ORAgentBench/experiments/config/run_claude_code.yaml
-```
-
-Set `pre_build: true` in the YAML to enable this path. The wrapper currently
-supports `claude-code`, `codex`, and `mini-swe-agent`; it builds
-`harbor-oragentbench-{agent}` and also tags that image as
-`oragentbench-base:py311-scip` so existing task Dockerfiles can keep their
-standard `FROM` line. With `--skip-build`, the wrapper first reuses a local
-prebuilt image if present. If a remote image is configured through
-`pre_build.pull_image` or `ORAGENTBENCH_PREBUILT_IMAGE_PREFIX`, it tries
-`docker pull` next, and only builds locally if the image is neither local nor
-pullable.
-
-For Docker Hub-published prebuilt images, the `li14` tags for Claude Code,
-Codex, and Mini SWE Agent are multi-arch (`linux/amd64` and `linux/arm64`), so
-the same command works on Linux x86_64 and Apple Silicon Mac machines:
-
-```bash
-export ORAGENTBENCH_PREBUILT_IMAGE_PREFIX="docker.io/li14"
-
-cd ..
-bash ORAgentBench/scripts/run_harbor_prebuild.sh \
-  -c ORAgentBench/experiments/config/run_claude_code.yaml \
-  --skip-build
-
-bash ORAgentBench/scripts/run_harbor_prebuild.sh \
-  -c ORAgentBench/experiments/config/run_codex.yaml \
-  --skip-build
-```
-
-Run the bundled oracle for a task, if your Harbor setup exposes an oracle agent:
-
-```bash
-cd ORAgentBench
 harbor run -p harbor_tasks/IndustryOR_12 -a oracle
 ```
 
-## Task Layout
+Run the same task with a supported Harbor agent:
 
-Each Harbor task has this shape:
+```bash
+harbor run \
+  -p harbor_tasks/IndustryOR_12 \
+  -a claude-code \
+  -m "<model>"
+```
+
+Run the complete task directory:
+
+```bash
+harbor run \
+  -p harbor_tasks \
+  -a claude-code \
+  -m "<model>"
+```
+
+Each task asks the agent to work under `/app` and produce the artifacts declared
+in its `task.toml`. Standard single-step tasks usually require:
 
 ```text
-harbor_tasks/<task>/
-  instruction.md
-  task.toml
-  environment/
-    Dockerfile
-    app/
-      AGENT_BRIEF.md
-      PROBLEM_STATEMENT.md
-      data/
-      submissions/
-  solution/
-    solve.sh
-    solve_reference.py
-    evaluate_solution.py
-  tests/
-    test.sh
-    evaluate_solution.py
+/app/submissions/model.md
+/app/submissions/solve.py
+/app/submissions/solve_log.md
+/app/submissions/solution.csv  # or solution.json
 ```
 
-Agents work only inside `/app` and are expected to create:
+## Run Agent Experiments
 
-- `/app/submissions/model.md`
-- `/app/submissions/solve.py`
-- `/app/submissions/solve_log.md`
-- `/app/submissions/solution.csv` or `/app/submissions/solution.json`
+The pre-build wrapper installs the selected agent CLI into a reusable Docker
+image, applies the configured skill collection to temporary task copies, and
+then launches Harbor. Checked-in task packages remain unchanged.
 
-## Creating Or Refreshing Tasks
-
-Edit the runnable Harbor package directly. For a standard single-step task,
-the public prompt and data live under `harbor_tasks/<task>/environment/app`,
-the verifier lives under `harbor_tasks/<task>/tests`, and the reference solver
-lives under `harbor_tasks/<task>/solution`.
-
-After editing a task, refresh the source mirror:
+Inspect a batch run without building images or starting Harbor:
 
 ```bash
-cd ORAgentBench
-bash scripts/sync_harbor_sources.sh --tasks IndustryOR_12
+bash scripts/run_harbor_prebuild.sh \
+  -c experiments/config/run_codex.yaml \
+  --dry-run
 ```
 
-Use `--dry-run` first when you want to inspect which source mirror files would
-be replaced.
-
-Task Dockerfiles default to:
-
-```dockerfile
-FROM oragentbench-base:py311-scip
-```
-
-Build that image with `bash scripts/build_base_image.sh` before running Harbor.
-To mirror every Harbor task back into `source/`, omit `--tasks`:
+Run a configured experiment:
 
 ```bash
-cd ORAgentBench
-bash scripts/sync_harbor_sources.sh
+bash scripts/run_harbor_prebuild.sh \
+  -c experiments/config/run_codex.yaml
 ```
 
-The old source-to-Harbor exporter is still present for legacy compatibility:
-`bash scripts/export_harbor_tasks.sh --tasks <task>`. Avoid it for normal task
-authoring, because it rewrites `harbor_tasks/<task>` from the source mirror.
+Reuse a local pre-built image, pull a configured image, or build only when no
+usable image is available:
 
-## Skill Loading
+```bash
+bash scripts/run_harbor_prebuild.sh \
+  -c experiments/config/run_codex.yaml \
+  --skip-build
+```
 
-Skills are selected at Harbor launch time, not by permanently rewriting the
-checked-in task packages. By default, `scripts/run_harbor_prebuild.sh`
-dynamically loads the base skill collection. If `skills/base-Skills/` exists,
-that directory is used; otherwise the wrapper falls back to skills stored
-directly under `skills/`.
+Resume an existing job:
 
-The wrapper copies each selected Harbor task to a temporary directory, overlays
-the configured skills into `environment/skills`, points the temporary
-`task.toml` at `/skills`, and runs Harbor from the temporary config. The
-original `harbor_tasks/` tree is left unchanged.
+```bash
+bash scripts/run_harbor_prebuild.sh \
+  -c experiments/config/run_codex.yaml \
+  --resume
+```
 
-Experiment YAML can override the loaded skill collections. List one or more
-directories under `skills.dirs`; each directory may either be a collection of
-`<skill-name>/SKILL.md` folders or a single skill folder. Later directories
-override earlier directories when they contain the same skill name:
+Add `--cleanup-before-resume` when a stopped job has incomplete trials or
+orphan Harbor containers. The wrapper refuses cleanup while another Harbor
+process is active.
+
+Published pre-built images can be selected with:
+
+```bash
+export ORAGENTBENCH_PREBUILT_IMAGE_PREFIX="docker.io/li14"
+```
+
+The published `li14` images are configured for `linux/amd64` and
+`linux/arm64`.
+
+## Configure Experiments
+
+Experiment YAML files live in [`experiments/config/`](experiments/config/).
+They define the job directory, concurrency, retry policy, Docker environment,
+agent and model settings, metrics, task selection, and optional pre-build
+behavior. Start from the configuration matching your agent, then update the
+model, task selection, concurrency, and provider environment variables as
+needed.
+
+Keep credentials in shell environment variables and reference them from YAML.
+For example:
+
+```bash
+export YOUR_API_KEY="..."
+```
+
+Do not commit real API keys. Review the selected YAML, inspect it with
+`--dry-run`, and launch it through `scripts/run_harbor_prebuild.sh` as shown
+above.
+
+## Skills
+
+Reusable agent-facing skills live under [`skills/`](skills/):
+
+```text
+skills/
+├── base-Skills/
+│   ├── advanced-mip-patterns/
+│   ├── optimization-modeling-core/
+│   ├── optimization-solver-repair/
+│   └── or-pyscipopt/
+└── Expert-Skills/
+```
+
+Dynamic skill loading is enabled by default in the pre-build wrapper. Configure
+one or more collections in an experiment YAML:
 
 ```yaml
 skills:
@@ -177,45 +254,129 @@ skills:
   environment_skills_dir: /skills
 ```
 
-Set `skills: false` to run with no skills at all. The wrapper still uses
-temporary task copies, but it empties `environment/skills` and removes
-`[environment].skills_dir` from the temporary `task.toml`:
+Collections are applied in order. A later collection replaces an earlier skill
+with the same directory name.
+
+Disable skills for an ablation run:
 
 ```yaml
 skills: false
 ```
 
-When using `--resume`, Harbor resumes the existing job config. Dynamic skills
-are not reapplied; start a new job or cleanly recreate the job config when you
-need a different skill selection.
-
-For a manual refresh of the skills bundled into Harbor task environments:
+To update the skills stored directly in checked-in Harbor tasks:
 
 ```bash
-cd ORAgentBench
-bash scripts/load_skills.sh
+bash scripts/load_skills.sh --tasks IndustryOR_12 --dry-run
+bash scripts/load_skills.sh --tasks IndustryOR_12
 ```
 
-The manual loader is implemented directly in bash and does not call a Python
-loader script. It accepts repeated `--skills-dir` options, copies skills in
-order with later same-name skills replacing earlier ones, and sets
-`[environment].skills_dir = "/skills"` in `task.toml`.
+See [`skills/README.md`](skills/README.md) for the skill layout and override
+rules.
 
-After editing or syncing, inspect `instruction.md`, `task.toml`,
-`environment/Dockerfile`, `tests/test.sh`, and `solution/solve.sh` before
-treating the task as ready.
+## Task Development
 
+ORAgentBench tasks follow a four-stage construction process: scenario selection,
+task and data enrichment, agent-assisted validation, and human review. Candidate
+settings are retained only when they represent a concrete operational decision,
+can run reproducibly in an isolated environment, and admit deterministic
+validation. Human review checks data validity, validator correctness, reference
+quality, instruction clarity, leakage, shortcuts, and anti-cheating risks.
 
-## Development Notes
+![ORAgentBench task construction pipeline](assets/figures/task_construction.png)
 
-- Keep public task files in `harbor_tasks/<task>/environment/app`.
-- Keep hidden evaluator files in `harbor_tasks/<task>/tests`.
-- Keep reference/oracle files in `harbor_tasks/<task>/solution`.
-- Keep the `source/agent_envs/<task>` and `source/evals/<task>` trees as
-  synchronized mirrors by running `scripts/sync_harbor_sources.sh`.
-- Do not put provenance or raw source notes under
-  `harbor_tasks/<task>/environment/app/data/source`; runnable tasks must not
-  expose source metadata to agents.
-- Do not leak hidden evaluator logic, reference optimums, or solved submissions
-  into `environment/app`.
-- Prefer native PySCIPOpt for agent-facing solve code.
+*Tasks are developed from OR papers, benchmark seeds, and real operational
+scenarios through human-agent co-construction, executable validation, and final
+human review.*
+
+The runnable Harbor package is the source of truth. Edit tasks directly under:
+
+```text
+harbor_tasks/<task>/
+├── instruction.md
+├── task.toml
+├── environment/
+│   └── app/              # public packet visible to the agent
+├── solution/             # reference/oracle implementation
+├── tests/                # hidden evaluator
+└── steps/                # staged assets for multi-step tasks, when present
+```
+
+Keep the public and hidden boundaries strict:
+
+- Public problem statements, data, and templates belong in
+  `environment/app/`.
+- Evaluator logic and reference metrics belong in `tests/`.
+- Reference solvers and oracle assets belong in `solution/`.
+- Provenance-only files, solved submissions, hidden objectives, and evaluator
+  details must not be copied into the public packet.
+
+After changing a task, inspect the mirror update before applying it:
+
+```bash
+bash scripts/sync_harbor_sources.sh \
+  --tasks IndustryOR_12 \
+  --dry-run
+```
+
+Then synchronize the archival source mirror:
+
+```bash
+bash scripts/sync_harbor_sources.sh --tasks IndustryOR_12
+```
+
+The mirror locations are:
+
+- `source/agent_envs/<task>` for public task sources
+- `source/evals/<task>` for hidden evaluation and reference sources
+
+`scripts/export_harbor_tasks.sh` is retained for legacy source-first tasks and
+controlled migrations. It rewrites Harbor packages from `source/`, so it is
+not the normal authoring path.
+
+## Project Structure
+
+| Path | Purpose |
+|---|---|
+| [`harbor_tasks/`](harbor_tasks/) | Runnable Harbor benchmark packages |
+| [`experiments/`](experiments/) | Batch-run YAML configurations and launch scripts |
+| [`skills/`](skills/) | Reusable optimization skills for agents |
+| [`harbor_agents/`](harbor_agents/) | Harbor adapters for pre-installed agent CLIs |
+| [`metrics/`](metrics/) | Harbor reward aggregation scripts |
+| [`scripts/`](scripts/) | Image build, execution, sync, audit, and analysis tools |
+| [`source/`](source/) | Archival public/hidden mirrors, datasets, and legacy helpers |
+| [`docker/`](docker/) | Shared task image and pre-built agent images |
+| [`analysis/`](analysis/) | Generated benchmark summaries and model-size reports |
+| [`ORAgentBench-trajectories/`](ORAgentBench-trajectories/) | Harbor job outputs and trajectories |
+
+## Common Commands
+
+| Command | Purpose |
+|---|---|
+| `bash scripts/build_base_image.sh` | Build `oragentbench-base:py311-scip` |
+| `harbor run -p harbor_tasks/<task> -a oracle` | Validate one task with its reference oracle |
+| `bash scripts/run_harbor_prebuild.sh -c <config>` | Run a configured agent experiment |
+| `bash scripts/load_skills.sh --tasks <task>` | Refresh bundled task skills |
+| `bash scripts/sync_harbor_sources.sh --tasks <task>` | Mirror a Harbor task into `source/` |
+| `python scripts/summarize_results.py <job-dir>` | Aggregate scores, pass rates, usage, and runtime |
+| `python scripts/analyze_reference_model_sizes.py --existing-only` | Summarize recorded reference-model sizes |
+
+## Documentation Maintenance
+
+Update this README when:
+
+- the task count, difficulty distribution, or multi-step task set changes;
+- experiment configuration names or required environment variables change;
+- wrapper flags, supported agents, image tags, or skill-loading behavior change;
+- the Harbor task layout, scoring logic, source-mirror workflow, or paper
+  figures change.
+
+## Citation
+
+The arXiv paper and BibTeX entry will be added here after release.
+
+<!-- TODO: Add the arXiv URL and BibTeX entry after the paper is released. -->
+
+## License
+
+No license file is currently included in this repository. Add a `LICENSE` file
+before distributing ORAgentBench as an open-source project.
