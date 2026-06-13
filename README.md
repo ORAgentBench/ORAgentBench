@@ -179,8 +179,7 @@ bash scripts/run_harbor_prebuild.sh \
   -c experiments/config/run_codex.yaml
 ```
 
-Reuse a local pre-built image, pull a configured image, or build only when no
-usable image is available:
+Reuse a local pre-built image or pull a configured image:
 
 ```bash
 bash scripts/run_harbor_prebuild.sh \
@@ -208,6 +207,12 @@ export ORAGENTBENCH_PREBUILT_IMAGE_PREFIX="docker.io/li14"
 
 The published `li14` images are configured for `linux/amd64` and
 `linux/arm64`.
+
+Image pulls are attempted three times by default. The Codex config sets
+`pre_build.build_on_pull_failure: false`, so a persistent registry/network
+failure stops with an explicit error instead of unexpectedly rebuilding the
+agent image. Set the option to `true` only when a local build is an acceptable
+fallback.
 
 ## Configure Experiments
 

@@ -12,6 +12,7 @@ import shlex
 import subprocess
 import sys
 import tempfile
+import time
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -480,17 +481,32 @@ def docker_image_exists(image: str) -> bool:
     return result.returncode == 0
 
 
-def docker_pull_image(image: str) -> bool:
-    print("+ " + shlex.join(["docker", "pull", image]), flush=True)
-    try:
-        result = subprocess.run(
-            ["docker", "pull", image],
-            cwd=BENCH_ROOT.parent,
-            check=False,
-        )
-    except FileNotFoundError as exc:
-        raise SystemExit("Could not find `docker` on PATH") from exc
-    return result.returncode == 0
+def docker_pull_image(image: str, *, attempts: int = 3, retry_delay_sec: float = 5.0) -> bool:
+    if attempts < 1:
+        raise ValueError("pre_build.pull_attempts must be at least 1")
+    if retry_delay_sec < 0:
+        raise ValueError("pre_build.pull_retry_delay_sec cannot be negative")
+
+    for attempt in range(1, attempts + 1):
+        print("+ " + shlex.join(["docker", "pull", image]), flush=True)
+        try:
+            result = subprocess.run(
+                ["docker", "pull", image],
+                cwd=BENCH_ROOT.parent,
+                check=False,
+            )
+        except FileNotFoundError as exc:
+            raise SystemExit("Could not find `docker` on PATH") from exc
+        if result.returncode == 0:
+            return True
+        if attempt < attempts:
+            print(
+                f"docker pull failed (attempt {attempt}/{attempts}); "
+                f"retrying in {retry_delay_sec:g} seconds.",
+                flush=True,
+            )
+            time.sleep(retry_delay_sec)
+    return False
 
 
 def ensure_prebuilt_aliases(source_image: str, image_tag: str, base_alias: str | None, *, dry_run: bool) -> None:
@@ -520,12 +536,18 @@ def build_prebuilt_image(
         pull_image = image_tag
     rebuild_base = bool(pre_build.get("rebuild_base", True))
     build_args = dict(pre_build.get("build_args") or {})
+    pull_attempts = int(pre_build.get("pull_attempts", 3))
+    pull_retry_delay_sec = float(pre_build.get("pull_retry_delay_sec", 5.0))
+    build_on_pull_failure = pre_build.get("build_on_pull_failure", True)
+    if not isinstance(build_on_pull_failure, bool):
+        raise ValueError("pre_build.build_on_pull_failure must be true or false")
 
     if skip_build:
         if dry_run:
+            fallback = "build as a fallback" if build_on_pull_failure else "stop if the pull still fails"
             print(
-                f"# --skip-build set: would reuse {image_tag}, pull {pull_image or '<none configured>'}, "
-                "or build as a fallback.",
+                f"# --skip-build set: would reuse {image_tag}, try pulling "
+                f"{pull_image or '<none configured>'} up to {pull_attempts} time(s), then {fallback}.",
                 flush=True,
             )
             return
@@ -535,11 +557,25 @@ def build_prebuilt_image(
             return
         if pull_image:
             print(f"Prebuilt image {image_tag} was not found locally; trying to pull {pull_image}.", flush=True)
-            if docker_pull_image(pull_image):
+            if docker_pull_image(
+                pull_image,
+                attempts=pull_attempts,
+                retry_delay_sec=pull_retry_delay_sec,
+            ):
                 ensure_prebuilt_aliases(pull_image, image_tag, base_alias, dry_run=dry_run)
                 return
+            if not build_on_pull_failure:
+                raise SystemExit(
+                    f"Could not pull {pull_image} after {pull_attempts} attempt(s); "
+                    "refusing to build locally because pre_build.build_on_pull_failure is false."
+                )
             print(f"Could not pull {pull_image}; building {image_tag} locally.", flush=True)
         else:
+            if not build_on_pull_failure:
+                raise SystemExit(
+                    f"Prebuilt image {image_tag} was not found locally, no pull image is configured, "
+                    "and pre_build.build_on_pull_failure is false."
+                )
             print(f"Prebuilt image {image_tag} was not found locally and no pull image is configured.", flush=True)
 
     version = (agent_config.get("kwargs") or {}).get("version")

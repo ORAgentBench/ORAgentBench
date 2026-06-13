@@ -14,6 +14,9 @@ pre_build:
   agent: codex
   rebuild_base: false
   pull_prefix: docker.io/li14
+  pull_attempts: 3
+  pull_retry_delay_sec: 5
+  build_on_pull_failure: false
 
 # Dynamic skill loading is enabled by default. If skills/base-Skills exists it
 # is used as the base collection; additional folders listed later override
