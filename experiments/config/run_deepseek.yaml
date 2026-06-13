@@ -1,11 +1,11 @@
-job_name: oragentbench-run-deepseek-pro-with-skills
+job_name: oragentbench-run-gpt5.4-mini-with-skills
 jobs_dir: ORAgentBench/ORAgentBench-trajectories/jobs
-n_attempts: 2
+n_attempts: 1
 timeout_multiplier: 1.0
 debug: false
 pre_build:
   enabled: true
-  agent: claude-code
+  agent: codex
   rebuild_base: false
   pull_prefix: docker.io/li14
 
@@ -17,7 +17,6 @@ pre_build:
 # copies with an empty environment/skills directory and no skills_dir.
 skills:
   dirs:
-    - ORAgentBench/skills/base-Skills
     - ORAgentBench/skills/Expert-Skills
   environment_skills_dir: /skills
 # skills: false
@@ -57,20 +56,20 @@ verifier:
   disable: false
   metrics: []
 agents:
-  - name: claude-code
+  - name: codex
     import_path: null
-    model_name: deepseek-v4-pro-guan-cc
+    model_name: gpt-5.4-mini
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "deepseek-v4-pro-guan-cc"
+      OPENAI_BASE_URL: "https://api.ikuncode.cc/v1"
+      OPENAI_API_KEY: "${ikun_API_KEY}"
     kwargs:
       version: null
-      disallowed_tools: WebSearch,WebFetch
+      reasoning_effort: high
+      reasoning_summary: auto
+      web_search: disabled
 datasets:
 - path: ORAgentBench/harbor_tasks
   task_names: null
