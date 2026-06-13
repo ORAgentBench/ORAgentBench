@@ -19,14 +19,67 @@ from typing import Any
 
 AUTO_CONS = re.compile(r"^c\d+$")
 AUTO_VAR = re.compile(r"^x\d+$")
-INFEASIBLE_STATUSES = {"infeasible", "inforunbd", "infeasibleorunbounded"}
-NO_FINAL_INCUMBENT_STATUSES = INFEASIBLE_STATUSES | {"unbounded"}
+INFEASIBLE_STATUSES = {"infeasible"}
+AMBIGUOUS_STATUSES = {"inforunbd", "infeasibleorunbounded"}
+NO_FINAL_INCUMBENT_STATUSES = (
+    INFEASIBLE_STATUSES | AMBIGUOUS_STATUSES | {"unbounded"}
+)
+SCIP_INFINITY_CUTOFF = 9e19
+GENERATED_FILENAMES = (
+    "best.sol",
+    "diagnostics.json",
+    "iis.cip",
+    "model.cip",
+    "parameters.set",
+    "scip.log",
+    "scip_statistics.json",
+    "scip_statistics.txt",
+)
 
 
-def _json_number(value: Any) -> Any:
-    if isinstance(value, float) and not math.isfinite(value):
+def _json_ready(value: Any, depth: int = 0) -> Any:
+    if depth >= 20:
+        return repr(value)
+    if value is None or isinstance(value, (str, bool, int)):
+        return value
+    if isinstance(value, float):
+        return value if math.isfinite(value) else str(value)
+    if isinstance(value, Path):
         return str(value)
-    return value
+    if isinstance(value, dict):
+        return {
+            str(key): _json_ready(item, depth + 1)
+            for key, item in value.items()
+        }
+    if isinstance(value, (list, tuple)):
+        return [_json_ready(item, depth + 1) for item in value]
+    if isinstance(value, (set, frozenset)):
+        return [
+            _json_ready(item, depth + 1)
+            for item in sorted(value, key=repr)
+        ]
+    if isinstance(value, bytes):
+        return value.decode("utf-8", errors="replace")
+    item_method = getattr(value, "item", None)
+    if callable(item_method):
+        try:
+            return _json_ready(item_method(), depth + 1)
+        except Exception:
+            pass
+    return repr(value)
+
+
+def _json_text(value: Any) -> str:
+    return json.dumps(
+        _json_ready(value),
+        allow_nan=False,
+        indent=2,
+        sort_keys=True,
+    )
+
+
+def _write_json(path: Path, value: Any) -> None:
+    path.write_text(_json_text(value), encoding="utf-8")
 
 
 def _scip_bound(value: Any) -> float | None:
@@ -34,14 +87,14 @@ def _scip_bound(value: Any) -> float | None:
         number = float(value)
     except (TypeError, ValueError):
         return None
-    if not math.isfinite(number) or abs(number) >= 1e19:
+    if not math.isfinite(number) or abs(number) >= SCIP_INFINITY_CUTOFF:
         return None
     return number
 
 
 def _safe_call(obj: Any, method: str, *args: Any, default: Any = None) -> Any:
     try:
-        return _json_number(getattr(obj, method)(*args))
+        return _json_ready(getattr(obj, method)(*args))
     except Exception:
         return default
 
@@ -55,6 +108,29 @@ def _artifact_error(
             "error": f"{type(exc).__name__}: {exc}",
         }
     )
+
+
+def _clean_known_artifacts(
+    destination: Path, summary: dict[str, Any]
+) -> None:
+    removed = []
+    for filename in GENERATED_FILENAMES:
+        path = destination / filename
+        if path.is_file() or path.is_symlink():
+            try:
+                path.unlink()
+                removed.append(filename)
+            except OSError as exc:
+                _artifact_error(summary, f"stale:{filename}", exc)
+        elif path.exists():
+            summary.setdefault("artifact_errors", []).append(
+                {
+                    "artifact": f"stale:{filename}",
+                    "error": "expected a generated file but found a directory",
+                }
+            )
+    if removed:
+        summary["removed_stale_artifacts"] = removed
 
 
 def _family(name: str) -> str:
@@ -207,7 +283,10 @@ def _extract_native_metrics(path: Path) -> dict[str, Any]:
     }
     for section in ("solution", "root"):
         for key, value in result[section].items():
-            if isinstance(value, (int, float)) and abs(value) >= 1e19:
+            if (
+                isinstance(value, (int, float))
+                and abs(value) >= SCIP_INFINITY_CUTOFF
+            ):
                 result[section][key] = None
     if result["solution"].get("first_solution_nodes") == -1:
         result["solution"]["first_solution_nodes"] = None
@@ -302,6 +381,7 @@ def solve_with_evidence(
     generate_iis: bool = True,
     write_native_statistics: bool = True,
     write_problem: bool = True,
+    clean_known_artifacts: bool = True,
     reraise: bool = True,
 ) -> dict[str, Any]:
     """Optimize a PySCIPOpt model and persist evidence around the run."""
@@ -309,17 +389,33 @@ def solve_with_evidence(
     destination = Path(artifact_dir)
     destination.mkdir(parents=True, exist_ok=True)
     summary: dict[str, Any] = {
-        "schema_version": 1,
-        "context": context or {},
+        "schema_version": 2,
+        "context": _json_ready(context or {}),
         "artifacts": {},
     }
+    diagnostics_path = destination / "diagnostics.json"
+    if clean_known_artifacts:
+        _clean_known_artifacts(destination, summary)
 
-    if time_limit is not None:
-        model.setParam("limits/time", float(time_limit))
-    if gap_limit is not None:
-        model.setParam("limits/gap", float(gap_limit))
-    if node_limit is not None:
-        model.setParam("limits/nodes", int(node_limit))
+    try:
+        if time_limit is not None:
+            model.setParam("limits/time", float(time_limit))
+        if gap_limit is not None:
+            model.setParam("limits/gap", float(gap_limit))
+        if node_limit is not None:
+            model.setParam("limits/nodes", int(node_limit))
+    except Exception as exc:
+        summary["runtime_error"] = {
+            "phase": "solver_configuration",
+            "type": type(exc).__name__,
+            "message": str(exc),
+            "traceback": traceback.format_exc(),
+        }
+        summary["artifacts"]["diagnostics"] = str(diagnostics_path)
+        _write_json(diagnostics_path, summary)
+        if reraise:
+            raise
+        return summary
 
     try:
         summary["model"] = _model_profile(model)
@@ -357,10 +453,9 @@ def solve_with_evidence(
             "message": str(exc),
             "traceback": traceback.format_exc(),
         }
-        (destination / "diagnostics.json").write_text(
-            json.dumps(summary, indent=2, sort_keys=True, default=_json_number),
-            encoding="utf-8",
-        )
+        summary["runtime_error"]["phase"] = "optimize"
+        summary["artifacts"]["diagnostics"] = str(diagnostics_path)
+        _write_json(diagnostics_path, summary)
         if reraise:
             raise
         return summary
@@ -395,12 +490,8 @@ def solve_with_evidence(
     if generate_iis and status in INFEASIBLE_STATUSES:
         summary["iis"] = _iis_profile(model, destination)
 
-    diagnostics_path = destination / "diagnostics.json"
     summary["artifacts"]["diagnostics"] = str(diagnostics_path)
-    diagnostics_path.write_text(
-        json.dumps(summary, indent=2, sort_keys=True, default=_json_number),
-        encoding="utf-8",
-    )
+    _write_json(diagnostics_path, summary)
     return summary
 
 
@@ -439,7 +530,7 @@ def main() -> int:
         time_limit=args.time_limit,
         reraise=False,
     )
-    print(json.dumps(summary, indent=2, sort_keys=True, default=_json_number))
+    print(_json_text(summary))
     return 0
 
 

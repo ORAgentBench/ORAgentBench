@@ -73,7 +73,9 @@ For large tables:
 
 The bundled `scripts/inspect_data.py` previews CSV, TSV, JSON, JSONL, and NDJSON
 sources. It is an orientation tool, not a substitute for domain-specific data
-validation.
+validation. Its sample types are lexical hints, not a data contract; infer
+identifier semantics from keys and source documentation. Numeric-looking values
+with leading zeros remain strings.
 
 ## 4. Understand keys, units, and time
 

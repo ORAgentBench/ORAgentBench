@@ -38,18 +38,50 @@ def _lead(
 
 def diagnose(evidence: dict[str, Any]) -> list[dict[str, Any]]:
     leads: list[dict[str, Any]] = []
+    artifact_errors = evidence.get("artifact_errors") or []
+    if artifact_errors:
+        sample = "; ".join(
+            f"{item.get('artifact')}: {item.get('error')}"
+            for item in artifact_errors[:3]
+        )
+        leads.append(
+            _lead(
+                2,
+                "evidence collection",
+                f"{len(artifact_errors)} diagnostic artifact operation(s) failed: {sample}",
+                "The optimization result may still be valid, but the evidence package is incomplete.",
+                "Check artifact-directory permissions and whether a generated filename is occupied by a directory; rerun without changing the model.",
+                "Repair the evidence path or disable only the unavailable optional artifact.",
+            )
+        )
+
+    model_profile_error = evidence.get("model_profile_error")
+    if model_profile_error:
+        leads.append(
+            _lead(
+                2,
+                "evidence collection",
+                f"Model profiling failed: {model_profile_error}",
+                "The solve may proceed, but size, naming, or numeric-range evidence is unavailable.",
+                "Check the PySCIPOpt version and model stage, then profile a minimal model using the same constraint types.",
+                "Adapt the profiler for the unsupported model feature without changing the formulation.",
+            )
+        )
+
     runtime_error = evidence.get("runtime_error")
     if runtime_error:
+        phase = runtime_error.get("phase", "unknown phase")
         leads.append(
             _lead(
                 1,
                 "execution/API",
-                f"{runtime_error.get('type')}: {runtime_error.get('message')}",
+                f"Failure during {phase}: {runtime_error.get('type')}: {runtime_error.get('message')}",
                 "The solve did not complete, so solver-status conclusions are premature.",
                 "Reproduce the same command and inspect the first project frame in the traceback; verify paths, schema, tuple keys, types, and API signatures.",
                 "Repair the earliest confirmed runtime or contract mismatch, then rerun unchanged inputs.",
             )
         )
+        leads.sort(key=lambda item: item["priority"])
         return leads
 
     model = evidence.get("model", {})
@@ -106,7 +138,18 @@ def diagnose(evidence: dict[str, Any]) -> list[dict[str, Any]]:
             )
         )
 
-    if status in {"infeasible", "inforunbd", "infeasibleorunbounded"}:
+    if not solve:
+        leads.append(
+            _lead(
+                1,
+                "evidence collection",
+                "No solve profile or runtime error is present.",
+                "The evidence file is incomplete or incompatible with the expected schema.",
+                "Regenerate the evidence from the original run and verify the helper completed writing diagnostics.json.",
+                "Repair the evidence-generation path before diagnosing model behavior.",
+            )
+        )
+    elif status == "infeasible":
         iis = evidence.get("iis", {})
         families = iis.get("constraint_families") or {}
         family_text = ", ".join(f"{key}={value}" for key, value in families.items())
@@ -121,6 +164,17 @@ def diagnose(evidence: dict[str, Any]) -> list[dict[str, Any]]:
                 "The implemented model has a conflicting subsystem; the IIS localizes one conflict but does not identify which member is wrong.",
                 "Map repeated IIS keys to source rows and equations, then reproduce the conflict on the smallest coherent sub-instance.",
                 "Fix model-code drift, contradictory data, or an incorrectly hard rule; add slack only when violation is operationally valid.",
+            )
+        )
+    elif status in {"inforunbd", "infeasibleorunbounded"}:
+        leads.append(
+            _lead(
+                1,
+                "mathematical status",
+                f"SCIP status is {solve.get('status')}, which does not distinguish infeasibility from unboundedness.",
+                "Conflict and improving-direction diagnoses remain competing hypotheses; an IIS is not yet justified.",
+                "Use a solver-supported disambiguation run and a zero-objective feasibility copy, then follow the proven infeasible or unbounded branch.",
+                "Repair only after the rerun identifies a conflict or an improving unbounded direction.",
             )
         )
     elif status == "unbounded":

@@ -1,165 +1,94 @@
-# Diagnosis and Iteration
+# Diagnosis Triage and Iteration
 
 ## Contents
 
-1. Classify the failure
-2. Code and data errors
-3. Infeasibility
-4. Unboundedness
-5. No solution within budget
-6. Feasible but unsatisfactory
-7. Output or integration failure
-8. Iterate economically
+1. Triage the outcome
+2. Decide whether to escalate
+3. Preserve workflow state
+4. Resume after repair
+5. Iterate economically
 
-## 1. Classify the failure
+## 1. Triage the outcome
 
-Separate:
+Classify the earliest visible failure:
 
-- code/runtime error;
-- data/schema error;
-- model construction/API error;
-- infeasible;
-- unbounded;
-- no solution found within the budget;
-- feasible but low quality/slow;
-- output, checker, or integration failure.
+- execution, environment, data, key, or solver API;
+- infeasible or unbounded;
+- no incumbent within the budget;
+- feasible but weak, slow, or numerically suspicious;
+- extraction, serialization, checker, or integration rejection.
 
-Fix the earliest blocking layer before tuning performance.
+Confirm solver status and incumbent availability before interpreting objective,
+bound, or gap. Fix an obvious path, column, type, or API defect before changing
+the mathematical model.
 
-## 2. Code and data errors
+## 2. Decide whether to escalate
 
-Reproduce the exact failing command and inspect the first useful error.
+Handle a defect locally when:
 
-Common causes:
+- one cause is directly evidenced;
+- the repair does not alter model semantics;
+- the same failing case can immediately verify it.
 
-- wrong path or environment;
-- missing/renamed column;
-- type or identifier mismatch;
-- wrong tuple-key order;
-- nonexistent sparse key;
-- unsupported solver API;
-- reading solution values without an incumbent;
-- malformed output.
+Use `or-diagnosis-repair` when:
 
-Fix the smallest confirmed cause and rerun the same test. Do not change
-constraints to fix a parsing error.
+- several layers could explain the symptom;
+- infeasibility needs IIS or reduced-case analysis;
+- unboundedness needs improving-direction localization;
+- no-incumbent or poor-quality behavior needs search telemetry;
+- numerical behavior is sensitive or suspicious;
+- exported decisions disagree with downstream interpretation;
+- an initial repair fails or introduces another symptom;
+- the proposed repair changes a hard rule, objective, state convention, or
+  allowed violation.
 
-## 3. Infeasibility
+The specialized skill supplies evidence collection, hypothesis ranking,
+discriminating experiments, PySCIPOpt instrumentation, and repair regression.
 
-### Confirm the status
+## 3. Preserve workflow state
 
-Distinguish proven infeasibility from infeasible-or-unbounded, timeout, unknown,
-and no incumbent.
+Before diagnosis, retain:
 
-### Compare model and implementation
+- original decision brief and acceptance criterion;
+- data snapshot or fingerprint;
+- model specification and assumptions;
+- exact failing command, parameters, seed, and budget;
+- failing output and downstream error;
+- best previously validated solution.
 
-Check:
+This prevents a diagnostic experiment from silently becoming the new
+production definition.
 
-- domains and bounds;
-- equality direction;
-- eligibility and sparse keys;
-- initial/terminal state;
-- time indexing;
-- activation logic;
-- big-M values;
-- fixed decisions.
+## 4. Resume after repair
 
-### Check data and operational contradictions
+Return from diagnosis only when the repair has:
 
-Investigate likely causes:
+- a supported failure mechanism;
+- a targeted regression on the original case;
+- model-code consistency;
+- no unjustified weakening of hard requirements;
+- validated in-memory decisions;
+- validated serialized output when output is consumed externally.
 
-- demand exceeds supply;
-- local capacity shortage despite sufficient total capacity;
-- no eligible resource/path;
-- conflicting time windows or sequences;
-- fixed commitments overlap;
-- minimum requirements exceed maximum bounds;
-- incompatible units;
-- missing arcs, periods, or transitions;
-- genuinely soft business preference modeled as hard.
-
-Use IIS or conflict refinement when supported, but interpret it as a clue, not
-proof that every reported row is wrong.
-
-### Repair
-
-- Fix code when it differs from the intended model.
-- Update the model when it misrepresents the real rule.
-- Surface contradictory data rather than silently changing it.
-- Add slack only when violation is operationally allowed and its consequence is
-  represented.
-
-## 4. Unboundedness
-
-Look for:
-
-- beneficial variable with no effective upper bound;
-- missing balance or conservation;
-- unlimited sales/revenue;
-- negative-cost cycle;
-- wrong objective sign;
-- free borrowing, disposal, inventory, or resource creation;
-- activation not linked to activity;
-- unrestricted variable used unintentionally.
-
-Temporary diagnostic bounds may locate the direction but should not become the
-final model without business justification.
-
-## 5. No solution within budget
-
-This does not imply infeasibility.
-
-Consider:
-
-- feasible-start heuristic;
-- coherent reduced instance;
-- tighter bounds and sparse domains;
-- symmetry reduction;
-- stronger formulation;
-- decomposition;
-- constraint programming;
-- local search or large neighborhoods;
-- a different solver/algorithm supported by the environment.
-
-Also ask whether the target quality or proof requirement is realistic.
-
-## 6. Feasible but unsatisfactory
-
-Validate first, then diagnose:
-
-- poor solution, strong bound: improve primal search;
-- good solution, weak bound: strengthen formulation if proof matters;
-- slow build/root: reduce scale or change formulation;
-- numerical instability: rescale and tighten coefficients;
-- good operational result: stop even if theoretical proof is incomplete, when
-  the acceptance criterion permits it.
-
-Evaluate the actual decision metrics, not only solver objective and gap.
-
-## 7. Output or integration failure
-
-Trace:
+Then continue the workflow:
 
 ```text
-solver decision -> extraction -> serialization -> downstream interpretation
+repair verified -> compare solution quality -> improve if valuable
+                -> validate -> communicate
 ```
 
-Check schema, identifiers, units, rounding, duplicates, missing rows, ordering,
-and state reconstruction. Reload the written output and validate that object.
+If the repair changes requirements or assumptions, update the model brief
+before final solving.
 
-An external checker can expose either an export bug or a missing model rule.
-Determine which before changing the formulation.
+## 5. Iterate economically
 
-## 8. Iterate economically
-
-For a significant change, keep:
+For each significant improvement retain:
 
 ```text
 evidence -> hypothesis -> change -> comparable result
 ```
 
-Preserve the best valid solution. Avoid changing several major elements at once
-unless urgency makes controlled comparison impractical.
-
-Stop when expected improvement is smaller than the cost, risk, or time of
-further work.
+Compare variants using consistent data, budgets, validation, and solver
+settings. Stop when the result meets practical acceptance, further improvement
+has low decision value, or validation and delivery are now more valuable than
+additional search.

@@ -122,7 +122,9 @@ python scripts/inspect_data.py <file-or-directory> --rows 5
 Resolve the script path relative to this skill directory. The script previews
 schemas and sample rows and can stream row counts for delimited files. Follow
 with targeted, chunked analysis rather than loading or printing an entire large
-table.
+table. It returns a nonzero exit status when any requested source cannot be
+read; do not continue modeling from a partial inventory without addressing the
+error.
 
 Before modeling, perform the checks that matter for this problem:
 
@@ -174,6 +176,8 @@ Use a specialized skill when relevant:
 - `multi-objective-optimization`
 - `column-generation`
 - `metaheuristic-optimization`
+- `or-diagnosis-repair` for persistent, mixed-layer, or evidence-intensive
+  failures in an existing implementation
 
 ## 4. Specify the model
 
@@ -316,61 +320,35 @@ Inspect what the method actually provides:
 - numerical warnings;
 - basic feasibility and output validation.
 
-Use a small, context-dependent budget. The earlier 5-15% suggestion is a useful
-benchmark under a tight total limit, not a universal rule.
+Use a context-dependent budget that is long enough to expose the current
+bottleneck while preserving time for diagnosis, repair, and final validation.
 
 ## 9. Diagnose before changing the model
 
-Classify the outcome.
+Classify the outcome before editing:
 
-### Code or data error
+- execution, data, key, or solver API failure;
+- infeasible, infeasible-or-unbounded, or unbounded;
+- no incumbent within the budget;
+- feasible but slow or low quality;
+- extraction, serialization, or downstream rejection.
 
-Fix parsing, schema, key, type, path, solver API, extraction, or serialization
-issues before changing the mathematical model.
+For an obvious isolated defect, fix the earliest confirmed layer and rerun the
+same case. Use `or-diagnosis-repair` when the failure crosses layers, persists
+after a first repair, requires IIS/search evidence, or could change model
+semantics. That skill owns detailed causal diagnosis:
 
-### Infeasible
+```text
+observation -> hypothesis -> discriminating test -> repair -> regression
+```
 
-First compare specification and implementation. If they agree, investigate:
-
-- data contradictions;
-- insufficient local or aggregate capacity;
-- demand above available supply;
-- empty eligibility;
-- time-window or sequencing conflicts;
-- inconsistent initial/terminal state;
-- fixed commitments;
-- too-small big-M;
-- omitted indices, arcs, periods, or transitions;
-- hard treatment of a rule that is genuinely soft.
-
-Use IIS/conflict tools when available. Do not relax a real hard requirement
-merely to obtain a solution.
-
-### Unbounded
-
-Look for missing bounds or conservation, beneficial cycles, sign errors,
-unlimited revenue, free creation/disposal, or unlinked activation decisions.
-
-### No solution found within the budget
-
-Distinguish “not found” from “infeasible.” Consider a feasible-start heuristic,
-smaller coherent model, tighter formulation, decomposition, or different
-algorithm.
-
-### Feasible solution
-
-Validate first. Then use runtime, solution quality, and bound information:
-
-- acceptable result: stop adding complexity;
-- weak incumbent: improve construction or primal search;
-- good incumbent but weak bound: strengthen the formulation;
-- slow root or huge model: reduce/replace the formulation;
-- small gap but slow proof: decide whether proof has business value;
-- output rejection: inspect extraction and interpretation before optimization.
+Do not maintain a second detailed failure tree inside this workflow. After the
+specialized repair is verified, resume here with solution improvement,
+validation, and delivery.
 
 Read
 [references/diagnosis-and-iteration.md](references/diagnosis-and-iteration.md)
-for a fuller decision tree.
+for triage and handoff guidance.
 
 ## 10. Iterate with a hypothesis
 

@@ -89,9 +89,9 @@ material. Choose one or more:
 - heuristic baseline.
 
 The budget should be enough to reveal behavior but small enough to leave room
-for improvement and final delivery. Under a tight benchmark, 5-15% of the total
-budget may be reasonable. In interactive business work, a longer first solve
-may be efficient if solver startup and data preparation dominate.
+for improvement and final delivery. Do not force a fixed percentage: solver
+startup, data preparation, model construction, and the cost of repeated runs
+can make either a short or a longer first solve more informative.
 
 Capture:
 

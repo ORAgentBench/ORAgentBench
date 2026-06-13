@@ -24,6 +24,11 @@ decision intent
 A symptom at the end of the chain may originate much earlier. Do not repair the
 most visible symptom until evidence identifies the failing layer.
 
+When this skill is invoked from `or-workflow`, preserve the original decision
+brief, model assumptions, and acceptance criterion. Return to that workflow
+after the repair regression passes; this skill does not replace final solution
+validation and delivery.
+
 ## Diagnostic standard
 
 Maintain four separate fields:
@@ -58,7 +63,8 @@ dependency versions, data snapshot, random seed, and resource limit.
 
 ## 2. Instrument before theorizing
 
-For PySCIPOpt models, add evidence collection while building the solver:
+For PySCIPOpt models, prepare construction assertions and call the evidence
+helper after the `Model` has been built:
 
 ```python
 from scip_evidence import solve_with_evidence
@@ -78,7 +84,11 @@ summary = solve_with_evidence(
 Resolve `scip_evidence.py` relative to this skill's `scripts/` directory, or
 copy the helper into the target project when the project must be self-contained.
 The helper records compact evidence and optional native SCIP artifacts without
-changing the model formulation.
+changing the mathematical formulation. Supplied time, gap, and node limits can
+change when the solve terminates, so record them as part of the experiment.
+
+Wrap data loading, preprocessing, and model construction separately: the helper
+cannot capture an exception that occurs before it receives the built model.
 
 Instrument model construction as well:
 
@@ -170,8 +180,12 @@ before proceeding to solver-status diagnosis.
 Read
 [references/infeasibility-and-unboundedness.md](references/infeasibility-and-unboundedness.md).
 
-Use IIS as a localization tool. Group IIS rows by named rule family and source
-key. Then test whether the conflict comes from:
+For an infeasible-or-unbounded status, first run a solver-supported
+disambiguation experiment. Generate and interpret an IIS only after
+infeasibility is established.
+
+For proven infeasibility, use IIS as a localization tool. Group IIS rows by
+named rule family and source key. Then test whether the conflict comes from:
 
 - implementation drift;
 - invalid or mutually inconsistent data;

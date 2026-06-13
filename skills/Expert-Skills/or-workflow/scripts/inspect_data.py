@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -101,15 +102,18 @@ def preview_delimited(path: Path, rows: int, count_rows: bool) -> dict:
 def infer_text_value(value: str | None) -> Any:
     if value is None or value == "":
         return None
-    lowered = value.strip().lower()
+    stripped = value.strip()
+    lowered = stripped.lower()
     if lowered in {"true", "false"}:
         return lowered == "true"
+    if re.fullmatch(r"[+-]?0\d+", stripped):
+        return value
     try:
-        return int(value)
+        return int(stripped)
     except ValueError:
         pass
     try:
-        return float(value)
+        return float(stripped)
     except ValueError:
         return value
 
@@ -283,7 +287,7 @@ def markdown_report(results: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def main() -> None:
+def main() -> int:
     parser = argparse.ArgumentParser(
         description="Preview CSV, TSV, JSON, and JSONL optimization data"
     )
@@ -316,7 +320,8 @@ def main() -> None:
         print(json.dumps(results, ensure_ascii=False, indent=2))
     else:
         print(markdown_report(results))
+    return 1 if any("error" in result for result in results) else 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

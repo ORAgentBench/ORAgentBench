@@ -127,6 +127,10 @@ The helper supports PySCIPOpt 6.2 interfaces available in this workspace. When
 using another version, probe method availability before assuming identical
 statistics or IIS behavior.
 
+Use a dedicated artifact directory. On each call, the helper replaces only its
+known generated filenames so that a prior `best.sol` or `iis.cip` cannot be
+mistaken for evidence from the current run.
+
 ## 5. Artifacts and their uses
 
 `scip_evidence.py` writes:
@@ -137,7 +141,7 @@ statistics or IIS behavior.
 - `scip.log`: complete solver log;
 - `scip_statistics.json`: native detailed statistics;
 - `scip_statistics.txt`: human-readable statistics;
-- `best.sol`: best stored solution when one exists;
+- `best.sol`: best solution only when the final status has a usable incumbent;
 - `iis.cip`: IIS subproblem when infeasibility is proven and IIS succeeds.
 
 Do not paste the full native statistics JSON into an agent context. Use the
@@ -179,10 +183,18 @@ nodes = model.getNNodes()
 lp_iterations = model.getNLPIterations()
 ```
 
-Only read a solution value after confirming an incumbent:
+Only read a solution value after confirming both a stored solution and a status
+that permits a usable incumbent. In particular, SCIP can store finite points
+before proving the objective unbounded:
 
 ```python
-if model.getNSols() > 0:
+status = str(model.getStatus()).lower().replace(" ", "")
+has_incumbent = (
+    model.getNSols() > 0
+    and status
+    not in {"infeasible", "inforunbd", "infeasibleorunbounded", "unbounded"}
+)
+if has_incumbent:
     objective = model.getObjVal()
     value = model.getVal(x[key])
 ```
@@ -206,6 +218,8 @@ under matched data and budgets.
   to read it as missing evidence, not model failure.
 - Objective, primal bound, and gap can be infinite or meaningless without an
   incumbent.
+- Stored SCIP solutions are not automatically deliverable incumbents when the
+  final problem status is unbounded.
 - IIS is appropriate for infeasibility, not for timeout with no incumbent.
 - Writing the original model before solve preserves a stable diagnostic
   artifact even when presolve deletes most rows.
