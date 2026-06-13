@@ -1,0 +1,4 @@
+interface:
+  display_name: "OR Diagnosis and Repair"
+  short_description: "Diagnose and repair optimization failures"
+  default_prompt: "Use $or-diagnosis-repair to collect evidence, identify the failure mechanism, and repair this optimization task."

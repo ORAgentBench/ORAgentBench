@@ -28,6 +28,7 @@ Expert skills:
 - `routing-optimization`: vehicle routing, dispatch, route-state propagation, heuristics, extraction, and route replay.
 - `network-flow-optimization`: sparse flow, circulation, multi-commodity capacity, network design, and flow validation.
 - `or-workflow`: general end-to-end decision, data, modeling, solving, diagnosis, validation, and delivery workflow.
+- `or-diagnosis-repair`: evidence-driven diagnosis and repair across data, model construction, solver status, search, numerics, output, and downstream validation.
 
 ### Expert skill provenance
 
@@ -49,6 +50,7 @@ the local base and domain expert skills.
 | `routing-optimization` | [`skills/vehicle-routing-problem`](https://github.com/kishorkukreja/awesome-supply-chain/tree/f8cf557df58af5a39de99016f2273904afa6d09b/skills/vehicle-routing-problem), [`skills/vrp-time-windows`](https://github.com/kishorkukreja/awesome-supply-chain/tree/f8cf557df58af5a39de99016f2273904afa6d09b/skills/vrp-time-windows), and [`skills/pickup-delivery-problem`](https://github.com/kishorkukreja/awesome-supply-chain/tree/f8cf557df58af5a39de99016f2273904afa6d09b/skills/pickup-delivery-problem) |
 | `network-flow-optimization` | [`skills/network-flow-optimization`](https://github.com/kishorkukreja/awesome-supply-chain/tree/f8cf557df58af5a39de99016f2273904afa6d09b/skills/network-flow-optimization) |
 | `or-workflow` | Original solver-agnostic end-to-end OR workflow authored in this repository |
+| `or-diagnosis-repair` | Original evidence-driven OR diagnosis and repair workflow authored in this repository |
 
 The adapted skills are environment-specific rewrites rather than verbatim
 copies. Examples that depended on unavailable packages or visualization were

@@ -1,4 +1,5 @@
 schema_version = "1.1"
+artifacts = ["/app/submissions"]
 
 [task]
 name = "oragentbench/semiconductor_ion_implant_scheduling"

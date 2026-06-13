@@ -20,6 +20,7 @@ DEFAULT_VERIFIER_TIMEOUT_SECONDS = 6 * 60
 HARBOR_EXCLUDED_DATA_DIRS = {"source"}
 REFERENCE_METRICS_FILENAME = "reference_metrics.json"
 MULTI_STEP_CONFIG_FILENAME = "multi_step.json"
+AGENT_ARTIFACTS = ["/app/submissions"]
 
 
 def toml_string(value: str) -> str:
@@ -212,6 +213,7 @@ def multi_step_state_artifact(task_name: str) -> str:
 def write_task_toml(task_name: str, task_dir: Path, args: argparse.Namespace) -> None:
     solve_time_limit_seconds = task_solve_time_limit_seconds(task_name)
     text = f"""schema_version = "1.1"
+artifacts = {json.dumps(AGENT_ARTIFACTS)}
 
 [task]
 name = "oragentbench/{task_name}"
@@ -251,10 +253,14 @@ allow_internet = true
 
 def write_multi_step_task_toml(task_name: str, task_dir: Path, args: argparse.Namespace, config: dict) -> None:
     solution_artifacts = multi_step_solution_artifacts(config)
-    state_artifact = multi_step_state_artifact(task_name)
+    step_artifacts = [
+        "/app/state",
+        multi_step_state_artifact(task_name),
+        "/app/EVENT_NOTICE.md",
+    ]
     lines = [
         'schema_version = "1.1"',
-        f'artifacts = ["/app/submissions", "/app/state", {toml_string(state_artifact)}, "/app/EVENT_NOTICE.md"]',
+        f"artifacts = {json.dumps(AGENT_ARTIFACTS)}",
         f'multi_step_reward_strategy = {toml_string(config.get("reward_strategy", "mean"))}',
         "",
         "[task]",
@@ -290,6 +296,7 @@ def write_multi_step_task_toml(task_name: str, task_dir: Path, args: argparse.Na
             [
                 "[[steps]]",
                 f'name = {toml_string(step["name"])}',
+                f"artifacts = {json.dumps(step_artifacts)}",
             ]
         )
         if "min_reward" in step:

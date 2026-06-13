@@ -1,5 +1,5 @@
 schema_version = "1.1"
-artifacts = ["/app/submissions", "/app/state", "/app/data/current_step.json", "/app/EVENT_NOTICE.md"]
+artifacts = ["/app/submissions"]
 multi_step_reward_strategy = "mean"
 
 [task]
@@ -31,6 +31,7 @@ env = { ORCLAW_SOLVE_TIME_LIMIT_SECONDS = "300", ORCLAW_SCIP_GAP = "0.0005" }
 
 [[steps]]
 name = "initial_plan"
+artifacts = ["/app/state", "/app/data/current_step.json", "/app/EVENT_NOTICE.md"]
 min_reward = 0.3
 [steps.agent]
 timeout_sec = 1500.0
@@ -39,6 +40,7 @@ timeout_sec = 300.0
 
 [[steps]]
 name = "step2_replan"
+artifacts = ["/app/state", "/app/data/current_step.json", "/app/EVENT_NOTICE.md"]
 min_reward = 0.3
 [steps.agent]
 timeout_sec = 1200.0
@@ -47,6 +49,7 @@ timeout_sec = 300.0
 
 [[steps]]
 name = "step3_final_replan"
+artifacts = ["/app/state", "/app/data/current_step.json", "/app/EVENT_NOTICE.md"]
 [steps.agent]
 timeout_sec = 1200.0
 [steps.verifier]
