@@ -4,7 +4,7 @@
 # job_name/jobs_dir/n_attempts/orchestrator/retry/environment/verifier/agents/datasets.
 # The agent section explicitly records the current Codex -> gpt-5.4
 # OpenAI-compatible invocation. Keep real API keys in the shell environment.
-job_name: oragentbench-run-gpt5-4
+job_name: oragentbench-run-gpt
 jobs_dir: ORAgentBench/ORAgentBench-trajectories/jobs
 n_attempts: 1
 timeout_multiplier: 1.0
@@ -66,20 +66,20 @@ verifier:
   metrics: []
 
 agents:
-  # - name: codex
-  #   import_path: null
-  #   model_name: gpt-5.3-codex
-  #   override_timeout_sec: null
-  #   override_setup_timeout_sec: 420
-  #   max_timeout_sec: null
-  #   env:
-  #     OPENAI_BASE_URL: "https://www.dmxapi.cn/v1"
-  #     OPENAI_API_KEY: "${dmxapi_API_KEY}"
-  #   kwargs:
-  #     version: null
-  #     reasoning_effort: high
-  #     reasoning_summary: auto
-  #     web_search: disabled
+  - name: codex
+    import_path: null
+    model_name: gpt-5.3-codex
+    override_timeout_sec: null
+    override_setup_timeout_sec: 420
+    max_timeout_sec: null
+    env:
+      OPENAI_BASE_URL: "${OPENAI_BASE_URL}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY}"
+    kwargs:
+      version: null
+      reasoning_effort: high
+      reasoning_summary: auto
+      web_search: disabled
   - name: codex
     import_path: null
     model_name: gpt-5.4-mini
@@ -87,8 +87,8 @@ agents:
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      OPENAI_BASE_URL: "https://api.ikuncode.cc/v1"
-      OPENAI_API_KEY: "${ikun_API_KEY}"
+      OPENAI_BASE_URL: "${OPENAI_BASE_URL}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY}"
     kwargs:
       version: null
       reasoning_effort: high
@@ -101,8 +101,8 @@ agents:
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      OPENAI_BASE_URL: "https://api.ikuncode.cc/v1"
-      OPENAI_API_KEY: "${ikun_API_KEY}"
+      OPENAI_BASE_URL: "${OPENAI_BASE_URL}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY}"
     kwargs:
       version: null
       reasoning_effort: high

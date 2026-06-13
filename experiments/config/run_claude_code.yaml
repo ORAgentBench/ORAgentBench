@@ -83,14 +83,14 @@ agents:
       disallowed_tools: WebSearch,WebFetch
   - name: claude-code
     import_path: null
-    model_name: deepseek-v4-pro-guan-cc
+    model_name: deepseek-v4-pro
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
+      ANTHROPIC_BASE_URL: https://api.deepseek.com/anthropic
+      ANTHROPIC_AUTH_TOKEN: ${DEEPSEEK_API_KEY}
+      ANTHROPIC_API_KEY: ${DEEPSEEK_API_KEY}
       ANTHROPIC_MODEL: "deepseek-v4-pro-guan-cc"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
@@ -99,15 +99,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: kimi-k2.6-cc
+    model_name: kimi-k2.6
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "kimi-k2.6-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "kimi-k2.6"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -115,15 +115,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: qwen3.5-plus-cc
+    model_name: qwen3.5-plus
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "qwen3.5-plus-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "qwen3.5-plus"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -131,15 +131,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: qwen3.6-plus-cc
+    model_name: qwen3.6-plus
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "qwen3.6-plus-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "qwen3.6-plus"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -147,15 +147,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: MiniMax-M2.7-cc
+    model_name: MiniMax-M2.7
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "MiniMax-M2.7-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "MiniMax-M2.7"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -163,15 +163,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: glm-5-cc
+    model_name: glm-5
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "glm-5-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "glm-5"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -179,15 +179,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: glm-5.1-cc
+    model_name: glm-5.1
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "glm-5.1-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "glm-5.1"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -195,15 +195,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: claude-opus-4-6-cc
+    model_name: claude-opus-4-6
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "claude-opus-4-6-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "claude-opus-4-6"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -211,15 +211,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"  
   - name: claude-code
     import_path: null
-    model_name: claude-sonnet-4-6-cc
+    model_name: claude-sonnet-4-6
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "claude-sonnet-4-6-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "claude-sonnet-4-6"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
@@ -227,15 +227,15 @@ agents:
       disallowed_tools: "WebSearch,WebFetch"
   - name: claude-code
     import_path: null
-    model_name: mimo-v2.5-pro-cc
+    model_name: mimo-v2.5-pro
     override_timeout_sec: null
     override_setup_timeout_sec: 420
     max_timeout_sec: null
     env:
-      ANTHROPIC_BASE_URL: "https://www.dmxapi.cn"
-      ANTHROPIC_AUTH_TOKEN: "${dmxapi_API_KEY}"
-      ANTHROPIC_API_KEY: "${dmxapi_API_KEY}"
-      ANTHROPIC_MODEL: "mimo-v2.5-pro-cc"
+      ANTHROPIC_BASE_URL: "${YOUR_BASE_URL}"
+      ANTHROPIC_AUTH_TOKEN: "${YOUR_API_KEY}"
+      ANTHROPIC_API_KEY: "${YOUR_API_KEY}"
+      ANTHROPIC_MODEL: "mimo-v2.5-pro"
       CLAUDE_CODE_ATTRIBUTION_HEADER: "0"
       ENABLE_PROMPT_CACHEING_1H: "1"
     kwargs:
