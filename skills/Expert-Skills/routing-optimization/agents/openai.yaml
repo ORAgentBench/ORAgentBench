@@ -1,0 +1,4 @@
+interface:
+  display_name: "Routing Optimization"
+  short_description: "Model and solve routing and dispatch problems"
+  default_prompt: "Use $routing-optimization to formulate, solve, export, and validate this routing problem."

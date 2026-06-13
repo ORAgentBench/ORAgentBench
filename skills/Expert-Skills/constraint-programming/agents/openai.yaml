@@ -1,0 +1,4 @@
+interface:
+  display_name: "Constraint Programming"
+  short_description: "Model discrete logic and scheduling"
+  default_prompt: "Use $constraint-programming to solve this discrete scheduling or allocation problem."

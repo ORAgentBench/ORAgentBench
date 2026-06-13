@@ -1,0 +1,4 @@
+interface:
+  display_name: "Network Flow Optimization"
+  short_description: "Solve capacitated network flow models"
+  default_prompt: "Use $network-flow-optimization to formulate, solve, export, and validate this network flow problem."

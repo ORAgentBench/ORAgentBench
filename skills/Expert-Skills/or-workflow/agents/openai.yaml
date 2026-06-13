@@ -1,0 +1,4 @@
+interface:
+  display_name: "OR Workflow"
+  short_description: "Solve operations research tasks end to end"
+  default_prompt: "Use $or-workflow to turn this operational decision problem into a validated optimization result."

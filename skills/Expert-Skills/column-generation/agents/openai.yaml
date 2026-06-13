@@ -1,0 +1,4 @@
+interface:
+  display_name: "Column Generation"
+  short_description: "Solve models with implicit columns"
+  default_prompt: "Use $column-generation to formulate a restricted master and exact pricing loop."

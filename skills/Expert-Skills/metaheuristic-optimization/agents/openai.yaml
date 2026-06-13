@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metaheuristic Optimization"
+  short_description: "Build reliable optimization heuristics"
+  default_prompt: "Use $metaheuristic-optimization to design and validate a feasible heuristic solver."

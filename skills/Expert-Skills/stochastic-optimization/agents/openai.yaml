@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stochastic Optimization"
+  short_description: "Optimize decisions under uncertainty"
+  default_prompt: "Use $stochastic-optimization to build and validate a scenario-based risk-aware model."

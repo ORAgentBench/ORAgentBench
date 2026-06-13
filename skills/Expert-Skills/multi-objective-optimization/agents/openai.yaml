@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-Objective Optimization"
+  short_description: "Generate defensible trade-off solutions"
+  default_prompt: "Use $multi-objective-optimization to construct and compare Pareto-efficient solutions."
