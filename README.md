@@ -383,5 +383,5 @@ The arXiv paper and BibTeX entry will be added here after release.
 
 ## License
 
-No license file is currently included in this repository. Add a `LICENSE` file
-before distributing ORAgentBench as an open-source project.
+The code in this repository is released under the MIT License. 
+The benchmark data and documentation are released under CC BY 4.0.
