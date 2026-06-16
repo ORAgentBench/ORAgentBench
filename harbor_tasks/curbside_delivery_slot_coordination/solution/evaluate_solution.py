@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "curbside_delivery_slot_coordination"
@@ -31,6 +31,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
             rt=row["row_type"].strip(); j=row["job_id"].strip(); c=row["curb_id"].strip(); s=row["slot_id"].strip()
             try: v=float(row["value"])
             except ValueError: errors.append(f"Line {line}: value not numeric"); continue
+            if not math.isfinite(v): errors.append(f"Line {line}: value must be finite"); continue
             if v < -tol: errors.append(f"Line {line}: negative value"); continue
             if rt=="assignment":
                 if j not in data["jobs"] or c not in data["curbs"] or s not in data["slots"]: errors.append(f"Line {line}: invalid assignment id"); continue

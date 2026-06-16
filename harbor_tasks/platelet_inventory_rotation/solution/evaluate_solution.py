@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "platelet_inventory_rotation"
@@ -25,6 +25,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
             rt=row["row_type"].strip(); d=row["day"].strip(); h=row["hospital_id"].strip(); a=row["age"].strip()
             try: v=float(row["value"])
             except ValueError: errors.append(f"Line {line}: value not numeric"); continue
+            if not math.isfinite(v): errors.append(f"Line {line}: value must be finite"); continue
             if v < -tol: errors.append(f"Line {line}: negative value"); continue
             if h not in data["hospitals"] or d not in data["days"]: errors.append(f"Line {line}: invalid hospital/day"); continue
             if rt in {"transfuse","ending","waste"} and a not in AGES: errors.append(f"Line {line}: age required"); continue

@@ -38,9 +38,9 @@ Create:
 Create `submissions/solution.csv` with the exact schema:
 
 ```csv
-service_id,path_type,sequence,link_id
-TRADE_FEED,primary,1,L17
-OPS_MONITOR,backup,1,L19
+service_id,path_type,sequence,link_id,slot_id
+TRADE_FEED,primary,1,L17,S_GOLD
+OPS_MONITOR,backup,1,L19,S_BLUE
 ```
 
 Use `path_type = primary` for each active service chain and `path_type = backup`

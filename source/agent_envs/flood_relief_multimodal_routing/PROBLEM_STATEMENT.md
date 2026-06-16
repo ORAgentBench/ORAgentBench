@@ -1,4 +1,12 @@
 # Flood Relief Multimodal Routing
+You are planning last-mile relief deliveries after a flood. Read
+`PROBLEM_STATEMENT.md` and every file under `data/`, then build an optimization
+model and solver that produces:
+
+- `submissions/model.md`
+- `submissions/solve.py`
+- `submissions/solve_log.md`
+- `submissions/solution.csv`
 
 A municipal response team must deliver relief kits from a depot to shelters
 after severe flooding. The road truck can move between staging points using the
@@ -61,3 +69,5 @@ served `shelter_id` and the visited staging point in `node_id`. For
 `mode=drone`, provide a `trip_id`, the `shelter_id`, and `launch_node`. For
 `mode=boat`, provide a `trip_id`, `sequence` within that boat trip, the
 `shelter_id`, and `launch_node`.
+Drone and boat rows may leave `node_id` blank; if `node_id` is populated, it
+must match `launch_node`.

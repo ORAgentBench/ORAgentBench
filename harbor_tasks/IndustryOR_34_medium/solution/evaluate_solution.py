@@ -185,6 +185,9 @@ def parse_solution(path: Path, data: dict) -> dict:
             except ValueError:
                 errors.append(f"Line {line_no}: quantity is not numeric")
                 continue
+            if not math.isfinite(quantity):
+                errors.append(f"Line {line_no}: quantity must be finite")
+                continue
             if variable not in VARIABLES:
                 errors.append(f"Line {line_no}: unknown variable {variable}")
                 continue

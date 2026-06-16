@@ -2,6 +2,8 @@
 
 A meal-delivery platform operates reusable containers. Stores need enough clean containers to satisfy forecast orders, and used containers are returned to wash hubs before becoming clean inventory again. The operator wants to satisfy store service targets while controlling wash, transport, holding, and lost-order costs.
 
+You are helping a reusable-packaging operator plan clean package replenishment and dirty package returns for a dense urban delivery network. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build an optimization model, and write all required files under `/app/submissions`.
+
 ## Data
 
 - `config.json`: cost weights and feasibility tolerance.

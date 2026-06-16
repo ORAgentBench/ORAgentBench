@@ -33,6 +33,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
                 sid=row["stop_id"].strip()
                 try: arr=float(row["arrival_min"]); dep=float(row["departure_min"])
                 except ValueError: errors.append(f"Line {line}: arrival/departure must be numeric"); continue
+                if not math.isfinite(arr) or not math.isfinite(dep): errors.append(f"Line {line}: arrival/departure must be finite"); continue
                 if order in seen_orders: errors.append(f"Line {line}: duplicate route_order {order}")
                 seen_orders.add(order)
                 if sid == depot: errors.append(f"Line {line}: depot must not be submitted as a visit")

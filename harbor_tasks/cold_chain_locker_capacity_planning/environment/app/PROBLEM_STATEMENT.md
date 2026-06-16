@@ -25,3 +25,4 @@ Write `/app/submissions/solution.csv` with columns:
 `row_type,locker_id,zone_id,temperature_zone,value`
 
 Use `row_type=open` for locker openings, `module` for module counts, `assignment` for orders assigned from a zone to a locker, and `unmet` for unmet orders. Leave unused identifiers blank as appropriate.
+For `assignment` rows, fill `locker_id` and `zone_id`; `temperature_zone` may be blank or may repeat the zone's required temperature. For `unmet` rows, fill `zone_id`; `locker_id` must be blank and `temperature_zone` may be blank or may repeat the zone's required temperature.

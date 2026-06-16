@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse, csv, json
+import argparse, csv, json, math
 from collections import defaultdict
 from pathlib import Path
 
@@ -42,6 +42,7 @@ def parse_solution(path: Path, data: dict):
             try: qty = float(row["quantity"])
             except ValueError:
                 errors.append(f"Line {line}: quantity is not numeric"); continue
+            if not math.isfinite(qty): errors.append(f"Line {line}: quantity must be finite"); continue
             if var not in VARIABLES: errors.append(f"Line {line}: unknown variable {var}"); continue
             if qty < -1e-9: errors.append(f"Line {line}: negative quantity {qty}"); continue
             if abs(qty) <= 1e-9: continue

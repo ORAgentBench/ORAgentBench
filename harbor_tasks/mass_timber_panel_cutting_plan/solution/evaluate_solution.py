@@ -31,6 +31,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
                 if pid not in data["patterns"]: errors.append(f"Line {line}: unknown pattern {pid}"); continue
                 try: val=float(row["panels_used"])
                 except ValueError: errors.append(f"Line {line}: panels_used is not numeric"); continue
+                if not math.isfinite(val): errors.append(f"Line {line}: panels_used must be finite"); continue
                 if val <= tol: errors.append(f"Line {line}: panels_used must be positive"); continue
                 use[pid] += val
     except FileNotFoundError:

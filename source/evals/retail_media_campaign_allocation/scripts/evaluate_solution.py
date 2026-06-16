@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "retail_media_campaign_allocation"
@@ -24,6 +24,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
         for line,row in enumerate(reader,start=2):
             try: val=float(row["impressions"])
             except ValueError: errors.append(f"Line {line}: impressions not numeric"); continue
+            if not math.isfinite(val): errors.append(f"Line {line}: impressions must be finite"); continue
             if val < -tol: errors.append(f"Line {line}: negative impressions"); continue
             c,ch,d=row["campaign_id"].strip(),row["channel_id"].strip(),row["day"].strip()
             if (c,ch) not in data["elig"] or d not in data["days"]: errors.append(f"Line {line}: invalid campaign/channel/day"); continue

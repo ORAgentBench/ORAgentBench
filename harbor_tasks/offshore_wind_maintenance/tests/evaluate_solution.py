@@ -185,8 +185,6 @@ def validate_and_score(solution_path: Path, env_dir: Path = DEFAULT_ENV_DIR) -> 
         day = row["day"]
         vessel_id = row["vessel_id"]
         task_id = row["task_id"]
-        if row["pattern_id"]:
-            errors.append(f"Line {line_no}: work rows must leave pattern_id blank")
         if day < 1 or day > planning_days:
             errors.append(f"Line {line_no}: day {day} is outside the planning horizon")
             continue
@@ -199,10 +197,13 @@ def validate_and_score(solution_path: Path, env_dir: Path = DEFAULT_ENV_DIR) -> 
         if task_id in assigned_tasks:
             errors.append(f"Line {line_no}: task {task_id} is assigned more than once")
             continue
+        route = selected_routes.get((day, vessel_id))
+        if row["pattern_id"] and (route is None or row["pattern_id"] != route["pattern_id"]):
+            errors.append(f"Line {line_no}: work row pattern_id must match the selected route for the vessel-day")
+            continue
         task = tasks[task_id]
         if day < i(task, "earliest_day") or day > i(task, "latest_day"):
             errors.append(f"Line {line_no}: task {task_id} is outside its allowable day window")
-        route = selected_routes.get((day, vessel_id))
         if route is None:
             errors.append(f"Line {line_no}: task {task_id} has no selected route for {vessel_id} on day {day}")
         else:

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "federated_learning_cohort_selection"
@@ -27,6 +27,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
                 c=row["client_id"].strip(); s=row["stream_id"].strip()
                 try: selected=float(row["selected"])
                 except ValueError: errors.append(f"Line {line}: selected is not numeric"); continue
+                if not math.isfinite(selected): errors.append(f"Line {line}: selected must be finite"); continue
                 if abs(selected-1.0)>tol: errors.append(f"Line {line}: selected must be 1 for listed rows"); continue
                 if (c,s) not in data["scores"]: errors.append(f"Line {line}: invalid client-stream pair {c},{s}"); continue
                 if (c,s) in chosen: errors.append(f"Line {line}: duplicate pair {c},{s}"); continue

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "smart_building_demand_response_dispatch"
@@ -25,6 +25,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
             rt=row["row_type"].strip(); z=row["zone_id"].strip(); p=row["period"].strip()
             try: v=float(row["value"])
             except ValueError: errors.append(f"Line {line}: value not numeric"); continue
+            if not math.isfinite(v): errors.append(f"Line {line}: value must be finite"); continue
             if v < -tol: errors.append(f"Line {line}: negative value"); continue
             if rt in {"shed","rebound"}:
                 if (z,p) not in data["loads"]: errors.append(f"Line {line}: invalid zone-period"); continue
@@ -56,7 +57,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
             total_shed += shed; total_rebound += rebound
             obj += shed*float(zrow["shed_penalty_per_kw"])
         if comfort > float(zrow["comfort_budget_degree_hr"]) + tol: errors.append(f"{z} exceeds comfort budget")
-        if abs(total_rebound - float(zrow["rebound_factor"])*total_shed) > 1e-4: errors.append(f"{z} rebound balance fails")
+        if abs(total_rebound - float(zrow["rebound_factor"])*total_shed) > tol: errors.append(f"{z} rebound balance fails")
     return {"environment":ENV_NAME,"feasible":not errors,"objective":obj,"total_cost":obj,"errors":errors[:200],"error_count":len(errors)}
 def main():
     p=argparse.ArgumentParser(); p.add_argument("--solution",required=True,type=Path); p.add_argument("--env-dir",default=DEFAULT_ENV_DIR,type=Path); a=p.parse_args(); print(json.dumps(evaluate(a.solution,a.env_dir),indent=2,sort_keys=True))

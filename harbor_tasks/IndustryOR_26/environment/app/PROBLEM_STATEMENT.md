@@ -211,7 +211,9 @@ Create:
 Your `solution.csv` must use this exact schema:
 
 ```csv
-variable,day,template_id,staff_count
-assign,MON,CASH_06_8H,4
-assign,MON,LEAD_14_8H,1
+variable,day,template_id,labor_pool_id,staff_count
+assign,MON,CASH_06_8H,REGULAR_CORE,4
+assign,MON,LEAD_14_8H,REGULAR_CORE,1
 ```
+
+Each assignment row must identify the labor pool used for that staffed shift.

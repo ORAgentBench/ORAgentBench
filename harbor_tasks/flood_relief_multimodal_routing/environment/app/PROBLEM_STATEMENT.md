@@ -69,3 +69,5 @@ served `shelter_id` and the visited staging point in `node_id`. For
 `mode=drone`, provide a `trip_id`, the `shelter_id`, and `launch_node`. For
 `mode=boat`, provide a `trip_id`, `sequence` within that boat trip, the
 `shelter_id`, and `launch_node`.
+Drone and boat rows may leave `node_id` blank; if `node_id` is populated, it
+must match `launch_node`.

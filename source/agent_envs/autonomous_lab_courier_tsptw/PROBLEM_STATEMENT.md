@@ -4,6 +4,9 @@ A hospital campus is using one autonomous courier to visit laboratory, clinic, a
 
 The planning goal is to minimize total travel cost while producing an auditable route schedule. Waiting is allowed when the courier arrives before a stop opens, but the recorded service arrival and departure times must be consistent with travel times, service times, and the listed windows.
 
+You are helping a hospital campus schedule one autonomous courier route with stop time windows. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build an optimization model, and submit all required files under `/app/submissions`. Use PySCIPOpt for the optimization step. The final CSV should list the visit order and service timing for every non-depot stop.
+
+
 ## Data
 
 - `config.json`: depot, start time, return deadline, and feasibility tolerance.

@@ -4,6 +4,10 @@ An airline cargo desk is deciding which booking requests to commit to tonight's 
 
 The plan assigns accepted booking requests to aircraft. If an accepted order appears in a scenario, it earns freight revenue and consumes aircraft weight and volume. Orders that appear but were not accepted create customer goodwill penalties. Assignments also incur aircraft-specific transport cost, possible lateness cost, and carbon-overage penalties when realized cargo pushes an aircraft above its carbon allowance. Priority account shortfalls are penalized by the worst scenario shortfall so the plan is not tuned only for average demand.
 
+# Agent Brief
+
+Plan which uncertain air-cargo booking requests to commit to passenger-belly aircraft capacity. Read `/app/data`, write a complete mathematical model, implement a PySCIPOpt solver, and submit `model.md`, `solve.py`, `solve_log.md`, and `solution.csv` under `/app/submissions`.
+
 ## Data
 
 - `aircraft.csv`: aircraft route, transit time, weight and volume capacity, cost and carbon factors, cold-chain capability, hazmat permission, widebody flag, cold-chain handling limit, and carbon allowance.

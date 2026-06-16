@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "cold_chain_locker_capacity_planning"
@@ -24,6 +24,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
         for line,row in enumerate(reader,start=2):
             try: v=float(row["value"])
             except ValueError: errors.append(f"Line {line}: value is not numeric"); continue
+            if not math.isfinite(v): errors.append(f"Line {line}: value must be finite"); continue
             if v < -tol: errors.append(f"Line {line}: negative value"); continue
             rt,l,z,t=row["row_type"].strip(),row["locker_id"].strip(),row["zone_id"].strip(),row["temperature_zone"].strip()
             if rt=="open":
@@ -33,10 +34,10 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
                 if (l,t) not in data["modules"] or z: errors.append(f"Line {line}: invalid module row"); continue
                 mod[l,t]+=v
             elif rt=="assignment":
-                if (z,l) not in data["arcs"] or t: errors.append(f"Line {line}: invalid assignment row"); continue
+                if (z,l) not in data["arcs"] or (t and t != data["zones"][z]["temperature_zone"]): errors.append(f"Line {line}: invalid assignment row"); continue
                 assign[z,l]+=v
             elif rt=="unmet":
-                if l or z not in data["zones"] or t: errors.append(f"Line {line}: invalid unmet row"); continue
+                if l or z not in data["zones"] or (t and t != data["zones"][z]["temperature_zone"]): errors.append(f"Line {line}: invalid unmet row"); continue
                 unmet[z]+=v
             else: errors.append(f"Line {line}: unknown row_type {rt}")
     objective=0.0

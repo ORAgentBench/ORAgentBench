@@ -71,5 +71,5 @@ Allowed `row_type` values are:
 - `unmet_request`: kW of grid request not met in a period. Leave `zone_id`
   blank and fill `period`.
 
-Values must be nonnegative numeric quantities. Omit zero rows or include them
+Values must be finite nonnegative numeric quantities. Omit zero rows or include them
 with value `0`; the evaluator aggregates rows by their valid dimensions.

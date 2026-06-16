@@ -1,3 +1,41 @@
+# Agent Brief: Regional Bulk Materials Supply Plan
+
+You are an optimization agent helping a regional manufacturer build a six-month
+operations plan.
+
+Before writing or running solver code, you must first produce a mathematical
+model in `submissions/model.md`. At minimum, the model must define:
+
+- sets and indices,
+- parameters read from each data file,
+- decision variables, including all binary variables,
+- objective function,
+- all core operational constraints,
+- all exception-rule constraints from the special business-rule tables.
+
+After the model is written, implement and solve it with `PySCIPOpt` in the local
+`or` conda environment. The solve log should explain how your `PySCIPOpt` code
+corresponds to the model. Do not skip directly to ad hoc data manipulation, a
+pure-Python heuristic, or a non-SCIP/PySCIPOpt solver.
+
+The company operates multiple plants that make three grades of a homogeneous bulk
+product. Production consumes raw materials according to a product-specific bill
+of materials. Product moves from plants to distribution centers, and then from
+distribution centers to contract customers. Distribution centers may carry
+inventory by product between months.
+
+Transportation lanes have both variable cost and fixed activation cost. If a
+lane is activated in a month, the shipped tonnage on that lane must respect both
+the monthly capacity and the minimum shipment size.
+
+Customer demand should be met whenever possible. Unmet demand is allowed but
+heavily penalized as lost-margin emergency supply and is restricted by monthly
+and horizon service-level requirements.
+
+Several nonstandard business rules are intentionally provided as data rather
+than prose-only exceptions. These are part of the optimization model, not
+post-processing suggestions.
+
 # Problem Statement
 
 ## Industrial Context
@@ -296,14 +334,26 @@ Minimize total landed operating cost:
 
 ## Modeling Notes
 
-The data are anonymized but shaped like a real sales-and-operations-planning
-case. There is no raw material or finished-goods inventory at plants. Raw
-material procurement must equal consumption in the same month. Distribution
-centers can hold finished-goods inventory from one month to the next. Initial
-inventory is zero at all distribution centers for every product.
-
-The instance is a mixed-integer linear program because plant operating
-decisions, plant-product campaign setup decisions, and lane activation decisions
-are binary.
-
 Transportation and procurement realism is published in `transport_modes.csv`, `monthly_mode_capacity.csv`, and `material_contract_tiers.csv`. Shipment rows must include `mode_id`; evaluators check lane-mode eligibility, monthly rail/truck contract capacity and floor commitments, and selected material contract minimums.
+
+## Required Output
+
+Create:
+
+- `submissions/solution.csv`
+- `submissions/model.md`
+- `submissions/solve_log.md`
+
+Note: You must build and solve the model with `PySCIPOpt` and set
+`SCIP relative gap = 0.0005`.
+
+Your `solution.csv` must use this schema:
+
+```csv
+variable,month,item,from,to,mode_id,quantity_tons
+regular_production,2026-01,BINDER_STD,P_NORTH,,,1000
+overtime_production,2026-01,BINDER_LOWCO2,P_NORTH,,,0
+ship_plant_dc,2026-01,BINDER_FASTSET,P_RIVER,D_CHICAGO,RAIL,500
+```
+
+Use one row per positive decision. You may include zero rows;

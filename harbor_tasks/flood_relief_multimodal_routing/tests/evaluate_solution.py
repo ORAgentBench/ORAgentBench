@@ -131,7 +131,10 @@ def parse_solution(solution_path: Path, data: dict[str, Any]) -> tuple[list[str]
                         errors.append(f"Line {line_no}: truck delivery needs a valid node_id")
                 else:
                     if row["node_id"]:
-                        errors.append(f"Line {line_no}: drone/boat delivery rows must leave node_id blank")
+                        if row["launch_node"] and row["node_id"] != row["launch_node"]:
+                            errors.append(f"Line {line_no}: drone/boat node_id must match launch_node when provided")
+                        elif not row["launch_node"]:
+                            row["launch_node"] = row["node_id"]
                     if not row["trip_id"]:
                         errors.append(f"Line {line_no}: drone/boat delivery rows need trip_id")
                     if row["launch_node"] not in data["staging"]:

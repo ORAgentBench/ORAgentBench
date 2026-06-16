@@ -1,4 +1,6 @@
 # Offshore Wind Maintenance Dispatch
+You are helping an offshore wind operator prepare a five-day maintenance
+dispatch plan for a near-shore wind farm.
 
 ## Planning Goal
 
@@ -217,17 +219,26 @@ The relevant cost parameters are in `data/route_patterns.csv`,
 - `max_credit_tasks`: maximum number of credited work orders under the rule.
 - `notes`: planning explanation.
 
-## Submission Format
+## Required Output
 
-Submit one CSV with both selected routes and completed work:
+Create these artifacts under `submissions/`:
+
+- `model.md`: a plain-language explanation of how you interpreted the dispatch
+  notes and how your optimization approach handles them.
+- `solve.py`: the script used to create the dispatch plan.
+- `solution.csv`: selected vessel route patterns and work-order assignments.
+- `solve_log.md`: commands run, solver status, solution summary, and
+  verification notes.
+
+The `solution.csv` file must have exactly these columns:
 
 ```csv
 record_type,day,vessel_id,pattern_id,task_id
-route,1,CTV_A,D1_A_NORTH,
-route,2,SOV_1,D2_SOV_CABLE,
-work,1,CTV_A,,WO_001
-work,2,SOV_1,,WO_008
 ```
 
-For route rows, leave `task_id` blank. For work rows, leave `pattern_id` blank.
-Do not include idle vessel-days or omitted preventive work orders.
+Use `record_type=route` for selected route patterns and `record_type=work` for
+performed work orders. List only routes that are actually sailed and work
+orders that are actually performed. Preventive work orders may be omitted if
+you choose to defer them. Route rows fill `pattern_id` and leave `task_id`
+blank. Work rows fill `task_id`; `pattern_id` may be blank or may repeat the
+selected route pattern for the same vessel and day.

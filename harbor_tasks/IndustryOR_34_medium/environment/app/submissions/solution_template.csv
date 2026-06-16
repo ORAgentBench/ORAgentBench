@@ -1,1 +1,4 @@
-variable,container_id,sku_id,quantity
+variable,container_id,sku_id,slot_id,quantity
+load,C01,A_EXPORT_KIT,,12
+use,C01,,,1
+schedule,C01,,AM1_B1,1

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "IndustryOR_12_easy"
@@ -26,6 +26,7 @@ def parse_solution(path,data):
             var=row["variable"].strip(); ch=row["channel"].strip(); d=row["demand_product"].strip(); s=row["supply_product"].strip()
             try: q=float(row["quantity"])
             except ValueError: errors.append(f"Line {line}: quantity is not numeric"); continue
+            if not math.isfinite(q): errors.append(f"Line {line}: quantity must be finite"); continue
             if var not in VARIABLES or q < -1e-9: errors.append(f"Line {line}: invalid row"); continue
             if abs(q)<=1e-9: continue
             if var=="fulfillment":

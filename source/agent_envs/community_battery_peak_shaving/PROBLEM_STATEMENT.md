@@ -1,3 +1,8 @@
+# Agent Brief: Community Battery Peak Shaving
+
+You are helping a distribution utility dispatch community batteries for a one-day peak-shaving plan. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build an optimization model, and submit all required files under `/app/submissions`.
+
+
 # Community Battery Peak Shaving
 
 A utility controls community batteries connected to several distribution feeders. It must schedule hourly battery charging and discharging using day-ahead load and rooftop-solar forecasts. The goal is to reduce the system peak while respecting site-level grid import limits, battery operating limits, reserve levels, and end-of-day readiness.

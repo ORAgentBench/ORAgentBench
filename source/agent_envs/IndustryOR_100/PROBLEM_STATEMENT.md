@@ -1,4 +1,7 @@
 # Multi-Service Protected Bandwidth Routing
+You are an optimization agent helping GlobalNet provision multiple protected
+communication services from `A` to `E` through required packet-inspection
+service node `C`.
 
 GlobalNet is provisioning protected enterprise communication services over a
 shared metro backbone. Each service enters at node `A`, must pass through the
@@ -24,14 +27,20 @@ published shared-risk group is lost.
   floors, and any primary-carrier policy.
 - `service_policy.csv` summarizes the operational rules in table form.
 
-## Required Plan
+## Required Output
+
+Create:
+
+- `submissions/solution.csv`
+- `submissions/model.md`
+- `submissions/solve_log.md`
 
 Create `submissions/solution.csv` with the exact schema:
 
 ```csv
-service_id,path_type,sequence,link_id
-TRADE_FEED,primary,1,L17
-OPS_MONITOR,backup,1,L19
+service_id,path_type,sequence,link_id,slot_id
+TRADE_FEED,primary,1,L17,S_GOLD
+OPS_MONITOR,backup,1,L19,S_BLUE
 ```
 
 Use `path_type = primary` for each active service chain and `path_type = backup`

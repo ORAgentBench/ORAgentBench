@@ -1,3 +1,7 @@
+# Agent Brief: Federated Learning Cohort Selection
+
+You are helping an AI operations team choose privacy-preserving clients for a one-round federated learning sprint. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build an optimization model, and submit all required files under `/app/submissions`.
+
 # Federated Learning Cohort Selection
 
 An AI operations team is preparing a federated learning sprint across privacy-sensitive edge clients. Each training stream needs enough participating clients, enough local examples, and a minimum number of clients with secure enclaves. A client can join at most one stream in this sprint.

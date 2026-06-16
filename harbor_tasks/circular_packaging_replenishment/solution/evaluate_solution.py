@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse, csv, json
+import argparse, csv, json, math
 from collections import defaultdict
 from pathlib import Path
 
@@ -41,6 +41,8 @@ def evaluate(solution_path: Path, env_dir: Path = DEFAULT_ENV_DIR) -> dict:
             try: val = float(row["value"])
             except ValueError:
                 errors.append(f"Line {line_no}: value is not numeric"); continue
+            if not math.isfinite(val):
+                errors.append(f"Line {line_no}: value must be finite"); continue
             if val < -tol:
                 errors.append(f"Line {line_no}: negative value"); continue
             rt, day, store, hub = row["row_type"].strip(), row["day"].strip(), row["store_id"].strip(), row["hub_id"].strip()

@@ -350,10 +350,10 @@ Note: You must build and solve the model with `PySCIPOpt` and set
 Your `solution.csv` must use this schema:
 
 ```csv
-variable,month,item,from,to,quantity_tons
-regular_production,2026-01,BINDER_STD,P_NORTH,,1000
-overtime_production,2026-01,BINDER_LOWCO2,P_NORTH,,0
-regular_production,2026-01,BINDER_FASTSET,P_RIVER,,500
+variable,month,item,from,to,mode_id,quantity_tons
+regular_production,2026-01,BINDER_STD,P_NORTH,,,1000
+overtime_production,2026-01,BINDER_LOWCO2,P_NORTH,,,0
+ship_plant_dc,2026-01,BINDER_FASTSET,P_RIVER,D_CHICAGO,RAIL,500
 ```
 
 Use one row per positive decision. You may include zero rows;

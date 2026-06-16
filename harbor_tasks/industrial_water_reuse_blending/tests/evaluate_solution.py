@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "industrial_water_reuse_blending"
@@ -24,6 +24,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
         for line,row in enumerate(reader,start=2):
             try: v=float(row["value"])
             except ValueError: errors.append(f"Line {line}: value is not numeric"); continue
+            if not math.isfinite(v): errors.append(f"Line {line}: value must be finite"); continue
             if v < -tol: errors.append(f"Line {line}: negative value"); continue
             rt,s,u=row["row_type"].strip(),row["source_id"].strip(),row["user_id"].strip()
             if rt=="flow":

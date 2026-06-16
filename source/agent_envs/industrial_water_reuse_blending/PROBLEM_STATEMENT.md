@@ -1,3 +1,7 @@
+# Agent Brief: Industrial Water Reuse Blending
+
+You are helping an industrial park allocate reclaimed water sources to process users. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build an optimization model, and submit all required files under `/app/submissions`.
+
 # Industrial Water Reuse Blending
 
 An industrial park wants to reuse treated process water from several sources. Each process user has a demand and water-quality limits for dissolved solids, nitrogen, and hardness. A user can receive a blend from multiple feasible sources, but the blended quality must stay within that user's limits.

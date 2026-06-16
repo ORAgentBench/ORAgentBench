@@ -1,4 +1,5 @@
 # Mass Timber Panel Cutting Plan
+You are helping a modular-construction shop choose cutting patterns for mass-timber panels. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build an optimization model, and submit all required files under `/app/submissions`.
 
 A modular-construction shop has a set of engineered mass-timber components due for the next production wave. The shop has grade-specific panel lots and a library of approved cutting patterns. At this procurement-planning stage, pattern use is measured in panel-equivalent batches. Each batch consumes one panel-equivalent from one lot and produces pieces for one or two components.
 

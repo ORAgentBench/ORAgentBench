@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse,csv,json
+import argparse,csv,json,math
 from collections import defaultdict
 from pathlib import Path
 ENV_NAME = "edge_cache_content_placement"
@@ -25,6 +25,7 @@ def evaluate(solution_path:Path, env_dir:Path=DEFAULT_ENV_DIR):
             rt=row["row_type"].strip(); s=row["site_id"].strip(); c=row["content_id"].strip(); d=row["demand_id"].strip()
             try: v=float(row["value"])
             except ValueError: errors.append(f"Line {line}: value not numeric"); continue
+            if not math.isfinite(v): errors.append(f"Line {line}: value must be finite"); continue
             if v < -tol: errors.append(f"Line {line}: negative value"); continue
             if rt=="cache":
                 if s not in data["sites"] or c not in data["contents"]: errors.append(f"Line {line}: invalid cache key"); continue

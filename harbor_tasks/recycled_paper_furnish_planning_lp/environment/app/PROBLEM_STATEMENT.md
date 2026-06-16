@@ -3,7 +3,7 @@ Plan furnish blending, paper-machine loading, inventory, and service recovery fo
 
 ## Planning setting
 
-A recycled-paper producer must plan fiber procurement, furnish blends, machine loading, inventories, and limited service recovery for a sixteen-week planning horizon. Some fiber is contracted before quality and demand scenarios are known. After a scenario is known, the mill can buy additional spot fiber and adjust production, blends, inventories, and shortfalls.
+A recycled-paper producer must plan fiber procurement, furnish blends, machine loading, inventories, and limited service recovery for a twelve-week planning horizon. Some fiber is contracted before quality and demand scenarios are known. After a scenario is known, the mill can buy additional spot fiber and adjust production, blends, inventories, and shortfalls.
 
 The goal is to minimize expected operating cost plus a tail-risk charge for expensive scenarios. Costs include contracted fiber, spot fiber, machine conversion, energy, reject disposal, inventory holding, and shortage penalties.
 

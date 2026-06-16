@@ -107,6 +107,9 @@ def evaluate(solution_path: Path, env_dir: Path = DEFAULT_ENV_DIR) -> dict:
                 except ValueError:
                     errors.append(f"Line {line}: value not numeric")
                     continue
+                if not math.isfinite(value):
+                    errors.append(f"Line {line}: value must be finite")
+                    continue
                 if rt != "assign":
                     errors.append(f"Line {line}: unknown row_type {rt}")
                     continue

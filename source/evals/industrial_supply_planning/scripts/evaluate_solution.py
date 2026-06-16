@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 from collections import defaultdict
 from pathlib import Path
 
@@ -167,6 +168,9 @@ def parse_solution(path: Path) -> dict:
                 qty = float(row["quantity_tons"])
             except ValueError:
                 errors.append(f"Line {line_no}: quantity_tons is not numeric")
+                continue
+            if not math.isfinite(qty):
+                errors.append(f"Line {line_no}: quantity_tons must be finite")
                 continue
 
             if qty < -1e-9:

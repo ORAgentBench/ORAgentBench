@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 from collections import defaultdict
 from pathlib import Path
 from typing import DefaultDict
@@ -233,6 +234,9 @@ def parse_solution(path: Path, data: dict) -> dict:
                 count = float(row["staff_count"])
             except ValueError:
                 errors.append(f"Line {line_no}: staff_count is not numeric")
+                continue
+            if not math.isfinite(count):
+                errors.append(f"Line {line_no}: staff_count must be finite")
                 continue
             if variable not in VARIABLES:
                 errors.append(f"Line {line_no}: unknown variable {variable}")

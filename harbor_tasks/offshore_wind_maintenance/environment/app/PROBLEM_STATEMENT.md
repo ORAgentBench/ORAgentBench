@@ -239,4 +239,6 @@ record_type,day,vessel_id,pattern_id,task_id
 Use `record_type=route` for selected route patterns and `record_type=work` for
 performed work orders. List only routes that are actually sailed and work
 orders that are actually performed. Preventive work orders may be omitted if
-you choose to defer them.
+you choose to defer them. Route rows fill `pattern_id` and leave `task_id`
+blank. Work rows fill `task_id`; `pattern_id` may be blank or may repeat the
+selected route pattern for the same vessel and day.
