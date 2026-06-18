@@ -63,7 +63,7 @@ Feasibility is a hard gate, and a task is passed only when the decision artifact
 is feasible and its normalized quality exceeds `0.4`.
 
 The paper evaluates 14 frontier model-agent configurations over all 107 tasks.
-The best configuration passes 42.99% of all tasks and 20.59% of hard tasks.
+The best configuration passes 35.51% of all tasks and 20.59% of hard tasks.
 Feasibility is consistently higher than pass rate, exposing the benchmark's
 central **feasibility-quality gap**: current agents can often produce valid
 decisions, but still struggle to make them operationally competitive. Failure
