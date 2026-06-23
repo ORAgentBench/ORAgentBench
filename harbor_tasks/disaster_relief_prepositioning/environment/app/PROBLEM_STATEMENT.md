@@ -46,8 +46,8 @@ Each row in `data/items.csv` is a relief item. Medical kits require cold-chain
 storage. Use one `inventory` row for every warehouse-item pair. Closed
 warehouses must hold zero inventory. Open warehouses must respect their total
 storage capacity, each item's per-warehouse stock limit, and the planning
-budget in `data/config.json`. At least two activated warehouses must have
-cold-chain capability, and the agency may activate no more than the listed
+budget. At least two activated warehouses must have cold-chain capability, and
+the agency may activate no more than the listed
 maximum number of warehouses.
 
 ## Scenarios, Response Periods, And Recourse
@@ -61,8 +61,8 @@ For every scenario-zone-item combination, the submitted policy must account for
 the full demand through delivered pre-positioned stock, emergency procurement,
 and unmet demand across these periods. Emergency procurement is limited both by
 the scenario's item-level cap and by each zone's local emergency-procurement
-fraction in `data/zones.csv`. Unmet demand is allowed but expensive and cannot
-be used to bypass the service rules below.
+fraction. Unmet demand is allowed but expensive and cannot be used to bypass
+the service rules below.
 
 ## Roads, Warehouse Damage, And Delivery
 
@@ -91,10 +91,10 @@ score. This penalty is soft; the service rules remain hard.
 
 ## Service And Fairness Rules
 
-Every zone has item-specific final service floors in `data/zones.csv`.
-`data/period_service_targets.csv` specifies how much of that final service floor
-must be reached cumulatively by each response period for each zone priority and
-item. Delivered supply, including routed stock and emergency procurement, must
+Every zone has item-specific final service floors. The response target schedule
+specifies how much of that final service floor must be reached cumulatively by
+each response period for each zone priority and item. Delivered supply,
+including routed stock and emergency procurement, must
 meet these period targets for every scenario, zone, and item.
 
 Critical zones should not be sacrificed while easier standard or remote zones

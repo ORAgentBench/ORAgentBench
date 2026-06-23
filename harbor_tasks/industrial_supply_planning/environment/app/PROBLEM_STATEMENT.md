@@ -13,9 +13,7 @@ model in `submissions/model.md`. At minimum, the model must define:
 - all core operational constraints,
 - all exception-rule constraints from the special business-rule tables.
 
-After the model is written, implement and solve it with `PySCIPOpt` in the local
-`or` conda environment. The solve log should explain how your `PySCIPOpt` code
-corresponds to the model. Do not skip directly to ad hoc data manipulation, a
+After the model is written, implement and solve it with `PySCIPOpt`. The solve log should explain how your `PySCIPOpt` code corresponds to the model. Do not skip directly to ad hoc data manipulation, a
 pure-Python heuristic, or a non-SCIP/PySCIPOpt solver.
 
 The company operates multiple plants that make three grades of a homogeneous bulk
@@ -236,15 +234,16 @@ Use `data/plant_product_rules.csv`.
 
 For each plant, product, and month:
 
-- A plant may produce a product only in months greater than or equal to
-  `qualified_from_month` for that plant-product pair.
+- A plant may produce a product only after that plant-product qualification is
+  in effect.
 - If the total production of a plant-product-month is positive, the corresponding
   plant-product campaign must be set up.
 - If a campaign is set up, total production for that plant-product-month must be
-  at least `min_batch_tons_if_produced`.
+  at least the listed minimum campaign batch.
 - If a campaign is set up, total production for that plant-product-month must
-  not exceed `max_monthly_output_tons`.
-- If a campaign is set up, `setup_cost_per_month` is incurred in the objective.
+  not exceed the listed campaign output cap.
+- If a campaign is set up, the listed monthly setup cost is incurred in the
+  objective.
 - Campaign setup is only meaningful when the plant itself is open.
 
 The submitted solution should report this binary setup decision using
@@ -257,7 +256,7 @@ Use `data/material_contracts.csv`.
 For each listed month, plant, and material:
 
 - If the plant is open in that month, procurement of that material must be at
-  least `min_purchase_tons_if_open`.
+  least the contract minimum.
 - If the plant is closed, this minimum does not apply.
 - These minimums are in addition to the bill-of-materials balance and the
   material supply upper bounds.
@@ -269,7 +268,7 @@ Use `data/inventory_caps.csv`.
 For each listed month, distribution center, and product:
 
 - End-of-month inventory of that product at that distribution center must not
-  exceed `max_inventory_tons`.
+  exceed the listed product-specific cap.
 - These caps are product-specific and are in addition to the distribution
   center's aggregate storage-capacity constraint.
 - Rows are mainly used for short-shelf-life or special-handling products.
@@ -280,11 +279,9 @@ Use `data/route_product_exceptions.csv`.
 
 For each listed route and product:
 
-- If `allowed` is `0`, that product cannot be shipped on that route in any
-  month.
-- `route_type = plant_dc` applies to plant-to-distribution-center shipments.
-- `route_type = dc_customer` applies to distribution-center-to-customer
-  shipments.
+- Products marked as excluded cannot be shipped on that route in any month.
+- The table covers both inbound plant-to-distribution-center lanes and outbound
+  distribution-center-to-customer lanes.
 - These exclusions are product-specific; other products may still use the same
   route if they are not excluded.
 
@@ -294,9 +291,9 @@ Use `data/customer_product_share_rules.csv`.
 
 For each listed customer and product:
 
-- Across the full planning horizon, at least `min_horizon_share` of delivered
-  volume for that customer-product pair must come from the listed `dc_ids`.
-- The `dc_ids` field is semicolon-separated.
+- Across the full planning horizon, at least the required share of delivered
+  volume for that customer-product pair must come from the approved distribution
+  centers listed in the rule.
 - The share is computed relative to delivered volume, not total demand. Shortage
   is handled separately through the demand-balance and service-level
   constraints.
@@ -308,7 +305,7 @@ Use `data/split_delivery_rules.csv`.
 For each listed month, customer, product, and distribution center:
 
 - Shipments from the listed distribution center to that customer for that product
-  in that month must be at least `min_fraction_of_demand` times that
+  in that month must cover at least the rule's required fraction of that
   customer-product-month demand.
 - These requirements are in addition to the customer-product sourcing-share
   rules and normal demand-balance constraints.
@@ -334,7 +331,11 @@ Minimize total landed operating cost:
 
 ## Modeling Notes
 
-Transportation and procurement realism is published in `transport_modes.csv`, `monthly_mode_capacity.csv`, and `material_contract_tiers.csv`. Shipment rows must include `mode_id`; evaluators check lane-mode eligibility, monthly rail/truck contract capacity and floor commitments, and selected material contract minimums.
+Transportation and procurement realism is published in `transport_modes.csv`,
+`monthly_mode_capacity.csv`, and `material_contract_tiers.csv`. Every shipment
+row must identify its transport mode. Use only transport modes offered for that
+lane, respect lane-mode limits, honor monthly rail/truck capacity and contract
+floor commitments, and satisfy the listed material contract tier minimums.
 
 ## Required Output
 

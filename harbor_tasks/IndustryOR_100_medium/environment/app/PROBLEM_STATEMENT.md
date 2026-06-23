@@ -62,8 +62,8 @@ integers inside each `(service_id, path_type)` pair.
   same nonempty shared-risk group.
 - The primary and backup latency ceilings and bottleneck floors are
   service-specific.
-- A service with a named `primary_forbidden_provider` may not use that carrier
-  on its primary path.
+- If a service names a carrier that is prohibited for its primary traffic, its
+  primary path may not use links from that carrier.
 - Shared link capacity is reserved across all services. A primary path consumes
   the service's committed bandwidth on each used link. A backup path consumes
   the service's committed bandwidth multiplied by its backup reservation

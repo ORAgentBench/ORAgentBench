@@ -63,9 +63,6 @@ prior inventory, internal production, outsourcing, and sales. Inventory uses
 warehouse space and must fit within each month's warehouse capacity. At the end
 of the horizon, every launched product must meet its terminal inventory target.
 
-All submitted quantities must be nonnegative. `family_active`,
-`product_launch`, `plant_setup`, and `supplier_use` rows must be binary values.
-
 ## Data Files
 
 - `data/config.json`: environment metadata, objective direction, tolerances,

@@ -1,103 +1,73 @@
 # Urban Drainage MPC Control
 
-A coastal city is operating a combined stormwater and sewer drainage network
-during an approaching convective storm. Operators can open gravity gates, run
-pump stations, and route water to treatment or tide-exposed outfalls. They want
-to reduce flooding at critical assets while avoiding unnecessary pump starts,
-energy use, first-flush pollution releases, and overreliance on outfalls that
-may be blocked by high tide.
+A coastal city operates a combined stormwater and sewer drainage network during an approaching convective storm. The network includes detention basins, gravity gates, pump stations, wastewater treatment routing, and tide-exposed outfalls. Operators must choose short-horizon pump and gate actions that reduce flooding at critical assets while limiting unnecessary starts, energy use, first-flush pollution releases, and excessive reliance on outfalls that may be constrained by high tide.
 
-You are helping a coastal city operations center choose short-horizon pump and
-gate controls during a storm. The public data describe a stylized drainage
-network with detention basins, gravity gates, pump stations, treatment capacity,
-outfall tide limits, and several rainfall/tide scenarios.
+The planning horizon is divided into discrete 15-minute slots. Several rainfall and tide scenarios are provided. Each scenario has an associated probability and specifies the external inflows, operating availability, treatment capacity, and outfall release conditions that may occur during the horizon.
 
-
-The planning horizon is divided into 15-minute slots. Each rainfall/tide
-scenario has a probability, basin inflow forecast, control availability, outfall
-release limits, and treatment capacity. The first controls are locked because
-the operators must issue them before the scenario is resolved; after those
-locked slots, controls may differ by scenario.
+The policy is partially nonanticipative. Controls in the initial locked prefix must be the same across all scenarios, because these actions must be issued before the storm scenario is resolved. After the locked prefix, controls may depend on the realized scenario.
 
 ## Data
 
-- `config.json` contains the time-step length, number of slots, locked-control
-  prefix length, feasibility tolerance, and objective penalty weights.
-- `basins.csv` lists each basin, district, asset class, storage capacity,
-  initial storage, preferred final storage, flood damage cost, pollution cost,
-  and whether the basin protects a critical asset or combined sewer area.
-- `controls.csv` lists the pumps and gates. Each control has a source basin, a
-  destination node, a staffing group, maximum volume per slot, minimum positive
-  run volume, ramp limit, energy use, movement cost, start cost, start budget,
-  tide exposure flag, first-flush sensitivity flag, and any travel delay before
-  water transferred to another basin arrives.
-- `control_groups.csv` limits how many controls in a shared staffing or channel
-  group can be active during the same slot and how many group starts are allowed
-  in one scenario.
-- `group_duty_limits.csv` gives rolling-window volume limits for selected
-  electrical feeders, trunk sewers, and relief channels. These limits apply to
-  the combined volume moved by all controls in that group over each listed
-  window length.
-- `district_service.csv` gives district-level expected-overflow targets and
-  multipliers used for critical districts.
-- `scenarios.csv` gives scenario probabilities and descriptions.
-- `scenario_inflows.csv` gives basin inflow by scenario and slot.
-- `control_availability.csv` gives scenario- and slot-specific capacity
-  multipliers for each control. A multiplier of zero means the control is
-  unavailable.
-- `outfall_limits.csv` gives the maximum total release to each tide-exposed
-  outfall in each scenario and slot.
-- `treatment_capacity.csv` gives the total volume that may be routed to the
-  wastewater treatment plant in each scenario and slot.
-- `energy_tariffs.csv` gives the pump energy price by slot.
+The instance is defined by the following input files:
+
+* `config.json`: global instance settings, including the time discretization, horizon length, locked-control prefix, feasibility tolerance, and objective weights.
+* `basins.csv`: basin-level information, including storage limits, initial and preferred final storage, district membership, asset class, flood damage exposure, pollution exposure, and indicators for critical assets and combined-sewer areas.
+* `controls.csv`: pump and gate information, including source and destination nodes, operating groups, per-slot movement limits, minimum operating levels, ramping limits, energy and movement costs, start costs, start budgets, tide exposure, first-flush sensitivity, and transfer timing.
+* `control_groups.csv`: group-level operating restrictions, including simultaneous activity limits and scenario-level start limits.
+* `group_duty_limits.csv`: rolling-window movement limits for selected shared resources such as electrical feeders, trunk sewers, and relief channels.
+* `district_service.csv`: district-level overflow service targets and multipliers for critical districts.
+* `scenarios.csv`: scenario identifiers, probabilities, and descriptions.
+* `scenario_inflows.csv`: scenario-dependent basin inflows over the planning horizon.
+* `control_availability.csv`: scenario-dependent and time-dependent control availability.
+* `outfall_limits.csv`: scenario-dependent and time-dependent release limits for tide-exposed outfalls.
+* `treatment_capacity.csv`: scenario-dependent and time-dependent wastewater treatment capacity.
+* `energy_tariffs.csv`: time-dependent pump energy prices.
+
+## Policy Format
+
+A submitted policy specifies how much water, in megaliters, each control moves in each slot under each scenario. Missing control-scenario-slot entries are interpreted as zero movement.
+
+For every control and every slot in the locked prefix, the submitted movement must be identical across all scenarios. For slots after the locked prefix, movements may be scenario-specific.
+
+## System Dynamics
+
+At each slot, a basin may contain water carried over from the previous slot, external inflow during the current slot, and transfers that have arrived from earlier control actions. A control may remove water from its source basin only if that water is available in the source basin during the same slot. A submitted policy must never move more water out of a basin than is available at that time.
+
+Transfers sent from one basin to another may have a travel delay. Such water becomes available at the receiving basin only after its specified delay has elapsed. Transfers whose arrival would occur after the end of the planning horizon are not allowed.
+
+After inflows, arrived transfers, and control movements are accounted for, each basin has an end-of-slot storage level. If this level exceeds the basin capacity, the excess is counted as overflow and the stored volume is capped at the basin capacity.
+
+Water routed to the wastewater treatment plant or to an outfall leaves the basin system. Water routed to another basin remains in the system and is subject to the applicable transfer timing.
 
 ## Operating Rules
 
-Submit a scenario plan listing how many megaliters each control moves in each
-slot. The evaluator treats omitted rows as zero volume.
+Every submitted control movement must satisfy the control’s available capacity in the corresponding scenario and slot. If a control is unavailable, its movement must be zero.
 
-Water can only be moved from a basin if that water is already stored there or
-arrives as inflow during the same slot. Water transferred into another basin
-does not necessarily arrive immediately: use the `travel_delay_slots` column in
-`controls.csv` to determine when it becomes available at the receiving basin.
-Transfers whose arrival would fall after the planning horizon are not allowed.
-If the basin storage after inflow and arrived transfers exceeds capacity, the
-excess is counted as overflow and the basin is clipped back to capacity.
+A positive movement indicates that the control is active in that slot. Whenever a control is active, its movement must be at least its minimum positive operating level. Consecutive movements of the same control must respect the applicable ramping limit.
 
-Every submitted control volume must respect the control's per-slot capacity
-after applying the scenario availability multiplier. Positive pump or gate runs
-must also respect the listed minimum positive volume. Consecutive slot volumes
-for a control may not change by more than the listed ramp limit. Each control
-has a scenario start budget, and each control group has a separate scenario
-start budget. Shared control groups also limit how many of their controls may be
-active in the same slot. Selected groups have rolling duty limits: in every
-scenario, the sum of volumes moved by controls in that group over any listed
-rolling window must not exceed the group's limit.
+A start is counted when a control is inactive in the previous slot and active in the current slot. For the first slot of the horizon, the control is treated as inactive before the horizon unless otherwise specified by the data. Each control has a maximum number of starts allowed within each scenario.
 
-Controls routed to `WWTP` share the listed treatment capacity in each scenario
-and slot. Controls routed to an outfall share the listed outfall release limit
-in each scenario and slot. Tide-limited controls may have reduced capacity in
-some scenarios through the availability table.
+Controls may also belong to shared operating groups. A group may limit how many of its controls can be active in the same slot, and it may impose a separate limit on the total number of starts within a scenario.
 
-For every control and locked slot, the submitted volume must be identical across
-all scenarios. Later slots may be scenario-specific.
+Some groups are subject to rolling duty limits. For each such group, each scenario, and each listed rolling window, the total volume moved by the group over that window must not exceed the corresponding limit.
+
+Controls routed to the wastewater treatment plant share the available treatment capacity in each scenario and slot. Controls routed to the same outfall share that outfall’s release capacity in each scenario and slot. Tide-exposed controls may also be unavailable or capacity-limited under certain tide conditions.
 
 ## Score
 
-The evaluator computes each scenario's operating and damage cost from the
-submitted policy. Cost components include:
+The evaluator computes an operating and damage cost for each scenario from the submitted policy. Scenario costs may include:
 
-- flood overflow at each basin, with higher damage weights for critical assets;
-- pollution cost for overflow from combined-sewer basins;
-- pump energy cost using the slot tariff;
-- movement and start costs for pumps and gates;
-- first-flush penalties for early releases from sensitive controls to outfalls;
-- final-storage penalties for ending above each basin's preferred final level;
-- district service penalties when expected overflow exceeds district targets.
+* basin overflow penalties;
+* higher flood damage penalties for basins protecting critical assets;
+* pollution penalties for overflow from combined-sewer basins;
+* pump energy costs using time-dependent tariffs;
+* movement costs and start costs for pumps and gates;
+* first-flush penalties for early releases from sensitive controls to outfalls;
+* final-storage penalties for ending above preferred storage levels;
+* district service penalties when expected overflow exceeds district targets.
 
-The final objective is minimized. It combines expected scenario cost with an
-additional tail-risk penalty for the worst storm outcomes. A lower objective is
-better, but feasibility comes first.
+The final objective combines expected scenario cost with an additional tail-risk penalty for severe storm outcomes. Lower objective values are better, but feasibility has priority over cost.
+
 
 ## Required Output
 

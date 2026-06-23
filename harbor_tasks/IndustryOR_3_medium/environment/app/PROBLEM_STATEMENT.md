@@ -8,9 +8,7 @@ You are an optimization agent helping a foldable-table manufacturer build an
 ## Industrial Context
 
 A manufacturer of foldable tables is planning production, outsourcing, and
-workforce actions for January through August 2026. This task is a medium
-variant of the same furniture S&OP scenario used by `IndustryOR_3`: fewer
-entities and a shorter horizon, but still a realistic monthly planning packet.
+workforce actions for January through August 2026.
 
 The company sells four table SKUs through four channels and operates two plants.
 The planning team must decide monthly workforce levels and workforce actions,

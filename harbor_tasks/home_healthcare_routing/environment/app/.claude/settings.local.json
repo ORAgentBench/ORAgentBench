@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(conda info *)",
-      "Bash(conda env *)",
-      "Bash(/opt/miniconda3/envs/or/bin/python *)"
-    ]
-  }
-}

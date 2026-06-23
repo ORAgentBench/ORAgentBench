@@ -29,7 +29,7 @@ Each region has a minimum and maximum number of selected parcels, a minimum numb
 
 For each scenario, selected parcel-action pairs contribute habitat units to conservation features using the parcel-feature link, the action multipliers, parcel salinity resilience, and scenario stress multipliers. A feature is counted as covered in a scenario only when its accumulated habitat units reach the scenario-adjusted target.
 
-Priority features with a positive `priority_min_rate` must have at least that fraction of their value-covered features achieved in every scenario. The plan also receives a robust-floor reward based on the weakest scenario's covered conservation value.
+Features carrying a priority coverage obligation are evaluated together in every scenario: the conservation value of the covered priority features must reach the required share of total priority-feature value. The plan also receives a robust-floor reward based on the weakest scenario's covered conservation value.
 
 ## Submission Schema
 

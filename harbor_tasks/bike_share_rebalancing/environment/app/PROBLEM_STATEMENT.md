@@ -23,7 +23,7 @@ depot stock requirements, and neighborhood-level balance rules.
 
 The operator is willing to trade off route travel time, handling effort, and
 dispatch cost against any remaining morning inventory imbalance. The scoring
-weights used for these tradeoffs are provided in `data/config.json`.
+weights used for these tradeoffs are provided in the configuration data.
 
 ## Time, Travel, and Service
 
@@ -34,8 +34,8 @@ returns to the same depot no later than its shift end time.
 Travel time is computed from the anonymized coordinates of depots and stations.
 The travel-time rule uses a fixed base travel component plus a Manhattan-distance
 component based on the coordinate difference between the origin and destination.
-The result is rounded up to the nearest whole minute. The relevant travel-time
-parameters are provided in `data/config.json`.
+The result is rounded up to the nearest whole minute using the travel-time
+parameters in the configuration data.
 
 When a truck stops at a station, the service duration depends on both a fixed
 station service time and the number of bikes transferred. Classic-bike and
@@ -51,8 +51,8 @@ time does not count as productive work or handling time.
 Each submitted station stop changes both the truck load and the station
 inventory for classic bikes and e-bikes.
 
-A positive `classic_delta` or `ebike_delta` means the truck delivers that bike
-type to the station. A negative value means the truck removes that bike type
+A positive transfer amount for a bike type means the truck delivers that type
+to the station. A negative transfer amount means the truck removes that type
 from the station. A single stop may involve both bike types and may even move
 them in opposite directions, such as picking up classic bikes while delivering
 e-bikes.
@@ -87,10 +87,10 @@ completed service by the first-wave deadline must leave at least the required
 minimum number of classic bikes and e-bikes. If such a station receives bikes,
 the delivery service must be completed by the first-wave deadline.
 
-Each station specifies an allowed movement direction for classic bikes and for
-e-bikes separately. A bike type marked as `delivery` may only be delivered to
-the station. A bike type marked as `pickup` may only be removed from the station.
-A bike type marked as `both` may move in either direction.
+Each station specifies an allowed movement direction for classic bikes and
+e-bikes separately. Some station and bike-type combinations allow deliveries
+only, some allow pickups only, and some allow movement in either direction.
+Every submitted transfer must respect the applicable direction rule.
 
 If a truck visits a station, the stop must transfer at least the station's
 minimum required number of bikes in total across both bike types. A submitted
@@ -138,7 +138,7 @@ final inventory exceeds the upper end of the target band. If final inventory is
 inside the target band, there is no shortage or surplus penalty for that bike
 type.
 
-All scoring weights are provided in `data/config.json`.
+All scoring weights are provided in the configuration data.
 
 ## Data Dictionary
 

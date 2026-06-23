@@ -70,16 +70,16 @@ The allowed quay-crane counts and service durations are listed per vessel in
 `data/handling_options.csv`. Do not invent other crane counts.
 
 Crane capacity is enforced by pool and hour using
-`data/crane_pool_capacity.csv`. Rows whose `pool_id` is `GLOBAL` apply across
-all berths. Other pool rows apply only to berths whose `crane_pool` in
-`data/berths.csv` matches that pool.
+`data/crane_pool_capacity.csv`. The terminal-wide fleet limit applies across
+all berths, while local rail-pool limits apply only to berths served by that
+pool.
 
 Quay cranes also have rail-movement and adjacent-boom restrictions:
 
-- rows in `data/crane_reposition_buffers.csv` define minimum setup time when a
+- the rail-reposition table defines minimum setup time when a
   high-crane service at one berth is followed by a high-crane service at
   another berth on the same rail segment;
-- rows in `data/adjacent_crane_interference.csv` limit simultaneous crane
+- the adjacent-boom table limits simultaneous crane
   interference units for adjacent berth pairs. Interference units are the
   selected crane count adjusted by the active handling phase's interference
   factor.
@@ -89,7 +89,7 @@ Quay cranes also have rail-movement and adjacent-boom restrictions:
 Rows in `data/ops_connectors.csv` define the shore-power connectors, the berths
 they can reach, their maximum power, and any maintenance outage window.
 
-A vessel may use `power_mode = shore_power` only if:
+A vessel may be assigned shore power only if:
 
 - the vessel is shore-power capable;
 - the selected connector can reach the selected berth;
@@ -99,22 +99,23 @@ A vessel may use `power_mode = shore_power` only if:
 - after a vessel disconnects, the connector needs the listed switch buffer
   before it can be safely energized for another vessel.
 
-If `power_mode = diesel`, the `ops_connector` field must be blank.
+If a vessel is assigned diesel hoteling, no shore-power connector should be
+named for that vessel.
 
 ## Tide, Tug, And Safety Rules
 
 Some deep-draft vessels have start windows in `data/tide_windows.csv`. A vessel
-with rows in that table must start within at least one of its listed windows.
+with listed tide restrictions must start within at least one of its allowed
+windows.
 
 The terminal also has tug and channel limits in `data/tug_windows.csv`. Count a
 vessel start in the window containing its start hour and count a vessel
 departure in the window containing its service end hour. The counts must stay
 within the window limits.
 
-Rows in `data/separation_rules.csv` identify vessel pairs that cannot be too
-close while both are berthed. If two listed vessels overlap in time, the
-difference between their berth position indices must be at least the listed
-minimum gap.
+The separation rules identify vessel pairs that cannot be too close while both
+are berthed. If two listed vessels overlap in time, their berth positions must
+be separated by at least the required safety gap.
 
 ## Yard-Block Rules
 
@@ -132,10 +133,10 @@ listed multiplier.
 Rows in `data/service_commitments.csv` define service-level commitments. For
 each service:
 
-- the number of vessels using shore power must be at least
-  `min_shore_power_vessels`;
-- the sum of late departure hours over vessels in the service must be no more
-  than `max_total_delay_hours`.
+- the number of vessels using shore power must meet the service's minimum
+  commitment;
+- the total late departure hours across the service must stay within its delay
+  allowance.
 
 Late departure hours are counted only when service end is later than the due
 departure hour.

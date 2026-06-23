@@ -52,8 +52,8 @@ C01,2
 
 ## Feasibility Rules
 
-- The selected `spare_level` for each component must appear in
-  `reliability_by_spare_level.csv`.
+- For each component, choose one of the spare configurations published in the
+  component reliability table.
 - Total spare-parts procurement cost plus any high-redundancy qualification
   surcharge must not exceed the published budget.
 - Total spare-parts weight plus any high-redundancy qualification weight must

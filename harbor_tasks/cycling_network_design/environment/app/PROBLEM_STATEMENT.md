@@ -62,8 +62,8 @@ usable under the selected projects.
 
 1. Low-stress edges are always usable.
 
-2. A high-stress edge is usable only if its edge-upgrade project
-   `required_project_id` is selected.
+2. A high-stress edge is usable only if the corresponding link-upgrade project
+   for that edge is selected.
 
 3. Low-stress edges remain usable even if they touch a high-stress node. The
    node rules below only restrict upgraded high-stress edges.
@@ -71,7 +71,7 @@ usable under the selected projects.
 4. When a path uses an upgraded high-stress edge incident to a high-stress node,
    that node must be passable. A high-stress node is passable if either:
 
-- its own node-treatment project `node_project_id` is selected, or
+- its own protected-intersection or node-treatment project is selected, or
 - all high-stress edge-upgrade projects incident to that node are selected.
 
 The second case is an exception used by planners for fully rebuilt junctions:
@@ -104,6 +104,11 @@ equity-priority travel needs.
 Project dependency rules must be enforced. If one selected project relies on
 another project to be useful, safe, or constructible, then the supporting project
 must also be included in the portfolio.
+
+Bridge and underpass connector projects need usable approaches on both sides.
+When the portfolio selects one of these barrier-crossing projects, each landing
+side must include enough eligible feeder or node-treatment projects to make the
+connector function as part of the low-stress network.
 
 The plan must also honor corridor delivery commitments. For corridors with
 visible buildout requirements, the selected portfolio must include enough
@@ -182,6 +187,10 @@ affect parts of the network.
 - `project_id`: project that triggers a dependency.
 - `requires_project_id`: project that must also be selected.
 - `rule_note`: business explanation for the dependency.
+
+`data/bridge_feeder_rules.csv`
+
+- Feeder and node-treatment requirements for bridge or underpass connector landings.
 
 `data/resilience_scenarios.csv`
 
