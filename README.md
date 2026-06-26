@@ -4,7 +4,7 @@
 
 **Can LLM Agents Solve Challenging Operations Research Tasks End to End?**
 
-[Project Website](https://oragentbench.github.io/) · **arXiv: Coming soon**
+[Project Website](https://oragentbench.github.io/) · [arXiv:2606.19787](https://arxiv.org/abs/2606.19787)
 
 </div>
 
@@ -377,9 +377,17 @@ Update this README when:
 
 ## Citation
 
-The arXiv paper and BibTeX entry will be added here after release.
+If you use ORAgentBench, please cite:
 
-<!-- TODO: Add the arXiv URL and BibTeX entry after the paper is released. -->
+```bibtex
+@article{li2026oragentbench,
+  title={ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?},
+  author={Li, Jiajun and Cai, Mingshu and Li, Yixuan and Ding, Yu and Hou, Ran and Nie, Guanyu and Han, Xiongwei and Wang, Wanyuan},
+  journal={arXiv preprint arXiv:2606.19787},
+  year={2026},
+  url={https://arxiv.org/abs/2606.19787}
+}
+```
 
 ## License
 
