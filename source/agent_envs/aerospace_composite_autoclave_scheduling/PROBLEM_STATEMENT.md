@@ -6,26 +6,29 @@ An aerospace composite shop must schedule prepreg parts into autoclave cure cycl
 
 Create autoclave batches and place every part in exactly one batch. Each batch uses a single autoclave and a single cure recipe. A batch may contain multiple parts if they share that recipe, respect recipe-level mix limits, and all fit inside the autoclave chamber. The objective is to minimize total operating cost, including weighted lateness, electricity cost, resin-family cleanup exposure, post-cure inspection congestion, and a soft penalty for using too much of a part's allowable out-time.
 
+Plan a four-day cure schedule for an aerospace composite shop. Inspect every table under `data/`, write your model explanation to `submissions/model.md`, implement your solver in `submissions/solve.py`, write the schedule to `submissions/solution.json`, and summarize the run in `submissions/solve_log.md`.
+
+
 ## Hard Operating Rules
 
-- Every part in `parts.csv` must be scheduled exactly once.
-- A part may not start curing before its `release_min`, and it may not wait beyond its `release_min + max_out_time_min`.
-- A batch can include only parts with the same `recipe_id` as the batch.
-- The chosen autoclave must be eligible for that recipe in `autoclave_recipe_eligibility.csv`.
-- Part thickness and ultra-uniform requirements must be compatible with the chosen autoclave eligibility row.
-- Part rectangles must be placed inside the autoclave chamber without overlap. Use the submitted `rotated` flag only when the part allows rotation.
-- The total vacuum-port and thermocouple demand in a batch may not exceed the chosen autoclave's limits.
-- Vacuum-port demand must also fit the left and right manifold limits in `vacuum_manifold_limits.csv`, based on where each part is placed in the chamber.
-- Each batch must respect the recipe-specific batch limits in `recipe_batch_rules.csv`, including part count, chamber-area utilization, program mixing, and coupon-panel load.
-- Autoclave batches may not overlap maintenance windows or other batches on the same autoclave.
-- When two consecutive batches on the same autoclave use different resin families, enough cleanup time from `setup_times.csv` must separate them.
-- Fixture pools are shared across active batches. A part occupies one fixture of its listed type from the beginning to the end of its batch.
-- Loading crews are limited by `operator_calendar.csv` during the batch loading window. The loading window starts at the batch start and lasts for the recipe fixed loading time plus its per-part loading time.
-- Energy tariff windows may restrict how many autoclaves are actively curing at the same time.
-- After unloading, every batch occupies a cooling lane for a recipe- and part-dependent interval. Cooling lane capacity is listed in `cooling_lane_capacity.csv`.
-- Batches containing NDT-required parts consume `post_cure_inspection_capacity.csv` capacity immediately after cooling. Inspection time is the recipe fixed NDT time plus the recipe per-inspected-part time, with an added coupon-panel inspection allowance from `config.json` for each coupon panel in the batch.
-- Parts with `preferred_zone = edge` should touch a chamber edge; parts with `preferred_zone = center` should be placed away from all chamber edges.
-- Each program in `program_commitments.csv` must have at least the listed fraction of its parts completed by that program's commitment time.
+- Every part in the planning packet must be assigned to one and only one cure batch.
+- A part cannot enter cure before it has been released by upstream work, and it cannot remain waiting once its out-time allowance is exhausted.
+- All parts in a batch must follow the same cure program.
+- A selected autoclave must be qualified to run the cure program assigned to that batch.
+- Autoclave selection must also respect each part's material thickness and any enhanced uniformity requirement.
+- Part rectangles must be placed inside the selected chamber without overlap. A part may be turned only when its manufacturing instructions allow that orientation change.
+- A batch cannot require more vacuum service or thermocouple instrumentation than the selected autoclave can provide.
+- Vacuum connections must be feasible on the chamber side where each part is placed, not only in aggregate across the whole machine.
+- Each cure program has its own batching policy for load size, usable chamber area, cross-program mixing, coupon-panel handling, cooling, and inspection; every batch must satisfy the applicable policy.
+- Autoclave batches may not overlap machine downtime or another batch already assigned to the same autoclave.
+- When consecutive batches on the same autoclave switch resin families, the schedule must leave the required cleanup interval before the next cure begins.
+- Fixture pools are shared across active batches. A part occupies one fixture of its required type from the beginning to the end of its batch.
+- Loading crews are limited during the entire loading operation for each batch, including both the fixed setup effort and the additional work driven by the parts in that load.
+- Power-management rules may limit how many autoclaves can be actively curing during a tariff period.
+- After unloading, every batch occupies a cooling lane for its required cooling interval, and the shop's cooling-lane capacity may not be exceeded.
+- Batches containing parts that require nondestructive testing consume inspection capacity immediately after cooling for the full required inspection interval, including any extra coupon-panel allowance.
+- Parts with edge placement preferences should touch a chamber edge; parts with center placement preferences should be placed away from all chamber edges.
+- Each program must meet its stated interim service commitment by completing the required share of its parts before the commitment time.
 
 ## Data Dictionary
 

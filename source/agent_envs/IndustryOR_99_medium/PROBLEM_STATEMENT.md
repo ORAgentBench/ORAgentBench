@@ -1,4 +1,8 @@
 # Mission-Profile Reliability Planning
+You are an optimization agent helping Reliant Controls choose spare levels for
+an industrial control unit. Each component class has a table mapping spare
+level to achieved reliability. Because the system is serial, every component
+class must work for the whole unit to work.
 
 Reliant Controls is preparing a rugged industrial control unit for a customer
 site where field repairs are expensive. The unit contains several component
@@ -31,21 +35,25 @@ humid standby conditions.
 - `interface_balance_rules.csv` lists pairs of component classes whose spare
   levels must stay operationally balanced.
 
-## Required Plan
+## Required Output
 
-Create `submissions/solution.csv` with the exact schema:
+Create:
+
+- `submissions/solution.csv`
+- `submissions/model.md`
+- `submissions/solve_log.md`
+
+Your `solution.csv` must use this exact schema:
 
 ```csv
 component_id,spare_level
 C01,2
 ```
 
-There must be exactly one row for every component in `components.csv`.
-
 ## Feasibility Rules
 
-- The selected `spare_level` for each component must appear in
-  `reliability_by_spare_level.csv`.
+- For each component, choose one of the spare configurations published in the
+  component reliability table.
 - Total spare-parts procurement cost plus any high-redundancy qualification
   surcharge must not exceed the published budget.
 - Total spare-parts weight plus any high-redundancy qualification weight must

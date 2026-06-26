@@ -1,11 +1,25 @@
+# Agent Brief: Home Healthcare Routing and Scheduling
+
+You are helping a home healthcare provider build a one-day visit plan from a
+UHHC instance. Read the local problem statement and data files as the source of
+truth. The important work is to understand the care operations well enough to
+produce a high-quality, checkable route plan.
+
 # Problem Statement
+## Situation
 
-## Background
+The provider assigns caregivers to patient visits across one day. A patient may
+need one or two services. Each service has its own clinical skill requirement
+and duration. Caregivers start and end at their terminal point, have limited
+working shifts, and can only perform services for which they are qualified.
 
-This task uses a generated validation instance from the public UHHC benchmark
-for home healthcare routing and scheduling. The provider must decide which
-caregivers visit which patients, when services happen, and in what route order.
-Time is measured in minutes from the start of the planning horizon.
+The source UHHC instance also includes time-window metadata, optional patients,
+caregiver preferences, lunch-break expectations, travel times, and score
+weights. Additional local policy tables describe territory coverage,
+high-acuity workload, infection-control spacing, portable equipment kits,
+selected clinical handoff rules, contact-precaution kit restocking, and
+rolling recovery eligibility from prior-day workload. Treat these policy tables
+as part of the planning request, not as after-the-fact commentary.
 
 ## Business Goal
 

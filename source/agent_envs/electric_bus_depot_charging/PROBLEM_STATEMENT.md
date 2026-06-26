@@ -1,5 +1,15 @@
 # Electric Bus Depot Charging
 
+## Situation
+
+The depot must assign scheduled service blocks to qualified buses and keep the
+resulting bus duties charged while sharing six chargers, two electrical
+feeders, a site import limit, and a small plug-in crew. Chargers have different
+plug types, minimum stable power levels, outage windows, and aisle constraints.
+Some hours are covered by a utility demand-response event. Each bus also has a
+state-of-charge charging curve and a limit on the number of plug-in sessions to
+avoid excessive driver moves and battery-wear events.
+
 ## Planning Goal
 
 Create a 24-hour operating and charging plan for the listed battery-electric
@@ -14,11 +24,11 @@ bus ready to depart with a safe energy reserve.
 ## Time And Energy
 
 Time is measured in integer hours from the start of the depot planning day. The
-planning horizon length and charging efficiency are listed in `data/config.json`.
+planning horizon length and charging efficiency are given in the planning data.
 
-Each bus starts with the energy in `data/buses.csv`. Each service block in
-`data/service_blocks.csv` has a route group, departure hour, return hour, and
-required energy. Every service block must be assigned to exactly one bus whose
+Each bus starts with its listed initial energy. Each service block has a route
+group, departure hour, return hour, and required energy. Every service block
+must be assigned to exactly one bus whose
 route-group qualifications include that block's route group. A bus may not be
 assigned to overlapping service blocks.
 
@@ -26,17 +36,16 @@ Before a bus leaves for an assigned block, it must have enough energy to
 complete that block and still keep its reserve. The bus may not charge while it
 is away on an assigned service block.
 
-Each bus also has a pre-trip inspection buffer in `data/buses.csv`. During the
-hours immediately before a departure covered by that buffer, the bus must be
-available for inspection and cannot be plugged in.
+Each bus also has a required pre-trip inspection buffer. During the hours
+immediately before a departure covered by that buffer, the bus must be available
+for inspection and cannot be plugged in.
 
-At the end of the horizon, every bus must meet its target energy in
-`data/buses.csv`.
+At the end of the horizon, every bus must meet its target ending energy.
 
 Charging power is also limited by the bus state of charge at the start of the
-hour. Use `data/charging_curve.csv` to find the maximum fraction of the bus's
-own maximum charge power allowed for the current state-of-charge band. The
-hour's charging power must respect both this state-of-charge limit and the
+hour. The charging curve determines the maximum fraction of the bus's own
+maximum charge power allowed for the current state-of-charge band. The hour's
+charging power must respect both this state-of-charge limit and the
 charger limit.
 
 ## Charger Compatibility
@@ -46,8 +55,8 @@ electrical feeder, aisle, stable power range, and outage window.
 
 A bus may use a charger only when:
 
-- the bus plug family is compatible with the charger plug type according to
-  `data/plug_compatibility.csv`;
+- the bus plug family is compatible with the charger plug type under the depot's
+  plug-compatibility rules;
 - the charger is not in outage during that hour;
 - the charging power is between the charger minimum stable power and the
   smaller of the charger maximum power and the bus maximum charge power.
@@ -59,14 +68,14 @@ more than one charger in the same hour.
 
 Electrical capacity is checked by hour.
 
-- `data/feeder_capacity.csv` limits total charging power on each feeder.
-- `data/site_import_limits.csv` limits the whole depot import in each listed
-  interval. Demand-response rows are binding hard limits.
-- `data/aisle_capacity.csv` limits how many buses may be plugged into chargers
-  in the same aisle during each interval.
-- `data/crew_capacity.csv` limits how many charging sessions can be started and
-  finished in each interval. A session start needs one plug-in action, and a
-  session ending before the horizon needs one unplug action.
+- Each feeder has a maximum total charging load.
+- The whole depot import must stay within the applicable site limit in each
+  interval. Demand-response events are binding hard limits.
+- Each aisle limits how many buses may be plugged into chargers in that aisle at
+  the same time.
+- The plug-in crew limits how many charging sessions can be started and finished
+  in each interval. A session start needs one plug-in action, and a session
+  ending before the horizon needs one unplug action.
 
 ## Session Rules
 
@@ -74,9 +83,9 @@ A charging session is a consecutive run of one or more charging hours for a bus.
 If a bus is charging in hour `h` and was not charging in hour `h-1`, that is a
 new session.
 
-Each bus has a maximum number of sessions in `data/buses.csv`. The depot also
-requires every started session to last at least the minimum session length in
-`data/config.json`, unless the session reaches the end of the planning horizon.
+Each bus has a maximum number of charging sessions. The depot also requires
+every started session to last at least the minimum session length, unless the
+session reaches the end of the planning horizon.
 
 ## Objective
 
@@ -168,10 +177,18 @@ The relevant cost parameters are in `data/config.json`,
 - `hour_start`, `hour_end`: active half-open interval.
 - `energy_price_per_kwh`: electricity price for energy bought in that hour.
 
-## Submission Format
+## Required Output
 
-Submit one `assignment` row for every service block and one `charge` row for
-each active bus-hour charging decision:
+Create these artifacts under `submissions/`:
+
+- `model.md`: a plain-language explanation of how you interpreted the depot
+  planning notes and how your optimization approach handles them.
+- `solve.py`: the script used to create the charge schedule.
+- `solution.csv`: the submitted charging plan.
+- `solve_log.md`: commands run, solver status, solution summary, and
+  verification notes.
+
+The `solution.csv` file must have exactly these columns:
 
 ```csv
 row_type,bus_id,block_id,hour,charger_id,power_kw
@@ -180,6 +197,6 @@ charge,EB01,,0,CH_FAST_1,120
 charge,EB05,,14,CH_PANTO_1,180
 ```
 
-For `assignment` rows, leave `hour`, `charger_id`, and `power_kw` blank. For
-`charge` rows, leave `block_id` blank. Do not include rows for idle buses or
-zero charging power.
+Use one `assignment` row for every service block and one `charge` row for each
+bus-hour in which the bus is plugged in and charging. Omit bus-hours with zero
+charging power.

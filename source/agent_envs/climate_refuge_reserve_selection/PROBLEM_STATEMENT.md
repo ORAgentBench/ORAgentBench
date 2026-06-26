@@ -4,6 +4,8 @@ A coastal conservation agency is planning a portfolio of wetland parcels for cli
 
 The goal is to maximize expected conservation value plus a reward for a strong worst-scenario conservation floor, net of capital and maintenance burden.
 
+You are helping a coastal conservation agency choose a one-year portfolio of wetland and upland-migration parcels. The agency can protect, restore, or secure migration easements on selected parcels before knowing which sea-level, salinity, restoration-success, and development-pressure scenario will occur.
+
 ## Data
 
 - `parcels.csv`: candidate parcels with region, owner type, area, marsh and upland-migration indices, acquisition cost, maintenance cost, staff effort, salinity resilience, corridor flag, public-access flag, and action eligibility.
@@ -27,7 +29,7 @@ Each region has a minimum and maximum number of selected parcels, a minimum numb
 
 For each scenario, selected parcel-action pairs contribute habitat units to conservation features using the parcel-feature link, the action multipliers, parcel salinity resilience, and scenario stress multipliers. A feature is counted as covered in a scenario only when its accumulated habitat units reach the scenario-adjusted target.
 
-Priority features with a positive `priority_min_rate` must have at least that fraction of their value-covered features achieved in every scenario. The plan also receives a robust-floor reward based on the weakest scenario's covered conservation value.
+Features carrying a priority coverage obligation are evaluated together in every scenario: the conservation value of the covered priority features must reach the required share of total priority-feature value. The plan also receives a robust-floor reward based on the weakest scenario's covered conservation value.
 
 ## Submission Schema
 

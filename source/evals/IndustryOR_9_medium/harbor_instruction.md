@@ -3,7 +3,7 @@ You are solving an operations-research benchmark task inside a sandbox.
 Work only inside `/app`. Do not use the internet, hidden evaluator files, reference models, package registries, or remote data.
 
 Required workflow:
-1. Read `/app/PROBLEM_STATEMENT.md`, and every file under `/app/data/`.
+1. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`.
 2. Write a complete mathematical model to `/app/submissions/model.md` before finalizing code.
 3. Implement the solver in `/app/submissions/solve.py` using PySCIPOpt.
 4. Use SCIP relative gap `0.0005`. If `ORCLAW_SOLVE_TIME_LIMIT_SECONDS` is set, use a time limit no larger than that value. Preserve solution values with precision up to `1e-8` after the decimal point.

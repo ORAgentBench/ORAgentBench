@@ -1,16 +1,23 @@
+# Agent Brief: German OR Weekly Surgery Scheduling
+
+You are helping the operating-room management office of a specialized-care
+German hospital prepare next week's general-surgery program.
+
 # Problem Statement
 
 ## Background
 
-This instance is derived from the article "Leveraging the potential of the
-German operating room benchmarking initiative for planning: A ready-to-use
-surgical process data set" and its companion Zenodo data set:
-`10.5281/zenodo.7147921`.
+The hospital has a one-week list of elective and time-sensitive cases. The case
+mix and process-time summaries come from a public German operating-room
+benchmarking data set. Each case has an OPS procedure code, patient type,
+surgical team, clinical timing notes, and procedure characteristics. Rooms have
+different opening hours, equipment, infection-control suitability, and shared
+anesthesia coverage.
 
-The original data set provides case mixes and fitted perioperative process-time
-distributions for German hospitals. This environment uses a specialized-care,
-general-surgery slice and turns it into a one-week operating-room planning
-request.
+The OR office wants a plan that can actually be run: patients should be placed
+on suitable days and rooms, teams and shared equipment should not be overbooked,
+PACU pressure should remain manageable, and the week should preserve protected
+capacity for high-priority work.
 
 ## Planning Goal
 
@@ -41,22 +48,22 @@ week should appear on the schedule. Lower-priority flexible cases may be moved
 out of the week when that is the responsible choice, but doing so is not viewed
 as free.
 
-The day labels in the case list are clinical timing notes:
+The day labels in the case list express three clinical timing notes:
 
-- `earliest_day`: the case should not be planned before this day.
-- `target_day`: the day the coordinator would like to use.
-- `latest_day`: the last day the team considers clinically acceptable for this
-  planning cycle.
+- the first day on which the case should be considered for planning,
+- the coordinator's preferred day, and
+- the last day the team considers clinically acceptable for this planning cycle.
 
 For same-day-admit inpatients, the ward does not want the patient brought into
 the OR before the admission workflow is ready. Long major cases are normally
-started in the morning unless the case row says that a late start is acceptable.
+started in the morning unless the clinical timing notes explicitly allow a late
+start.
 Outpatients need enough time to recover before the outpatient desk closes for
 that day.
 
-Some cases share a `paired_case_group`. These are same-patient or tightly linked
-episodes. Keep them together as an operational bundle rather than scattering
-them around the week.
+Some cases are marked as belonging to the same linked bundle. These are
+same-patient or tightly linked episodes. Keep them together as an operational
+bundle rather than scattering them around the week.
 
 ## Rooms, Teams, and Shared Resources
 
@@ -98,11 +105,11 @@ The data is written like an OR coordinator packet, but the intended model is a
 weekly scheduling problem with these enforceable rules:
 
 - Decide exactly once for every case: scheduled during the week or postponed.
-  Cases with `must_schedule = 1` cannot be postponed.
+  Cases already committed to the week cannot be postponed.
 - Scheduled cases must use a listed planning day, room, and start time aligned
-  to the grid in `data/config.json`.
-- The selected day must be between `earliest_day` and `latest_day`; deviations
-  from `target_day` are allowed but undesirable.
+  to the published planning grid.
+- The selected day must respect the case's clinical timing window; deviations
+  from the coordinator's preferred day are allowed but undesirable.
 - A case can use only a room whose service groups and capabilities cover the
   case type's procedure group, equipment flags, and isolation requirement.
 - Room occupancy runs from anesthesia induction through emergence, cleaning,
@@ -113,24 +120,22 @@ weekly scheduling problem with these enforceable rules:
 - Shared equipment is needed during the surgical-team interval whenever the
   case type has the corresponding requirement flag.
 - Anesthesia pods are needed during induction and emergence, including the
-  handoff gap in `data/config.json`; rooms sharing the same pod cannot demand
-  attention at the same time.
+  standard handoff buffer; rooms sharing the same pod cannot demand attention
+  at the same time.
 - PACU occupancy starts when the patient leaves the room workflow and lasts for
-  the case type's default recovery time. Demand must fit the day/time-band
-  capacities in `data/pacu_capacity.csv`.
+  the case type's default recovery time. Demand must fit the listed recovery-bed
+  capacity for each day and time band.
 - Same-day-admit inpatients should not start before 09:00. Outpatient recovery
   must finish before the outpatient desk closes for that day.
-- Long cases, as defined by `long_case_threshold_minutes` in
-  `data/config.json`, should not start after `long_case_latest_start_minute`
-  unless `late_long_case_ok = 1`.
-- Cases in the same nonblank `paired_case_group` must be scheduled together in
-  the same room and day, without another case between them, and with no more
-  than `paired_case_max_gap_minutes` between the first room cleanup and the next
-  start.
+- Long major cases should not start after the normal morning cutoff unless the
+  case is explicitly allowed to start late.
+- Linked case bundles must be scheduled together in the same room and day,
+  without another case between them, and with only the allowed short gap between
+  one case's room cleanup and the next case's start.
 - A clean case should not follow a contaminated or isolation case in the same
   room-day program.
-- Protected windows may be used only by cases whose priority is at least as
-  urgent as the listed `protected_for_priority_at_most` threshold.
+- Protected windows may be used only by cases urgent enough for that reserved
+  access interval.
 
 ## Data Dictionary
 

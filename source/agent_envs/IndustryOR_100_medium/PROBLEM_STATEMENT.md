@@ -1,4 +1,7 @@
 # Multi-Service Protected Bandwidth Routing
+You are an optimization agent helping GlobalNet provision multiple protected
+communication services from `A` to `E` through required packet-inspection
+service node `C`.
 
 GlobalNet is provisioning protected enterprise communication services over a
 shared metro backbone. Each service enters at node `A`, must pass through the
@@ -24,7 +27,13 @@ published shared-risk group is lost.
   floors, and any primary-carrier policy.
 - `service_policy.csv` summarizes the operational rules in table form.
 
-## Required Plan
+## Required Output
+
+Create:
+
+- `submissions/solution.csv`
+- `submissions/model.md`
+- `submissions/solve_log.md`
 
 Create `submissions/solution.csv` with the exact schema:
 
@@ -53,8 +62,8 @@ integers inside each `(service_id, path_type)` pair.
   same nonempty shared-risk group.
 - The primary and backup latency ceilings and bottleneck floors are
   service-specific.
-- A service with a named `primary_forbidden_provider` may not use that carrier
-  on its primary path.
+- If a service names a carrier that is prohibited for its primary traffic, its
+  primary path may not use links from that carrier.
 - Shared link capacity is reserved across all services. A primary path consumes
   the service's committed bandwidth on each used link. A backup path consumes
   the service's committed bandwidth multiplied by its backup reservation

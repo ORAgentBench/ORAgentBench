@@ -6,6 +6,13 @@ time, delivery promise, and container volume. The provider can reject some
 orders at a penalty, but accepted orders must have an advance reservation plan
 and a valid recourse plan for every disruption scenario.
 
+You are helping a logistics service provider protect a three-day container
+transport plan on a Rhine-Alpine style corridor. The company sells modal-free
+delivery promises to shippers, then chooses a mix of inland waterway, rail, and
+truck services before the week starts. After disruptions are revealed, the
+dispatcher may re-plan each accepted shipment across the remaining scheduled
+services and spot truck capacity.
+
 ## Planning Goal
 
 Minimize the total policy cost. The cost includes:
@@ -31,13 +38,12 @@ Each path must start at the order origin, end at the order destination, and use
 only scheduled lanes from `lanes.csv`. Consecutive lanes must connect at the
 same terminal and respect that terminal's minimum transfer time. The first lane
 must depart no earlier than the order release time. A delivered order may arrive
-late, but not beyond the maximum lateness tolerance in `config.json`.
+late, but not beyond the published maximum lateness tolerance.
 
-Advance reservations consume the `booking_capacity_teu` of each lane. Scenario
-recourse plans consume the disrupted scenario capacity of every used lane.
-Scenario capacity starts from the lane's normal `scenario_capacity_teu` and is
-modified by `scenario_lane_adjustments.csv`; cancelled lanes have zero usable
-capacity.
+Advance reservations consume each lane's published booking allowance. Scenario
+recourse plans consume the usable disrupted capacity of every selected lane.
+That usable capacity starts from the normal physical allowance and incorporates
+the applicable disruption adjustment; a cancelled lane has no usable capacity.
 
 The provider has operator-day slot contracts for rail and inland-waterway
 partners. When any accepted order reserves capacity on a contracted operator's
@@ -47,10 +53,10 @@ is allowed but pays the listed under-use charge; booking above the maximum is
 not allowed. Contract days are determined by the nominal departure day of each
 reserved lane.
 
-Terminal throughput is limited by `scenario_terminal_limits.csv`. The evaluator
-counts the origin loading terminal and every intermediate transfer terminal
-against the matching scenario/day throughput limit. A destination arrival is not
-counted as a new outbound handling move.
+Terminal throughput is limited by `scenario_terminal_limits.csv`. Origin loading
+and every intermediate transfer count against the applicable scenario-day
+throughput allowance. Arrival at the final destination does not create another
+outbound handling move.
 
 Some scenario-terminal-day combinations also have ordinary specialty-resource
 limits in `terminal_resource_limits.csv`. Refrigerated orders consume
@@ -78,40 +84,40 @@ only when the rest of the plan still meets this commitment.
 
 ## Data Dictionary
 
-`config.json` gives global risk, lateness, emissions, and modal-shift settings.
+`config.json` gives global settings for risk treatment, lateness tolerance,
+emissions policy, and modal-shift commitments.
 
 `orders.csv` lists shipment requests. Times are minutes from the beginning of
-the planning horizon. `teu` is the number of containers. `late_cost_per_teu_hour`
-is charged only for arrival after `due_minute`.
+the planning horizon, and each request includes its volume, service promise,
+cargo requirements, rejection penalty, lateness economics, and priority class.
 
 `terminals.csv` lists terminal capabilities. The `timezone_group` field is only
 descriptive; all times are already normalized to one clock.
 
-`lanes.csv` lists scheduled services. `depart_minute` and `arrive_minute` are
-nominal times. Costs and emissions are per TEU. `booking_capacity_teu` limits
-advance reservations. `scenario_capacity_teu` is the normal physical capacity
-available in each scenario before disruption adjustments.
+`lanes.csv` lists scheduled services, including their nominal timing,
+reservation allowance, physical scenario capacity, operating economics,
+emissions, and cargo-handling compatibility.
 
 `operator_contracts.csv` lists daily reservation commitments by service
 operator. The minimum is a paid-use commitment once the operator-day is active;
 the maximum is a hard reservation cap.
 
-`service_requirements.csv` lists portfolio-level accepted-TEU floors by order
-priority class.
+`service_requirements.csv` lists portfolio-level accepted-volume commitments by
+order priority class.
 
 `transfer_rules.csv` gives handling time and cost for transfers at each
 terminal, with cargo-specific handling increments.
 
 `scenarios.csv` gives scenario probabilities and short descriptions.
 
-`scenario_lane_adjustments.csv` gives scenario-specific service capacity,
-departure delay, arrival delay, and spot-cost changes. Missing lane/scenario
-pairs use the nominal lane values with no delay.
+`scenario_lane_adjustments.csv` gives scenario-specific changes to service
+availability, timing, and spot recovery costs. Missing lane/scenario pairs use
+the nominal service values with no delay.
 
-`scenario_terminal_limits.csv` gives terminal/day throughput limits in TEU for
-each scenario.
+`scenario_terminal_limits.csv` gives terminal-day throughput limits for each
+scenario.
 
-`terminal_resource_limits.csv` gives scenario/day ordinary capacities and
+`terminal_resource_limits.csv` gives scenario-day ordinary capacities and
 overflow costs for special handling resources such as reefer plugs and hazmat
 inspection slots.
 
@@ -123,11 +129,11 @@ Submit `submissions/solution.json` with this shape:
 {
   "orders": [
     {
-      "order_id": "O01",
+      "order_id": "<order_id>",
       "accept": true,
-      "reserved_path": ["L05", "L16"],
+      "reserved_path": ["<lane_id>", "<lane_id>"],
       "scenario_plans": [
-        {"scenario_id": "S01", "path": ["L05", "L16"]}
+        {"scenario_id": "<scenario_id>", "path": ["<lane_id>", "<lane_id>"]}
       ]
     }
   ]

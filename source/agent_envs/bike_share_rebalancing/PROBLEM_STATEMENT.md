@@ -1,202 +1,227 @@
 # Problem Statement
 
-## Background
+## Agent Brief: Overnight Bike-Share Rebalancing
 
-This task is inspired by the 2024 INFORMS Journal on Computing article
-"A Data-Driven Optimization Framework for Static Rebalancing Operations in
-Bike Sharing Systems" and its public IJOC companion repository. The paper
-studies static overnight rebalancing for the New York City Citi Bike system.
+You are assisting a bike-share operations team in preparing an overnight truck
+rebalancing plan ahead of the morning demand peak.
 
-The full city instance is much larger than needed for this benchmark. This
-environment uses a synthetic, anonymized, medium-size operating slice that keeps
-the paper's core decision: route a small truck fleet to move bicycles from
-surplus stations to deficit stations before the morning demand wave.
+This benchmark tests whether realistic operational notes can be interpreted and
+translated into an optimization model. The public data are provided as an
+operations packet rather than as a ready-made mathematical formulation. The
+problem statement and CSV files should therefore be read carefully before
+deciding which decisions, constraints, and costs must be represented.
 
 ## Planning Goal
 
-Create an overnight truck plan that leaves stations close to their morning
-classic-bike and e-bike inventory target bands while using a limited vehicle
-fleet responsibly. The plan should avoid impossible curbside stops, shared curb
-conflicts, truck overloads, e-bike rack overloads, station overflow, depot-stock
-violations, and poor neighborhood coverage.
+Create an overnight routing and rebalancing plan for the available truck fleet.
+The plan should leave each station as close as possible to its desired morning
+inventory range for both classic bikes and e-bikes.
 
-The operator is willing to trade off driving and handling cost against residual
-morning imbalance. The exact scoring weights are in `data/config.json`.
+The plan must also respect operational limits, including curbside access,
+shared curb conflicts, truck capacity, e-bike rack capacity, station capacity,
+depot stock requirements, and neighborhood-level balance rules.
+
+The operator is willing to trade off route travel time, handling effort, and
+dispatch cost against any remaining morning inventory imbalance. The scoring
+weights used for these tradeoffs are provided in the configuration data.
 
 ## Time, Travel, and Service
 
-Time is measured in minutes after midnight. A truck starts from its home depot
-at `shift_start_minute`, visits zero or more stations, and returns to the same
-depot by `shift_end_minute`.
+Time is measured in minutes after midnight. Each truck begins its route at its
+home depot at the vehicle's shift start time, visits zero or more stations, and
+returns to the same depot no later than its shift end time.
 
-Travel minutes are derived from the public coordinates in `data/depots.csv` and
-`data/stations.csv`:
+Travel time is computed from the anonymized coordinates of depots and stations.
+The travel-time rule uses a fixed base travel component plus a Manhattan-distance
+component based on the coordinate difference between the origin and destination.
+The result is rounded up to the nearest whole minute using the travel-time
+parameters in the configuration data.
 
-```text
-travel_minutes = ceil(base_travel_minutes
-                      + manhattan_minutes_per_grid
-                        * (abs(x1 - x2) + abs(y1 - y2)))
-```
+When a truck stops at a station, the service duration depends on both a fixed
+station service time and the number of bikes transferred. Classic-bike and
+e-bike transfers may have different handling times. Service time is based on
+the absolute number of bikes moved, regardless of whether they are picked up or
+delivered.
 
-The values of `base_travel_minutes` and `manhattan_minutes_per_grid` are in
-`data/config.json`.
-
-At each station, service time is:
-
-```text
-service_fixed_minutes
-  + service_minutes_per_classic * abs(classic_delta)
-  + service_minutes_per_ebike * abs(ebike_delta)
-```
-
-The truck may wait if it arrives before a feasible service time, but waiting is
-not credited as work.
+A truck may arrive early and wait before service begins if needed, but waiting
+time does not count as productive work or handling time.
 
 ## Inventory Movement
 
-Each submitted station stop changes truck load and station inventory for two
-bike types. Positive `classic_delta` or `ebike_delta` means the truck unloads
-that bike type into the station. Negative values mean the truck removes that
-bike type from the station. A single stop may exchange both types, such as
-removing classic bikes while delivering e-bikes.
+Each submitted station stop changes both the truck load and the station
+inventory for classic bikes and e-bikes.
 
-Classic-bike and e-bike station inventories must each stay nonnegative after
-every submitted stop. Their combined inventory must never exceed dock capacity.
-The final inventory of each type is compared with its own target band.
-Shortage below the band and surplus above the band are allowed but penalized by
-the corresponding station priority.
+A positive transfer amount for a bike type means the truck delivers that type
+to the station. A negative transfer amount means the truck removes that type
+from the station. A single stop may involve both bike types and may even move
+them in opposite directions, such as picking up classic bikes while delivering
+e-bikes.
 
-Truck classic and e-bike loads must each stay nonnegative after every stop. The
-combined load must not exceed `capacity_bikes`, and e-bike load must not exceed
-`ebike_capacity`. Trucks start with the listed `initial_classic_load` and
-`initial_ebike_load`. A depot must have enough starting stock of each bike type
-to support its vehicles' net deliveries and must retain at least the listed
-ending minimums.
+After every stop, each station's classic-bike inventory and e-bike inventory
+must remain nonnegative. The combined number of bikes at the station must also
+never exceed the station's dock capacity.
+
+At the end of the plan, each station's final classic-bike and e-bike inventory
+is compared with its target range. Inventory below the target minimum and
+inventory above the target maximum are both allowed, but they incur penalties.
+These penalties depend on the station's priority weights for each bike type.
+
+Truck loads must also remain feasible throughout the route. Each truck's classic
+and e-bike loads must remain nonnegative after every stop. The combined load
+cannot exceed the truck's total bike capacity, and the number of e-bikes on the
+truck cannot exceed its e-bike rack capacity.
+
+Each truck starts with the initial classic-bike and e-bike load listed in the
+vehicle data. At the depot level, there must be enough starting stock of each
+bike type to support all net deliveries made by that depot's vehicles. The depot
+must also retain at least its required ending minimum stock for each bike type.
 
 ## Access and Routing Rules
 
-Every station has a curbside access window. A station stop's arrival and
-departure must both fall inside that window. Some stations require first-wave
-inventory: by `first_wave_end_minute`, completed service at that station must
-leave at least `early_classic_min` classic bikes and `early_ebike_min` e-bikes.
-If a first-wave station receives bikes, the delivery service must be completed
-by that deadline.
+Every station has a curbside access window. If a station is visited, both the
+arrival time and the departure time for that stop must fall within the station's
+allowed curbside window.
 
-Stations have `allowed_classic_direction` and `allowed_ebike_direction`:
+Some stations have first-wave inventory requirements. For these stations, the
+completed service by the first-wave deadline must leave at least the required
+minimum number of classic bikes and e-bikes. If such a station receives bikes,
+the delivery service must be completed by the first-wave deadline.
 
-- `delivery`: the station may only receive bikes.
-- `pickup`: the station may only provide bikes.
-- `both`: either direction is allowed.
+Each station specifies an allowed movement direction for classic bikes and
+e-bikes separately. Some station and bike-type combinations allow deliveries
+only, some allow pickups only, and some allow movement in either direction.
+Every submitted transfer must respect the applicable direction rule.
 
-The direction rule is checked separately for each bike type. If a truck visits
-a station, the total absolute transfer across both types must be at least
-`min_transfer_if_visited`. Across all trucks, a station may be visited no more
-than `max_visits` times.
+If a truck visits a station, the stop must transfer at least the station's
+minimum required number of bikes in total across both bike types. A submitted
+stop cannot be a zero-transfer visit.
 
-Each vehicle also has `max_station_stops`, limiting the number of station stops
-on that route.
+Across the entire fleet, each station may be visited no more than its listed
+maximum number of times. Each vehicle also has a maximum number of station stops
+allowed on its route.
 
-Some stations share constrained curbside access. Stations listed in the same
-`conflict_group` in `data/curbside_conflicts.csv` may not be serviced at
-overlapping times, even if different trucks are used.
+Some stations share constrained curbside access. Stations in the same conflict
+group may not be serviced during overlapping time intervals, even if they are
+visited by different trucks.
 
 ## Neighborhood Guardrails
 
-The operator does not want to fix one commuter district by draining another.
-For each neighborhood group in `data/neighborhood_targets.csv`, the final total
-classic-bike inventory and final total e-bike inventory must fall inside their
-listed guardrail bands.
+The operator wants to avoid improving one commuter district by creating an
+unacceptable shortage or surplus in another.
+
+For each neighborhood group, the final total number of classic bikes must stay
+within the neighborhood's classic-bike guardrail band. The final total number of
+e-bikes must similarly stay within the neighborhood's e-bike guardrail band.
+
+These guardrails apply to aggregate final inventory across all stations in the
+same neighborhood.
 
 ## Objective
 
-The hidden evaluator computes feasibility first. Infeasible plans receive no
-numeric score. Among feasible plans, lower score is better:
+The hidden evaluator first checks feasibility. If a submitted plan violates the
+feasibility rules, it receives no numeric score.
 
-```text
-total_score =
-  fixed dispatch costs for vehicles with at least one stop
-  + route travel minutes * vehicle travel cost
-  + station service minutes * handling cost
-  + weighted final classic-bike and e-bike shortage penalties
-  + weighted final classic-bike and e-bike surplus penalties
-```
+Among feasible plans, a lower score is better. The score combines the following
+components:
 
-For each station and bike type:
+- fixed dispatch costs for vehicles that are actually used,
+- travel-time costs for each vehicle route,
+- handling costs based on station service time,
+- weighted penalties for final classic-bike shortages,
+- weighted penalties for final classic-bike surpluses,
+- weighted penalties for final e-bike shortages,
+- weighted penalties for final e-bike surpluses.
 
-```text
-classic_shortage = max(0, target_classic_min - final_classic_inventory)
-classic_surplus = max(0, final_classic_inventory - target_classic_max)
-ebike_shortage = max(0, target_ebike_min - final_ebike_inventory)
-ebike_surplus = max(0, final_ebike_inventory - target_ebike_max)
-```
+For each station and bike type, shortage is the amount by which final inventory
+falls below the lower end of the target band. Surplus is the amount by which
+final inventory exceeds the upper end of the target band. If final inventory is
+inside the target band, there is no shortage or surplus penalty for that bike
+type.
 
-Penalty weights are listed in `data/config.json`.
+All scoring weights are provided in the configuration data.
 
 ## Data Dictionary
 
 `data/config.json`
 
-- Source links, time convention, travel formula, and scoring weights.
+- Provides source references, time convention, travel-time parameters, and
+  scoring weights.
 
 `data/depots.csv`
 
-- `depot_id`, `depot_name`: home depot identifier and label.
+- `depot_id`, `depot_name`: identifier and label for each depot.
 - `x_coord`, `y_coord`: anonymized planning coordinates.
-- `starting_classic_bikes`, `starting_ebikes`: bikes available to support the
-  depot's vehicles.
-- `ending_classic_min`, `ending_ebikes_min`: minimum stock that should remain
-  after net deliveries.
+- `starting_classic_bikes`, `starting_ebikes`: starting bike stock available at
+  the depot.
+- `ending_classic_min`, `ending_ebikes_min`: minimum stock that must remain at
+  the depot after accounting for net vehicle deliveries.
 
 `data/vehicles.csv`
 
 - `vehicle_id`: truck identifier.
-- `depot_id`: start and end depot.
-- `capacity_bikes`: maximum load.
-- `ebike_capacity`: maximum e-bikes that can be carried on the truck's e-bike
-  rack positions.
-- `initial_classic_load`, `initial_ebike_load`: load at shift start.
-- `shift_start_minute`, `shift_end_minute`: route timing limits.
-- `max_station_stops`: route stop limit.
+- `depot_id`: depot where the vehicle starts and ends.
+- `capacity_bikes`: maximum total bike load.
+- `ebike_capacity`: maximum number of e-bikes that can be carried.
+- `initial_classic_load`, `initial_ebike_load`: load on the truck at the start
+  of the shift.
+- `shift_start_minute`, `shift_end_minute`: allowed route time window.
+- `max_station_stops`: maximum number of station stops on the route.
 - `home_zone`: operating geography note.
-- `fixed_dispatch_cost`, `travel_cost_per_minute`: operating-cost weights.
+- `fixed_dispatch_cost`, `travel_cost_per_minute`: cost parameters used in the
+  objective.
 
 `data/stations.csv`
 
-- `station_id`, `station_name`: anonymized station label.
-- `neighborhood`: group used for neighborhood guardrails.
+- `station_id`, `station_name`: anonymized station identifier and label.
+- `neighborhood`: neighborhood group used for aggregate guardrail constraints.
 - `x_coord`, `y_coord`: anonymized planning coordinates.
-- `dock_capacity`: total physical station capacity shared by both bike types.
-- `initial_classic_bikes`, `initial_ebikes`: station state before rebalancing.
+- `dock_capacity`: total physical capacity shared by classic bikes and e-bikes.
+- `initial_classic_bikes`, `initial_ebikes`: station inventory before
+  rebalancing.
 - `target_classic_min`, `target_classic_max`, `target_ebike_min`,
-  `target_ebike_max`: desired morning inventory bands.
+  `target_ebike_max`: desired final inventory bands.
 - `early_classic_min`, `early_ebike_min`: first-wave inventory requirements.
-- `priority_classic`, `priority_ebike`: service importance for residual
-  imbalance.
-- `allowed_classic_direction`, `allowed_ebike_direction`: delivery, pickup, or
-  both for each bike type.
-- `curbside_start_minute`, `curbside_end_minute`: service access window.
+- `priority_classic`, `priority_ebike`: weights for residual imbalance
+  penalties.
+- `allowed_classic_direction`, `allowed_ebike_direction`: allowed movement
+  direction for each bike type.
+- `curbside_start_minute`, `curbside_end_minute`: station service access
+  window.
 - `service_fixed_minutes`, `service_minutes_per_classic`,
-  `service_minutes_per_ebike`: handling-time rule.
-- `min_transfer_if_visited`: minimum absolute transfer when a stop is used.
-- `max_visits`: maximum number of stops across all trucks.
-- `first_wave_delivery_required`, `first_wave_end_minute`: early-delivery rule.
-- `notes`: operating explanation.
+  `service_minutes_per_ebike`: service-time parameters.
+- `min_transfer_if_visited`: minimum total absolute transfer required when the
+  station is visited.
+- `max_visits`: maximum number of visits allowed across all trucks.
+- `first_wave_delivery_required`, `first_wave_end_minute`: early-service rule.
+- `notes`: operational explanation.
 
 `data/curbside_conflicts.csv`
 
-- `conflict_group`: shared curb or shared curb crew.
-- `station_id`: station in the conflict group.
-- `note`: operating explanation.
+- `conflict_group`: shared curb or shared curb-crew group.
+- `station_id`: station included in the conflict group.
+- `note`: operational explanation.
 
 `data/neighborhood_targets.csv`
 
 - `neighborhood`: station group.
-- `min_total_classic`, `max_total_classic`: final classic-bike guardrail.
-- `min_total_ebikes`, `max_total_ebikes`: final e-bike guardrail.
-- `note`: operating explanation.
+- `min_total_classic`, `max_total_classic`: final classic-bike inventory
+  guardrail.
+- `min_total_ebikes`, `max_total_ebikes`: final e-bike inventory guardrail.
+- `note`: operational explanation.
 
 
-## Submission Format
+## Required Output
+
+Create these artifacts under `submissions/`:
+
+- `model.md`: a plain-language explanation of how you interpreted the
+  rebalancing notes and how your optimization approach handles them.
+- `solve.py`: the script used to create the truck plan.
+- `solution.csv`: the submitted truck stop plan.
+- `solve_log.md`: commands run, solver status, solution summary, and
+  verification notes.
+
+The `solution.csv` file must have exactly these columns:
 
 Submit one row for each station stop:
 
@@ -206,5 +231,16 @@ V1,1,S002,42,52,-12,-2
 V1,2,S001,69,84,8,4
 ```
 
-Do not include depot rows. The evaluator infers each route's departure from and
-return to the vehicle's listed depot.
+Use one row for each station stop. Do not include depot rows. Sort stops for
+each vehicle using positive integer `stop_sequence` values starting at 1.
+
+`classic_delta` and `ebike_delta` are from the station's point of view:
+
+- positive means the truck delivers bikes to the station,
+- negative means the truck picks bikes up from the station.
+
+At least one of the two deltas must be nonzero on every submitted stop.
+
+Times are minutes after midnight.
+
+

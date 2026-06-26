@@ -1,3 +1,13 @@
+# Agent Brief: Fuel Tanker Compartment Routing
+
+You are planning one day of liquid-fuel replenishment for a regional terminal. Read `/app/PROBLEM_STATEMENT.md` and every file under `/app/data/`, build a model or a strong hybrid method, and submit all required files under `/app/submissions`.
+
+Required files:
+- `/app/submissions/model.md`
+- `/app/submissions/solve.py`
+- `/app/submissions/solve_log.md`
+- `/app/submissions/solution.json`
+
 # Fuel Tanker Compartment Routing
 
 A fuel distributor must replenish petrol stations from one terminal during a single operating day. The dispatcher must decide which tanker performs each trip, when the tanker is loaded at the terminal rack, which stations the trip visits, how the ordered fuel items are assigned to physical tank compartments, and how much of each order is delivered.
@@ -37,7 +47,7 @@ Fuel must be assigned to physical compartments. A compartment can carry at most 
 
 Station arrivals must fall within the station delivery windows. Arriving after a station's preferred latest time but before its hard latest time is allowed with a penalty. Service time includes a fixed station setup plus product-specific unloading time. If continuous on-duty time between the departure from depot or a qualifying rest stop and a later departure exceeds the configured driver threshold, insert a rest stop with the required break duration.
 
-Some stations have product pairing rules. If a row in `station_product_rules.csv` marks a product pair as `same_trip_required`, both products must arrive in the same trip when both are ordered by that station.
+Some stations have product pairing rules. When a station's pairing rule links two ordered products, both products must arrive on the same tanker trip and at the same station visit.
 
 ## Submission Schema
 

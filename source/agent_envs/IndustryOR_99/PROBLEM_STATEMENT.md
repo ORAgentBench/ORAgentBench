@@ -1,4 +1,8 @@
 # Mission-Profile Reliability Planning
+You are an optimization agent helping Reliant Controls choose spare levels for
+an industrial control unit. Each component class has a table mapping spare
+level to achieved reliability. Because the system is serial, every component
+class must work for the whole unit to work.
 
 Reliant Controls is preparing a rugged industrial control unit for a customer
 site where field repairs are expensive. The unit contains several component
@@ -30,22 +34,32 @@ humid standby conditions.
 - `supplier_limits.csv` gives supplier concentration limits.
 - `interface_balance_rules.csv` lists pairs of component classes whose spare
   levels must stay operationally balanced.
+- `qualification_bundles.csv` lists additional qualification work triggered by
+  certain higher spare configurations.
+- `common_cause_groups.csv` lists redundancy groups that must retain sufficient
+  supplier and installation-zone diversity when heavily provisioned.
+- `maintenance_kits.csv` lists compatible spare-count bands for field-service
+  kits.
 
-## Required Plan
+## Required Output
 
-Create `submissions/solution.csv` with the exact schema:
+Create:
+
+- `submissions/solution.csv`
+- `submissions/model.md`
+- `submissions/solve_log.md`
+
+Your `solution.csv` must use this exact schema:
 
 ```csv
 component_id,spare_level
 C01,2
 ```
 
-There must be exactly one row for every component in `components.csv`.
-
 ## Feasibility Rules
 
-- The selected `spare_level` for each component must appear in
-  `reliability_by_spare_level.csv`.
+- For each component, choose one of the spare configurations published in the
+  component reliability table.
 - Total spare-parts procurement cost plus any high-redundancy qualification
   surcharge must not exceed the published budget.
 - Total spare-parts weight plus any high-redundancy qualification weight must
@@ -63,4 +77,10 @@ There must be exactly one row for every component in `components.csv`.
 - The objective value is the minimum system reliability across all published
   mission profiles.
 
-Additional operational realism is captured in `qualification_bundles.csv`, `common_cause_groups.csv`, and `maintenance_kits.csv`. High-redundancy component choices may trigger qualification cost and weight, common-cause groups require diversified active redundancy, and maintenance kits impose compatible spare-count bands.
+The additional qualification, common-cause, and maintenance-kit rules are
+binding. High-redundancy choices may require extra qualification cost and
+weight. Certain higher spare configurations may require further qualification
+cost and weight. Once a common-cause group's active redundancy reaches its
+published trigger, the selected components must retain the required supplier
+and installation-zone diversity. Each maintenance kit must remain within its
+compatible total-spare band.

@@ -1,13 +1,24 @@
 # Problem Statement
+You are an optimization modeling agent working on a real-world oriented
+three-dimensional bin packing benchmark. Your task is to inspect the local
+files, understand the loading instructions, and submit a feasible packing plan
 
 ## Background
 
-The benchmark comes from the Data in Brief article "Benchmark dataset and
-instance generator for real-world three-dimensional bin packing problems". The
-article provides 12 3D bin packing instances designed for quantum and hybrid
-optimization experiments. This environment uses `3dBPP_11`, one of the two
-smallest instances, with 38 physical cases and all of the real-world oriented
-rule families active.
+There are two identical bins of size 900 x 900 x 900. The 38 physical cases are
+expanded in `data/cases.csv` from the 10 item categories in `data/items.csv`.
+Each case may be rotated into any of the six axis-aligned orientations.
+
+The packing must be physically feasible: each case must be inside exactly one
+bin and cases in the same bin must not overlap. Each bin has a maximum total
+weight of 800. Additional rules from the paper require certain item categories
+to be colocated, certain categories to be separated, and non-heavy categories to
+be above heavy categories when they share a bin.
+
+The warehouse team also added practical loading rules: upper cases need enough
+support underneath, fragile or weak cargo must not be crushed, and the driver
+must be able to unload earlier stops before later stops without digging through
+the load.
 
 ## Business Goal
 
@@ -37,21 +48,17 @@ because the source article gives a target point but not a tolerance.
 4. Any two cases in the same bin must be non-overlapping. They may touch faces
    or edges, but they cannot occupy the same physical space.
 
-5. The total weight assigned to each bin must not exceed `max_weight` in
-   `data/bins.csv`.
+5. The total weight assigned to a bin must remain within that bin's published
+   carrying capacity.
 
-6. A positive-affinity row in `data/affinities.csv` means all physical cases of
-   those two item categories must be stored in the same bin. In this instance,
-   item 0 must be colocated with item 3 and item 8.
+6. Item-category pairs identified for colocation must have all of their physical
+   cases stored together in one bin.
 
-7. An incompatibility row in `data/affinities.csv` means no bin may contain both
-   item categories. In this instance, item 7 is incompatible with item 9.
+7. Item-category pairs identified as incompatible may not share a bin.
 
-8. A row in `data/relative_positions.csv` with `relation_code = 6` means the
-   first item category must be above the second item category whenever two
-   physical cases from those categories share a bin. In this instance, item
-   categories 0 and 7 are the heavy categories; the listed non-heavy categories
-   must be placed above them when colocated.
+8. The relative-position rules identify an upper category and a lower category.
+   Whenever physical cases from such a pair share a bin, every case from the
+   upper category must be placed above every case from the lower category.
 
 ## Warehouse Handling Notes
 
@@ -72,8 +79,8 @@ below it can jointly count as support.
 Some item categories are marked fragile in `data/handling_rules.csv`. Nothing
 should be placed over a fragile case in the same vertical footprint. Other
 categories are not fragile, but still have a maximum amount of cargo they are
-allowed to carry above them. Use the `max_stack_load` value as the supervisor's
-limit for how much weight may sit over that item category.
+allowed to carry above them. Use each category's published load-bearing limit
+for the total weight that may sit over one of its cases.
 
 ### Load in the order the driver unloads
 
@@ -91,20 +98,13 @@ grouped together.
 
 `data/config.json`
 
-- `instance_id`: source benchmark instance.
-- `num_bins`: number of bins available.
-- `bin_dimensions`: bin length, width, and height.
-- `max_bin_weight`: weight capacity of each bin.
-- `center_of_mass_target`: load-balancing target.
-- `orientation_policy`: allowed rotations.
-- `objective`: checker scoring settings.
+- Summarizes the source instance, available bins, orientation policy, and
+  scoring settings.
 
 `data/bins.csv`
 
-- `bin_id`: bin identifier.
-- `length`, `width`, `height`: dimensions of each bin.
-- `max_weight`: maximum total weight for assigned cases.
-- `center_of_mass_target_x`, `center_of_mass_target_y`: load-balancing target.
+- Identifies the available bins and publishes their dimensions, carrying
+  capacities, and load-balancing targets.
 
 `data/items.csv`
 
@@ -120,27 +120,23 @@ grouped together.
 
 `data/affinities.csv`
 
-- `rule_type = positive`: the listed categories must be in the same bin.
-- `rule_type = incompatible`: the listed categories cannot share a bin.
+- Lists item-category pair relationships, together with a plain-language
+  description of the required colocation or separation.
 
 `data/relative_positions.csv`
 
-- `relation_code = 6`: first listed category must be above the second listed
-  category when they share a bin.
+- Lists vertical ordering requirements between item-category pairs, together
+  with their plain-language interpretations.
 
 `data/handling_rules.csv`
 
-- `fragile`: whether the item category may have anything above it.
-- `max_stack_load`: maximum weight allowed above a case of this item category.
-- `min_support_coverage`: minimum share of the bottom footprint that should
-  have cargo underneath when the case is not on the floor.
-- `handling_note`: plain-language note from the warehouse team.
+- Publishes each item category's fragility status, load-bearing limit, support
+  expectation, and warehouse handling note.
 
 `data/delivery_stops.csv`
 
-- `stop_id`: delivery stop.
-- `unload_sequence`: lower numbers are unloaded first.
-- `door_side`: side used by the driver to unload the bin.
+- Lists the delivery stops in unloading order and identifies the unloading
+  side of the bin.
 
 `data/case_destinations.csv`
 
@@ -151,10 +147,23 @@ grouped together.
 ## Expected Work
 
 Before submitting, write down how you understood the packing job in
-`submissions/model.md`, including the ordinary fit rules and the warehouse
-handling notes. Use plain language for your interpretation; the goal is to show
+`submissions/model.md`, the goal is to show
 that you understood the customer's loading requirements before producing a
 coordinate plan. Then produce `submissions/solution.csv`.
 
 The final `submissions/solution.csv` must be checkable without depending on
 your solver state.
+
+## Required Output
+
+Create `submissions/solution.csv` with exactly these columns:
+
+```csv
+case_id,item_id,bin_id,x,y,z,x_size,y_size,z_size
+```
+
+Each row gives the local placement of one physical case in its selected bin.
+The submitted item category must be the category assigned to that physical
+case in the public case list.
+The three submitted size fields must match one allowed rotation of that case's
+original length, width, and height.

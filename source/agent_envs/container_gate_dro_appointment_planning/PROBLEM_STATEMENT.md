@@ -1,5 +1,13 @@
 # Container Gate DRO Appointment Planning
 
+You are advising the landside planning team for a medium-size container
+terminal. Build a same-day appointment plan that controls truck arrivals before
+the operating scenario is known, then provide a scenario response plan that
+shows how the terminal would admit and serve trucks after demand and yard
+capacity conditions are revealed.
+
+# Container Gate DRO Appointment Planning
+
 ## Planning Goal
 
 A container terminal must publish truck appointment quotas for a single day
@@ -67,18 +75,17 @@ All values must be nonnegative integers. Missing rows are treated as zero.
 Quota and team rows are first-stage decisions. They must be identical for all
 scenarios because they are committed before the scenario is known.
 
-Truck quotas may only be offered in the `allowed_slots` listed for that truck
+Truck quotas may only be offered in appointment windows approved for that truck
 class. Each slot has a minimum total quota, and the full-day quota total must
-stay within the minimum and maximum totals in `config.json`. The total quota
-from one slot to the next cannot change too abruptly; this reflects how
-drayage carriers and traffic control staff react badly to sharp published
-appointment swings.
+stay within the configured day-level lower and upper bounds. The total quota
+from one slot to the next cannot change too abruptly; this reflects how drayage
+carriers and traffic control staff react badly to sharp published appointment
+swings.
 
-Extra yard teams are limited by each block's `max_extra_teams` and by the
-slot-wide `max_extra_teams_per_slot` in `config.json`. Related yard blocks may
-also draw from a shared swing-team pool. For each row in `team_pool_limits.csv`,
-the sum of extra teams placed on the listed blocks in that slot must respect the
-pool cap.
+Extra yard teams are limited by the receiving block's staffing allowance and by
+the terminal-wide limit for each slot. Related yard blocks may also draw from a
+shared swing-team pool. For each shared pool and slot, the total extra teams
+placed on the blocks that borrow from that pool must respect the pool cap.
 
 In each scenario, admitted trucks for a class and slot cannot exceed both the
 published quota and the realized demand. The total admitted volume in a slot
@@ -87,29 +94,27 @@ must respect the slot's reefer inspection limit, and total drayage exposure in
 the slot must respect the slot exposure cap.
 
 Some classes use the same manual inspection lane, escort crew, or fire-marshal
-clearance channel. For every row in `slot_class_mix_limits.csv`, the total
-admissions of the listed classes in that slot must not exceed the listed cap.
-This can bind even when the ordinary gate capacity and reefer limit still have
-room.
+clearance channel. For each such shared channel in a slot, the combined
+admissions of the affected truck classes must not exceed the channel cap. This
+can bind even when the ordinary gate capacity and reefer limit still have room.
 
 Every admitted truck must eventually be served by an eligible yard block. A
-truck class may be served only by the blocks listed in
-`class_block_eligibility.csv`, and no service may occur after that class's
-`latest_service_slot`. Service before admission is not allowed: for every
-scenario, class, and time prefix, cumulative service cannot exceed cumulative
-admissions. The remaining cumulative admitted-but-not-served trucks form the
-terminal queue, and it must stay within each slot's queue limit.
+truck class may be served only by yard blocks qualified for that flow, and no
+service may occur after that class's final allowable service slot. Service
+before admission is not allowed: for every scenario, class, and time prefix,
+cumulative service cannot exceed cumulative admissions. The remaining
+cumulative admitted-but-not-served trucks form the terminal queue, and it must
+stay within each slot's queue limit.
 
-Some export, reefer, hazardous, and out-of-gauge classes carry
-`cutoff_zero_queue = 1`. For these classes, no admitted truck may remain in the
-queue after its latest service slot. This models rail cutoff, documentation,
-escort, or inspection clearance deadlines.
+Some export, reefer, hazardous, and out-of-gauge classes have hard cutoff
+discipline. For these classes, no admitted truck may remain in the queue once
+the applicable cutoff slot has been reached. This models rail cutoff,
+documentation, escort, or inspection clearance deadlines.
 
-Some operating scenarios also contain hard service commitments, listed in
-`scenario_service_commitments.csv`. These rows represent rail closeout,
-customs-exam release, escort booking, or hazardous-material clearance promises.
-For each row, cumulative service for the listed scenario and class must reach
-the listed minimum by the specified slot.
+Some operating scenarios also contain hard service commitments. These represent
+rail closeout, customs-exam release, escort booking, or hazardous-material
+clearance promises. For each commitment, cumulative service for the affected
+scenario and truck class must reach the promised minimum by the promised slot.
 
 Each yard block and scenario-slot has limited work capacity. Base block
 capacity is adjusted by the scenario multiplier and by any extra teams assigned
@@ -124,8 +129,8 @@ submissions, lower score is better.
 The fixed cost includes appointment administration and the cost of extra yard
 teams. Each scenario cost includes handling cost, penalties for demand that is
 not admitted, and queue waiting cost. Scenario costs are combined using the
-empirical probabilities and an additional tail-risk term controlled by
-`tail_risk_alpha` and `tail_risk_weight` in `config.json`.
+empirical probabilities and an additional tail-risk term from the configured
+stress rule.
 
 Do not include rows for nonexistent classes, blocks, slots, scenarios, or row
 types. Do not write negative or fractional truck counts.

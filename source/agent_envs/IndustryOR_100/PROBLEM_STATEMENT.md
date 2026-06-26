@@ -26,6 +26,11 @@ published shared-risk group is lost.
   backup reservation fractions, objective weights, latency ceilings, bandwidth
   floors, and any primary-carrier policy.
 - `service_policy.csv` summarizes the operational rules in table form.
+- `spectrum_slots.csv` lists the protected transport slots available for path
+  assignment.
+- `link_slot_availability.csv` identifies which slots can be used on each link.
+- `regenerator_sites.csv` lists sites that can support optical regeneration for
+  operational context.
 
 ## Required Output
 
@@ -62,8 +67,8 @@ integers inside each `(service_id, path_type)` pair.
   same nonempty shared-risk group.
 - The primary and backup latency ceilings and bottleneck floors are
   service-specific.
-- A service with a named `primary_forbidden_provider` may not use that carrier
-  on its primary path.
+- If a service names a carrier that is prohibited for its primary traffic, its
+  primary path may not use links from that carrier.
 - Shared link capacity is reserved across all services. A primary path consumes
   the service's committed bandwidth on each used link. A backup path consumes
   the service's committed bandwidth multiplied by its backup reservation
@@ -78,4 +83,7 @@ integers inside each `(service_id, path_type)` pair.
 - The objective value is the sum of each service's objective weight multiplied
   by that service's primary-path bottleneck bandwidth.
 
-Spectrum-slot realism: each submitted path row must include `slot_id`. The same path must keep one continuous slot across every link, primary and backup for a service must use different slots, and `link_slot_availability.csv` publishes which slots are usable on each link. Regenerator sites are listed in `regenerator_sites.csv` for operational context.
+Each path must use one continuous protected transport slot across all of its
+links, and a service's primary and backup paths must use different slots. A
+slot may be assigned only where the published link-slot availability permits
+it. Include the selected slot in every submitted path row.

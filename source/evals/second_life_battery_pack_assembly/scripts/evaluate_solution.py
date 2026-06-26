@@ -45,6 +45,7 @@ def evaluate(solution_path: Path, env_dir: Path = DEFAULT_ENV_DIR) -> dict:
     data = load_data(env_dir)
     tol = float(data["config"]["feasibility_tolerance"])
     integer_tol = float(data["config"].get("integer_tolerance", 1e-5))
+    warranty_risk_cost_scale = float(data["config"].get("warranty_risk_cost_scale", 35.0))
     errors: list[str] = []
     setup: defaultdict[tuple[str, str], float] = defaultdict(float)
     build: defaultdict[tuple[str, str, str], float] = defaultdict(float)
@@ -134,7 +135,10 @@ def evaluate(solution_path: Path, env_dir: Path = DEFAULT_ENV_DIR) -> dict:
         profit += packs * float(order["revenue_per_pack"])
         profit -= cells * float(lot["cell_cost"])
         profit -= hours * float(data["lines"][line_id]["variable_cost_per_hour"])
-        profit -= packs * (float(compat["test_cost_per_pack"]) + 35.0 * float(lot["warranty_factor"]))
+        profit -= packs * (
+            float(compat["test_cost_per_pack"])
+            + warranty_risk_cost_scale * float(lot["warranty_factor"])
+        )
 
     for line_id, row in data["lines"].items():
         if line_hours[line_id] > float(row["available_hours"]) + tol:

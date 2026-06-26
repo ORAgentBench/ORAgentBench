@@ -91,7 +91,12 @@ def build_model(env_dir: Path = DEFAULT_ENV_DIR):
         for (line_id, order_id, lot_id), var in build.items()
     )
     objective -= quicksum(
-        var * (float(data["compat"][order_id, lot_id]["test_cost_per_pack"]) + 35.0 * float(data["lots"][lot_id]["warranty_factor"]))
+        var
+        * (
+            float(data["compat"][order_id, lot_id]["test_cost_per_pack"])
+            + float(data["config"].get("warranty_risk_cost_scale", 35.0))
+            * float(data["lots"][lot_id]["warranty_factor"])
+        )
         for (line_id, order_id, lot_id), var in build.items()
     )
     objective -= quicksum(

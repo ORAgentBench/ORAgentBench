@@ -1,51 +1,59 @@
+# Agent Brief: Low-Stress Cycling Network Design
+
+You are an optimization modeling agent working for a city transportation team.
+Your task is to inspect the local files, understand the planning rules, build a
+mathematical optimization model, solve the provided instance, and submit an
+infrastructure plan.
+
 # Problem Statement
 
 ## Background
 
-The city transportation division is preparing a near-term low-stress cycling
-investment program. The setting follows the structure of recent cycling-network
-design papers: the city selects infrastructure projects, then residents respond
-by choosing shortest feasible low-stress cycling routes between residential
-origins and job/service destinations.
+The city has a directed cycling network. Low-stress links are already usable.
+High-stress links become usable only if their edge-upgrade projects are
+selected, and upgraded high-stress links touching high-stress nodes must also
+satisfy the node passability rule.
 
-The instance is a medium-size stylized planning district with corridors,
-barrier crossings, arterial links, and stressful intersections. It is designed
-to test whether an optimization agent can translate a realistic natural
-language planning brief into a mathematical model. The hard part is not the raw
-data size; it is correctly modeling the interaction between project selection,
-route feasibility, shortest-path response, accessibility decay, and planning
-side constraints.
+Residents choose shortest usable low-stress routes. The city values access to
+jobs/services using a piecewise-linear travel-time impedance function, not a
+simple binary time threshold. The project portfolio must also satisfy multiple
+planning side constraints: edge budget, node budget, capital budget, project
+count, downtown disruption limit, equity capital share, project dependencies,
+bridge feeder rules, and corridor delivery commitments.
 
 ## Business Goal
+The city wants to select a portfolio of cycling infrastructure projects that
+improves access to jobs and services by usable low-stress bicycle routes.
 
-Select a set of candidate projects that maximizes weighted access to jobs and
-services by low-stress bicycle routes.
+A project portfolio determines which high-stress links and high-stress nodes can
+be used in the bicycle network. Once the selected projects are applied,
+residents are assumed to choose the shortest usable low-stress route for each
+origin-destination pair.
 
-For each OD pair \(k\), cyclists use the shortest currently usable route. If no
-usable route has positive accessibility value, that OD contributes zero. If the
-shortest usable travel time is \(t_k\), the OD contribution is:
+Each OD pair contributes value according to three factors:
 
-\[
-\text{resident\_weight}_k \times \text{job\_opportunities}_k \times I(t_k)
-\]
+- the number of residents represented by the origin,
+- the number of jobs or services represented by the destination,
+- the accessibility value of the shortest usable bicycle travel time.
 
-where \(I(t)\) is the piecewise-linear impedance function in
-`data/config.json`:
+Accessibility is not treated as a simple yes-or-no threshold. Instead, it
+declines gradually as travel time increases. Short trips receive the highest
+accessibility value, medium-length trips receive reduced value, and trips beyond
+the maximum useful travel-time threshold receive no accessibility value. If no
+usable route exists for an OD pair, that OD pair also contributes no value.
 
-\[
-I(t)=
-\begin{cases}
-1 - s_1 t, & 0 \le t \le T_1,\\
-1 - s_1 T_1 - s_2(t-T_1), & T_1 < t < T_2,\\
-0, & t \ge T_2 \text{ or no usable route exists.}
-\end{cases}
-\]
+The total benefit of a project portfolio is the weighted sum of accessibility
+contributions across all OD pairs in `data/od_pairs.csv`.
 
-The objective is the scenario-weighted sum of OD contributions over all rows in
-`data/od_pairs.csv`. Resilience scenarios in `data/resilience_scenarios.csv`
-remove listed corridors or facility types before shortest paths are recomputed,
-so a selected program must perform well under normal operations and credible
-maintenance or incident closures.
+The plan must also be evaluated under resilience scenarios. Each scenario removes
+specified corridors or facility types before shortest paths are recomputed. This
+means the selected project portfolio should not only perform well under normal
+conditions, but should also preserve useful low-stress access when credible
+maintenance closures or incident-related disruptions occur.
+
+The optimization objective is to maximize the scenario-weighted total
+accessibility benefit while satisfying all project budget, dependency, equity,
+disruption, and corridor-commitment requirements.
 
 ## Network Usability Rules
 
@@ -54,8 +62,8 @@ usable under the selected projects.
 
 1. Low-stress edges are always usable.
 
-2. A high-stress edge is usable only if its edge-upgrade project
-   `required_project_id` is selected.
+2. A high-stress edge is usable only if the corresponding link-upgrade project
+   for that edge is selected.
 
 3. Low-stress edges remain usable even if they touch a high-stress node. The
    node rules below only restrict upgraded high-stress edges.
@@ -63,44 +71,57 @@ usable under the selected projects.
 4. When a path uses an upgraded high-stress edge incident to a high-stress node,
    that node must be passable. A high-stress node is passable if either:
 
-- its own node-treatment project `node_project_id` is selected, or
+- its own protected-intersection or node-treatment project is selected, or
 - all high-stress edge-upgrade projects incident to that node are selected.
 
 The second case is an exception used by planners for fully rebuilt junctions:
 if every high-stress approach to a junction is upgraded, the individual
 protected-intersection treatment is no longer mandatory for routing.
 
+
 ## Planning Constraints
 
-A valid investment plan must satisfy all of the following.
+A valid investment plan must choose only projects that are available in the
+candidate project set. The plan may include both link-upgrade projects and
+node-treatment projects, but every selected project must be part of the defined
+planning portfolio.
 
-- Select only project IDs listed in `data/projects.csv`.
-- Edge-upgrade budget: total `cost_km_equivalent` for projects with
-  `project_type = edge_upgrade` must not exceed
-  `edge_budget_km_equivalent`.
-- Node-treatment budget: total `cost_km_equivalent` for projects with
-  `project_type = node_treatment` must not exceed
-  `node_budget_km_equivalent`.
-- Capital budget: total `capex_mcad` over all selected projects must not exceed
-  `capex_budget_mcad`.
-- Project-count limit: the number of selected projects must not exceed
-  `max_total_projects`.
-- Downtown disruption limit: the number of selected projects with
-  `disruption_zone = downtown` must not exceed
-  `max_downtown_disruption_projects`.
-- Equity capital rule: if any project is selected, then selected projects with
-  `equity_priority = 1` must account for at least
-  `min_equity_capex_fraction` of total selected `capex_mcad`.
-- Project dependencies: every row in `data/project_dependencies.csv` must be
-  enforced. If `project_id` is selected, then `requires_project_id` must also be
-  selected.
-- Corridor commitments: every row in `data/corridor_commitments.csv` must be
-  enforced. These include visible buildout commitments for resilience corridors such as the west-central north-south relief route. Count selected projects with the listed `corridor_id`; the count
-  must be at least `min_selected_projects`.
-- Resilience scenarios: for every row in `data/resilience_scenarios.csv`,
-  remove the listed blocked corridors and facility types, recompute shortest
-  usable routes, and weight that scenario's OD contributions by
-  `scenario_weight`.
+The selected portfolio must remain within the available implementation resources.
+This includes separate limits for linear cycling-link upgrades and intersection
+or node treatments, as well as an overall capital budget for the full program.
+
+The plan must also respect practical delivery limits. The total number of
+selected projects cannot exceed the maximum number the city is willing to manage
+in this planning cycle. In addition, projects that create construction
+disruption in sensitive areas, such as downtown, are limited so that the
+portfolio remains deliverable and politically acceptable.
+
+Equity requirements must be satisfied whenever the city selects any projects.
+If the portfolio is nonempty, a sufficient share of the selected capital
+investment must be allocated to projects that serve equity-priority areas or
+equity-priority travel needs.
+
+Project dependency rules must be enforced. If one selected project relies on
+another project to be useful, safe, or constructible, then the supporting project
+must also be included in the portfolio.
+
+Bridge and underpass connector projects need usable approaches on both sides.
+When the portfolio selects one of these barrier-crossing projects, each landing
+side must include enough eligible feeder or node-treatment projects to make the
+connector function as part of the low-stress network.
+
+The plan must also honor corridor delivery commitments. For corridors with
+visible buildout requirements, the selected portfolio must include enough
+projects from those corridors to meet the required minimum level of investment
+or continuity.
+
+Finally, the selected network must be evaluated under resilience scenarios.
+Under each scenario, specified corridors or facility types are treated as
+unavailable before shortest usable cycling routes are recomputed. The portfolio's
+accessibility benefit is then weighted by the importance of that scenario. As a
+result, the chosen projects should provide value not only under normal operating
+conditions, but also when plausible closures, maintenance events, or disruptions
+affect parts of the network.
 
 ## Data Dictionary
 
@@ -167,6 +188,10 @@ A valid investment plan must satisfy all of the following.
 - `requires_project_id`: project that must also be selected.
 - `rule_note`: business explanation for the dependency.
 
+`data/bridge_feeder_rules.csv`
+
+- Feeder and node-treatment requirements for bridge or underpass connector landings.
+
 `data/resilience_scenarios.csv`
 
 - `scenario_id`: scenario key.
@@ -180,18 +205,18 @@ A valid investment plan must satisfy all of the following.
 - `min_selected_projects`: minimum selected projects from that corridor.
 - `reason`: operating explanation.
 
-## Expected Modeling Work
+## Required Output
 
-Before solving, build a mathematical model that explicitly defines:
+Create:
 
-- project-selection variables,
-- route or accessibility variables for OD pairs,
-- the objective with the impedance function,
-- project budget and planning side constraints,
-- shortest-path or path-selection logic under the selected infrastructure,
-- high-stress edge and high-stress node passability rules,
-- dependency, corridor commitment, and equity constraints.
+- `submissions/model.md`
+- `submissions/solution.json`
+- `submissions/solve_log.md`
 
-You may solve the model directly as a MILP, use a path-based reformulation, or
-combine optimization with exact shortest-path evaluation, but the final
-submitted project set must be feasible under the rules above.
+The solution JSON must have this form:
+
+```json
+{
+  "selected_projects": ["PE_01", "PN_N22"]
+}
+```

@@ -1,3 +1,12 @@
+# Agent Brief: Green Hydrogen Hub Resilience Planning
+
+You are helping a regional clean-energy authority prepare a one-day operating
+and resilience plan for a network of green hydrogen production hubs. The
+network serves transit depots, critical backup-power customers, port drayage,
+an industrial pilot, and airport ground equipment. Renewable power, demand,
+water permits, module derates, and road capacity all vary across the supplied
+stress scenarios.
+
 # Green Hydrogen Hub Resilience Planning
 
 ## Planning Goal
@@ -103,7 +112,22 @@ large cold-start model.
 
 ## Submission Format
 
-Create `submissions/solution.json`.
+Create `submissions/solution.json`. The top-level `solution.json` object must contain:
+
+```json
+{
+  "infrastructure": [],
+  "operations": [],
+  "deliveries": [],
+  "shortfalls": []
+}
+```
+
+Use one `infrastructure` row for every production site. Use one `operations`
+row for every scenario, hour, and site. Use one `shortfalls` row for every
+scenario, hour, and customer. `deliveries` may be sparse, but every delivery
+row must reference a known lane and include both delivered kilograms and truck
+trip count.
 
 `infrastructure` rows:
 
@@ -124,15 +148,15 @@ Create `submissions/solution.json`.
   "scenario_id": "BASE",
   "hour": 0,
   "site_id": "PORT_SOLAR",
-  "online_modules": 3,
-  "startup_modules": 3,
-  "production_kg": 900.0,
-  "renewable_mwh": 47.0,
+  "online_modules": 1,
+  "startup_modules": 1,
+  "production_kg": 30.0,
+  "renewable_mwh": 22.0,
   "grid_mwh": 0.0,
-  "storage_end_kg": 3200.0,
+  "storage_end_kg": 20.0,
   "vent_kg": 0.0,
-  "water_m3": 9.45,
-  "polishing_kg": 200.0
+  "water_m3": 3.45,
+  "polishing_kg": 20.0
 }
 ```
 
@@ -143,7 +167,7 @@ Create `submissions/solution.json`.
   "scenario_id": "BASE",
   "hour": 0,
   "lane_id": "PORT_SOLAR__PORT_DRAYAGE",
-  "kg": 380.0,
+  "kg": 21.0,
   "trips": 1
 }
 ```
@@ -153,11 +177,22 @@ Create `submissions/solution.json`.
 ```json
 {
   "scenario_id": "BASE",
-  "hour": 0,
+  "hour": 1,
   "customer_id": "BUS_DEPOT",
-  "kg": 0.0
+  "kg": 1.0
 }
 ```
 
 Use nonnegative numeric values. Hours are `0` through `11`. Integer fields must
 be submitted as whole numbers.
+
+## Required Output
+
+Create these artifacts under `submissions/`:
+
+- `model.md`: a plain-language mathematical model or algorithm description.
+- `solve.py`: the script used to create the submitted policy.
+- `solution.json`: the infrastructure and scenario policy.
+- `solve_log.md`: commands run, solver status, objective or score if known, and
+  validation notes.
+

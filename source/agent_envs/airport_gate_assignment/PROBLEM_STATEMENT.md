@@ -10,23 +10,25 @@ The airport prefers contact gates, short walking distances, terminal consistency
 and low taxi/bus effort. Remote apron stands are allowed, but they consume bus
 capacity and are costly for passenger service.
 
-## Time And Occupancy
+You are helping the airport operations control center assign tomorrow's
+turnaround flights to contact gates or remote apron stands.
 
-Time is measured in minutes after midnight. Each flight has a scheduled arrival
-and departure. For gate or apron resource conflicts, use the robust occupancy
-interval:
+This benchmark evaluates whether you can translate realistic airport planning
+notes into an optimization model. The public data is intentionally presented as
+an operations packet rather than as a solver recipe. Read the problem statement
+and CSV files carefully before deciding what needs to be modeled.
 
-```text
-occupied_start = arrival_minute - buffer_before_arrival
-occupied_end   = departure_minute + buffer_after_departure
-```
+## Time and Occupancy
 
-Two flights conflict on the same contact gate if their robust occupancy
-intervals overlap. In addition, `data/gate_turnaround_buffers.csv` lists
-extra transition buffers that depend on the previous flight region, next flight
-region, and aircraft classes; these buffers must fit between the previous
-robust occupied end and the next robust occupied start on the same gate. Remote apron stands have a shared capacity listed in
-`data/config.json`.
+All times are measured in minutes after midnight. Each flight has a scheduled arrival time and a scheduled departure time.
+
+For gate and apron conflict checking, a flight is considered to occupy its assigned resource for a robust time interval rather than only between its scheduled arrival and departure. This robust interval begins before the scheduled arrival by the required arrival buffer and ends after the scheduled departure by the required departure buffer.
+
+Two flights may not be assigned to the same contact gate if their robust occupancy intervals overlap.
+
+When a contact gate is reused by consecutive flights, the model must also respect any additional turnaround buffer required between those flights. These extra buffers depend on the previous flight’s traffic region, the next flight’s traffic region, and the aircraft classes involved. The required transition time must fit between the end of the previous flight’s robust occupancy interval and the start of the next flight’s robust occupancy interval.
+
+Remote apron stands are not modeled as individually named stands. Instead, they share a common apron capacity. At any point in time, the number of flights occupying the remote apron must not exceed the remote apron position limit specified in the configuration data.
 
 ## Assignment Rules
 
@@ -34,103 +36,83 @@ Every flight must have one row in the submitted solution.
 
 For contact-gate assignments:
 
-- the assigned `gate_id` must exist in `data/gates.csv`;
-- the gate must support the flight's aircraft class;
-- the gate must support the flight's traffic region;
-- contact-gate-only flights may not use the apron;
-- overlapping flights may not use the same gate.
+- the selected contact gate must be one of the real gates in the planning packet;
+- the gate must be large enough and operationally approved for the assigned flight;
+- flights that require a contact gate may not be moved to the remote apron;
+- two flights with overlapping robust occupancy intervals may not use the same gate.
 
-Some adjacent gates share a safety envelope. The conflicts in
-`data/adjacent_gate_conflicts.csv` apply when at least one overlapping flight in
-the pair has aircraft class at or above the listed threshold.
+Some adjacent gates share a safety envelope. The listed pairwise restrictions
+apply whenever overlapping aircraft are large enough to trigger the stated
+safety rule.
 
 Some gate pairs are flexible MARS stands. A MARS pair can handle two
-narrow-body aircraft on its two listed gates at the same time, but a wide-body
-aircraft occupies the combined envelope. For each row in
-`data/mars_gate_groups.csv`, two overlapping flights may not use the two gates
-simultaneously if either flight's aircraft class is at least
-`widebody_class_threshold`.
+narrow-body aircraft on its two component gates at the same time, but a
+wide-body aircraft occupies the combined envelope. If either overlapping flight
+is large enough to require the combined envelope, the two component gates may
+not be used simultaneously.
 
-Rows in `data/aircraft_rotations.csv` identify pairs of turnaround records that
-use the same physical aircraft. If `same_gate_required = 1`, both flights in
-the rotation must be assigned to contact gates and must use the same `gate_id`.
-The scheduled time between the first row's departure and the follow-on row's
-arrival must also be at least `min_turn_minutes`.
+The operations packet identifies pairs of turnaround records that use the same
+physical aircraft. When no tow is planned between the two records, both flights
+must use contact gates and remain on the same gate. The scheduled time between
+the first departure and the follow-on arrival must also satisfy the minimum
+turn requirement for that aircraft rotation.
 
-Rows in `data/taxiway_metering.csv` identify gate groups whose outbound
-pushbacks share a constrained taxiway release point during a departure bank.
-For each `meter_id` and `bank_id`, count flights assigned to one of the listed
-gates whose `departure_bank` matches the row. The count must not exceed the
-listed `max_departures`.
+Some gate groups share constrained taxiway release points during departure
+banks. For each such release point and bank, the number of outbound flights
+assigned to the member gates must stay within the stated metering limit.
 
 For remote-apron assignments:
 
-- `gate_id` must be blank;
-- the flight must not have `must_contact_gate = 1`;
-- the number of simultaneous apron flights must not exceed
-  `remote_apron_positions` in `data/config.json`;
-- remote passengers consume remote-bus capacity through the row in
-  `data/facility_capacity.csv` for their processing terminal. This instance
-  uses `bank_id = ALL` for remote-bus capacity.
+- no contact gate should be named in the submitted assignment;
+- the flight must be operationally eligible for remote-apron handling;
+- the number of simultaneous apron flights must stay within the configured
+  remote-stand capacity;
+- remote passengers consume the remote-bus capacity of their processing
+  terminal. In this instance, remote-bus capacity is shared across all banks.
 
-Remote-apron flights use the remote ramp handler for their preferred terminal:
-`H_REMOTE_T1` or `H_REMOTE_T2`. The bank-level remote dispatch limits in
-`data/remote_bank_limits.csv` also apply across terminals because the bus
+Remote-apron flights use the remote ramp handler for their preferred terminal.
+Bank-level remote dispatch limits also apply across terminals because the bus
 dispatcher and curb staging lanes are shared during each departure bank.
 
 ## Ground-Handler Capacity Rules
 
-Every contact gate has a `handler_id` in `data/gates.csv`. Every remote-apron
-flight uses the remote handler associated with its preferred terminal. For each
-row in `data/gate_turnaround_buffers.csv`
+Every contact gate is served by a ground-handler team. Every remote-apron
+flight uses the remote handler associated with its preferred terminal. The
+reused-gate transition rules describe when sterile-area reset, cleaning,
+towing, or boarding preparation adds extra time between consecutive turns.
 
-- `previous_region`, `next_region`: traffic-region transition at a reused contact gate.
-- `previous_aircraft_class_min`, `next_aircraft_class_min`: aircraft-class thresholds for the transition rule.
-- `extra_buffer_minutes`: additional sterile-area, cleaning, towing, or boarding reset time required between the two robust occupancy intervals.
-- `reason`: operating explanation.
-
-`data/handler_capacity.csv`, count flights assigned to that handler whose
-`departure_bank` equals the row's `bank_id`.
-
-- The number of counted flights must not exceed `max_turnarounds`.
-- The number of counted wide-body flights, defined as `aircraft_class >= 2`,
-  must not exceed `max_widebody_turnarounds`.
+For each handler team and departure bank, count the assigned turnarounds handled
+by that team. The total number of assigned turnarounds must stay within the
+team's bank capacity, and the wide-body subset must also stay within the team's
+wide-body capacity for that bank.
 
 ## Landside Capacity Rules
 
 The selected terminal determines which landside facilities passengers use.
 For contact gates, the selected terminal is the gate's terminal. For remote
-apron stands, passengers are processed through the flight's `preferred_terminal`.
+apron stands, passengers are processed through the flight's preferred terminal.
 
-For each row in `data/facility_capacity.csv`:
-
-- `security_departure`: sum departing passengers assigned to the terminal in
-  the listed departure bank.
-- `immigration_arrival`: sum arriving passengers from international flights
-  assigned to the terminal in the listed arrival bank.
-- `remote_bus`: sum arriving and departing passengers of remote-apron flights
-  processed through the terminal. This instance declares remote-bus rows with
-  `bank_id = ALL`.
-
-The total demand for each facility row must not exceed `capacity_passengers`.
+For each terminal facility and applicable traffic bank, passenger demand must
+stay within the declared capacity. Departing passengers consume security
+capacity in their departure bank. Arriving international passengers consume
+immigration capacity in their arrival bank. Remote-apron passengers consume
+remote-bus capacity through their processing terminal; in this instance, that
+remote-bus capacity is shared across all banks.
 
 ## Connection Rules
 
-Rows in `data/connections.csv` describe important connecting passenger flows.
-The walking time between two contact gates is computed from their coordinates:
+The planning packet describes important connecting passenger flows. For two
+contact-gate flights in the same terminal, walking time is computed from the
+configured same-terminal base walk plus the configured walking time per grid
+unit times the distance between the two gate coordinates.
 
-```text
-walk_minutes = same_terminal_base_walk
-               + walk_minutes_per_grid * abs(x_in - x_out)
-```
+If the gates are in different terminals, add the configured inter-terminal
+transfer allowance. If either flight is assigned to the apron, use the
+corresponding processing terminal and add the configured remote-connection
+allowance.
 
-If the gates are in different terminals, add `inter_terminal_transfer_minutes`.
-If either flight is assigned to the apron, use the corresponding terminal and
-add `remote_connection_extra_minutes`.
-
-Connections with `critical_connection = 1` must have walking time no more than
-`max_walk_minutes`. All connections contribute to the objective through
-passenger-weighted walking time.
+Critical connections must not exceed their allowed walking time. All
+connections contribute to the objective through passenger-weighted walking time.
 
 ## Objective
 
@@ -248,7 +230,19 @@ All weights are in `data/config.json`.
 - `max_walk_minutes`: acceptable walking time.
 - `critical_connection`: 1 if exceeding the limit is infeasible.
 
-## Submission Format
+
+## Required Output
+
+Create these artifacts under `submissions/`:
+
+- `model.md`: a plain-language explanation of how you interpreted the airport
+  planning notes and how your optimization approach handles them.
+- `solve.py`: the script used to create the assignment.
+- `solution.csv`: the submitted gate plan.
+- `solve_log.md`: commands run, solver status, solution summary, and
+  verification notes.
+
+The `solution.csv` file must have exactly these columns:
 
 Submit one row per flight:
 
@@ -257,3 +251,10 @@ flight_id,assignment_type,gate_id
 F001,gate,G_A3
 F012,apron,
 ```
+
+Use `assignment_type = gate` when a flight is assigned to a contact gate and
+provide the `gate_id`. Use `assignment_type = apron` when a flight is assigned
+to a remote apron stand and leave `gate_id` blank.
+
+
+
